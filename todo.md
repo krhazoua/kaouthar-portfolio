@@ -245,3 +245,14 @@
 - [x] Auditer la structure sémantique, les labels et la navigation clavier.
 - [x] Vérifier les contrastes en modes sombre et clair ainsi que les focus visibles.
 - [x] Tester le parcours dans le navigateur et corriger les problèmes bloquants.
+
+## Audit Lighthouse complet
+- [x] Exécuter Lighthouse sur desktop et mobile.
+- [x] Analyser Performance, Accessibility, Best Practices et SEO.
+- [x] Documenter les scores et recommandations prioritaires.
+
+## Optimisation mobile des images projets
+- [x] Auditer les six images principales et leurs variantes actuelles.
+- [x] Générer des variantes mobiles WebP/AVIF de qualité adaptée.
+- [x] Mettre à jour le registre, `srcset` et `sizes` sans modifier l’apparence.
+- [x] Mesurer les tailles, vérifier la lisibilité mobile et le rendu responsive.

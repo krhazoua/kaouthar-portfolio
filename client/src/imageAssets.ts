@@ -141,7 +141,7 @@ export const imageAssets: Record<string, ImageAsset> = {
   },
   'pv-intelligent-system-3Oo8Ju.png': {
     fallback: '/manus-storage/pv-intelligent-system-3Oo8Ju_348839f9.webp',
-    srcSet: '/manus-storage/pv-intelligent-system-3Oo8Ju_348839f9.webp 846w',
+    srcSet: '/manus-storage/pv-intelligent-system-3Oo8Ju_w480_103fd7c4.webp 480w, /manus-storage/pv-intelligent-system-3Oo8Ju_348839f9.webp 846w',
     width: 846,
     height: 421,
   },
@@ -195,7 +195,7 @@ export const imageAssets: Record<string, ImageAsset> = {
   },
   'immersive-virtual-factory.png': {
     fallback: '/manus-storage/immersive-virtual-factory_66f6d399.png',
-    srcSet: '/manus-storage/immersive-virtual-factory_66f6d399.png 938w',
+    srcSet: '/manus-storage/immersive-virtual-factory_w480_dfb2f025.webp 480w, /manus-storage/immersive-virtual-factory_938_a53649a8.webp 938w',
     width: 938,
     height: 523,
   },
