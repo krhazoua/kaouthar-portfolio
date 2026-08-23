@@ -61,6 +61,18 @@ export const imageAssets: Record<string, ImageAsset> = {
     width: 800,
     height: 600,
   },
+  'general-ai-systems-day-project-2026.png': {
+    fallback: '/manus-storage/general-ai-systems-day-project-2026_d0d67e33.png',
+    srcSet: '/manus-storage/general-ai-systems-day-project-2026_w480_eb68f5d8.webp 480w, /manus-storage/general-ai-systems-day-project-2026_w800_b6eecf4e.webp 800w, /manus-storage/general-ai-systems-day-project-2026_w1170_a03185ac.webp 1170w',
+    width: 1170,
+    height: 462,
+  },
+  'general-ai-systems-day-award-2026.jfif': {
+    fallback: '/manus-storage/general-ai-systems-day-award-2026_98ef5bc4.jfif',
+    srcSet: '/manus-storage/general-ai-systems-day-award-2026_w480_3c251733.webp 480w, /manus-storage/general-ai-systems-day-award-2026_w800_1f6b4af5.webp 800w',
+    width: 800,
+    height: 600,
+  },
   'general-ai-project_e7c5376a.png': {
     fallback: '/manus-storage/general-ai-project_e7c5376a.png',
     srcSet: '/manus-storage/general-ai-project_e7c5376a_w480_942bcbe8.webp 480w, /manus-storage/general-ai-project_e7c5376a_w800_d17a6032.webp 800w, /manus-storage/general-ai-project_e7c5376a_w1170_b38d5263.webp 1170w',

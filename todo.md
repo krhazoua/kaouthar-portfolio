@@ -64,6 +64,9 @@
 - [x] Téléverser les deux images jointes pour Finalist — Techathon.
 - [x] Remplacer uniquement les deux preuves visuelles de la ligne Techathon.
 - [x] Vérifier le positionnement desktop/mobile après remplacement.
+- [x] Téléverser les deux images jointes pour 1st Prize — General AI Systems Day.
+- [x] Remplacer uniquement les deux preuves visuelles du premier prix.
+- [x] Vérifier le positionnement desktop/mobile après remplacement.
 - [x] Remplacer la section Volunteering & Leadership par les trois expériences détaillées fournies.
 - [x] Ajouter les logos A&M Mechatronics, JLM ENSAM Casablanca et Destination succès avec une composition sophistiquée.
 - [x] Réattribuer les logos : rouge pour Technical Trainer, vert pour JLM ENSAM Casablanca, noir pour Destination succès.
