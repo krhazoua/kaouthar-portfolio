@@ -142,3 +142,7 @@
 - [x] Analyser l’état interactif actuel des cartes projet.
 - [x] Implémenter l’affichage persistant du résumé après un tap mobile.
 - [x] Vérifier le tap, le clavier, le survol desktop et prefers-reduced-motion.
+
+- [x] Analyser le composant de carte projet sur mobile.
+- [x] Ajouter un indicateur tactile discret visible uniquement sur mobile.
+- [x] Vérifier le rendu responsive, le contraste et l’accessibilité.

@@ -536,3 +536,53 @@
     transform: translateY(0);
   }
 }
+
+
+/* Système Signal touch cue — mobile-only affordance; it stays above the reveal and never changes card dimensions. */
+.project-touch-hint {
+  display: none;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .project-touch-hint {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 3;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 10px;
+    border: 1px solid rgba(180, 227, 74, .5);
+    background: rgba(17, 19, 24, .78);
+    color: #fff;
+    font: 500 8px var(--mono);
+    letter-spacing: .1em;
+    line-height: 1;
+    text-transform: uppercase;
+    pointer-events: none;
+  }
+
+  .project-touch-hint > span:last-child {
+    color: var(--green);
+    font-size: 11px;
+  }
+
+  .project-touch-hint-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--green);
+    box-shadow: 0 0 0 4px rgba(180, 227, 74, .1);
+    animation: project-touch-pulse 1.8s ease-out infinite;
+  }
+}
+
+@keyframes project-touch-pulse {
+  0%, 100% { opacity: .65; transform: scale(.9); }
+  50% { opacity: 1; transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-touch-hint-dot { animation: none; }
+}
