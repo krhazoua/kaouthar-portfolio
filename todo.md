@@ -196,3 +196,15 @@
 - [x] Analyser les classes et tokens d’animation du système Sonner.
 - [x] Ajouter une entrée et une sortie fluides cohérentes avec Système Signal.
 - [x] Vérifier le rendu responsive, l’accessibilité et prefers-reduced-motion.
+
+## Envoi direct via EmailJS
+- [ ] Recevoir le Service ID, le Template ID et la Public Key EmailJS.
+- [ ] Installer et configurer l’intégration EmailJS côté frontend.
+- [ ] Remplacer mailto par un envoi direct avec états de chargement, succès et erreur.
+- [ ] Tester le formulaire, la validation et le responsive avant checkpoint.
+
+## Projet photovoltaïque intelligent
+- [x] Auditer la structure Projects et les registres d’assets existants.
+- [x] Préparer et téléverser l’image fournie comme visuel principal.
+- [x] Ajouter le projet avec uniquement les informations du fichier fourni.
+- [x] Vérifier l’absence de régression et le rendu responsive.

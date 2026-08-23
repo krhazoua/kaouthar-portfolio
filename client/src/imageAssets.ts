@@ -139,6 +139,12 @@ export const imageAssets: Record<string, ImageAsset> = {
     width: 1080,
     height: 896,
   },
+  'pv-intelligent-system-3Oo8Ju.png': {
+    fallback: '/manus-storage/pv-intelligent-system-3Oo8Ju_348839f9.webp',
+    srcSet: '/manus-storage/pv-intelligent-system-3Oo8Ju_348839f9.webp 846w',
+    width: 846,
+    height: 421,
+  },
   'plc-hardware_f786d818.png': {
     fallback: '/manus-storage/plc-hardware_f786d818.png',
     srcSet: '/manus-storage/plc-hardware_f786d818_w480_cef8945f.webp 480w, /manus-storage/plc-hardware_f786d818_w800_f93ad0c1.webp 800w, /manus-storage/plc-hardware_f786d818_w1200_97f08b14.webp 1200w, /manus-storage/plc-hardware_f786d818_w1600_e4f2b24b.webp 1600w',
