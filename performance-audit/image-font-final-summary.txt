@@ -1,0 +1,32 @@
+performance: 52
+accessibility: 100
+best-practices: 81
+seo: 100
+metrics:
+first-contentful-paint: 10.8 s | score=0
+largest-contentful-paint: 19.6 s | score=0
+speed-index: 10.8 s | score=0.07
+total-blocking-time: 210 ms | score=0.89
+max-potential-fid: 160 ms | score=0.82
+interactive: 19.6 s | score=0.02
+render-blocking-insight: None | score=1
+network-dependency-tree-insight: None | score=0
+font-display-insight: None | score=1
+image-delivery-insight: Est savings of 5 KiB | score=0.5
+cache-insight: None | score=1
+resources:
+None | 508 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/portrait_480_b734d2ee.webp
+None | 524 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/kaouthar-engineering-grid_123102cf_w960_352ba82f.webp
+None | 509 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/space-grotesk-500_3b751d34.woff2
+None | 509 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/ibm-plex-mono-500_6d24c65a.woff2
+None | 509 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/ibm-plex-sans-400_27630e6c.woff2
+Font | 22817 B | https://d36hbw14aib5lz.cloudfront.net/310519663887426210/gmtmGRbZvQJxTG9eAcggWz/space-grotesk-500_3b751d34.woff2?Expires=1787492959&Signature=TqZvTEFpKyClVf-fyPcNMgMbx4SSJ2o1OKW1PS~Xy3ukH8qr5u-Nv~Ikf4wMVr49MhfF2rJmMR4R3DUMn7ATwEVtT3Xtkxag5~4YXuQw9alKo~rce9zonvD4vvew7-JovgHNd0cXHoUzpqSTZZANZ0P-Dzf40wPLvs7hy2pJfcl6LvD657v5IeAXz9x7EEdCu5WzrnFzTGsQHDpZKRYVORbV4tiyxyNUyThohGInVDHTc87tfJRaIkT1rT4fgsG8gtgscjy1tPtadhvdyW1-uuLm0GMlRLpbUqf6capbGT08LP-7VrUZA-mR2oLqUwhz0FIhVU3fVFwftB5FddMFYw__&Key-Pair-Id=K1MP89RTKNH4J
+Font | 15407 B | https://d36hbw14aib5lz.cloudfront.net/310519663887426210/gmtmGRbZvQJxTG9eAcggWz/ibm-plex-mono-500_6d24c65a.woff2?Expires=1787492959&Signature=mcIumCp6R2Hg~qOR6YuSqFqydEwXAmhhSOhrUpdrizI~wrZvx8Qkj-ETGLSilpdzg36MVZlf5QeREwCk~A7IE7aPFEk~P0xusKJht1aFnAhNxQ3zhS4gcByesncrnel6br7aHCLX0gvnoilCBmaffq4OBKfWE6-tEldJquvo-iidNpH40Gn1DG-UDDaIYLVMwR8jKub8tJ9AO1dMcK5LGbQaBY4gbVtiS37mGfz0-w~0LJgf5GjtVtpL-Rrmk-uC0KOdiA9wt09uzUwtuHL-97ESZygGmMbACOPGFrCs2yCQ-UPPbEIYzLOirjRZp80M8pqzB9SzS9ZDzPfQsXfVoQ__&Key-Pair-Id=K1MP89RTKNH4J
+Font | 46264 B | https://d36hbw14aib5lz.cloudfront.net/310519663887426210/gmtmGRbZvQJxTG9eAcggWz/ibm-plex-sans-400_27630e6c.woff2?Expires=1787492959&Signature=iB2KUshOLdn-KBpxTqgRIGbHjFe-Y3E6G2UoD5lTrGIjDy0H0GcKMfys4kpcN1oao986crqzu-YYmJ6A0unK08FUIclbhL15vFlsTI5YqyAjR1bUl4o5echOkCGXxasL3XOLofMD583IFLBOI~~eie2P5uIedinNkUEcyAzDWw5kBFxN2KV4jb3dOw2G1aJFlYvmvoFPRnsK62hTu5J~xJ7WgAGtFAqWwgeUZa2DPR3sHeooIzVHKWIjRxTHrFcji~tg~aDnv-DMyO7FNt4NW0uWHe57C52REORLl-73g43NoS5TzJzFth7jK4LidIB~ANWjEJivua65Tk1hLBQcew__&Key-Pair-Id=K1MP89RTKNH4J
+None | 509 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/ibm-plex-mono-600_96abf621.woff2
+None | 509 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/ibm-plex-mono-400_ba8ba6bb.woff2
+None | 512 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/destination-succes_fc4364b5_w200_ee90210c.webp
+None | 516 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/am-mechatronics_b80e96e6_w200_d059406b.webp
+Font | 16131 B | https://d36hbw14aib5lz.cloudfront.net/310519663887426210/gmtmGRbZvQJxTG9eAcggWz/ibm-plex-mono-600_96abf621.woff2?Expires=1787492959&Signature=hRPBWjvtGCwfPH5Kb2XgSF~S7vv5cmOysX51vRbfpMajRBMgvIMaFtfW5Xz1sGCwnmVWb3-pIYq0PXBCgIGMwhVyTbgbBpCjDMHlQ2TtGG0J32ZRII2vjtH2h8Qs8R58Fbo-Z-0NESbbdPwhL1LtfrFRAoB7W-fePHKxj3~k1mFEwHzsHiE0npuydOObCqYnCCkRUKQ8NaC3oWno7Jzum0k4QvmM2YOorqE84xLJa2W3v0sJIGZPvR12gvxrN3May~QcVVAN2GlzDn4JSGNCpi5Awdp-ZgKAhr3LUp9atuQSWLbfYxvxlCopu-D4Q51QK0-WVyolpqxJ73f0PwgC7g__&Key-Pair-Id=K1MP89RTKNH4J
+Font | 15219 B | https://d36hbw14aib5lz.cloudfront.net/310519663887426210/gmtmGRbZvQJxTG9eAcggWz/ibm-plex-mono-400_ba8ba6bb.woff2?Expires=1787492959&Signature=JCsieWNHayW5PRB6XFeR4Crd22Umdq~obN3wm26wAMdjmwB2YNhcU4tHXtWSnJKn016XGNZbj71CcqLSPO5qd1zx710YpV5OoxLmeT7~FEsf0HENZQCLvwnMvEb2J979xnpv1giekCL1KotbT3kGO1MT~KNDTK0iPtOQn8dqJ3Z2CDulkkVyvDcjQe63Hw7x-CCJTGXksWPOWznWt3CV7GsPZhDs6ChE6JUQ6aJcBpnTnbDdLsOvSXVrSmT2w2e8PSMt79T27jF2DUQzpDu87ns-m2fj3IwwDhWqkDM--9XXGUFlv4TR-kVAeN1042ewoimQHfKHkghQbxzE3OAvGA__&Key-Pair-Id=K1MP89RTKNH4J
+None | 508 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/kaouthar-mark_63752768.png

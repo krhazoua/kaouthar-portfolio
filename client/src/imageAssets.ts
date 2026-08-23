@@ -8,8 +8,8 @@ export type ImageAsset = {
 
 export const imageAssets: Record<string, ImageAsset> = {
   'am-mechatronics_b80e96e6.png': {
-    fallback: '/manus-storage/am-mechatronics_b80e96e6.png',
-    srcSet: '/manus-storage/am-mechatronics_b80e96e6_w200_d059406b.webp 200w',
+    fallback: '/manus-storage/am-mechatronics_optimized_45890203.webp',
+    srcSet: '/manus-storage/am-mechatronics_optimized_45890203.webp 200w',
     width: 200,
     height: 200,
   },
@@ -32,14 +32,14 @@ export const imageAssets: Record<string, ImageAsset> = {
     height: 1536,
   },
   'ciec-ensam_39b34286.png': {
-    fallback: '/manus-storage/ciec-ensam_39b34286.png',
-    srcSet: '/manus-storage/ciec-ensam_39b34286_w400_0faa5ca6.webp 400w',
-    width: 400,
-    height: 400,
+    fallback: '/manus-storage/ciec-ensam_200_750138f2.webp',
+    srcSet: '/manus-storage/ciec-ensam_200_750138f2.webp 200w',
+    width: 200,
+    height: 200,
   },
   'destination-succes_fc4364b5.png': {
-    fallback: '/manus-storage/destination-succes_fc4364b5.png',
-    srcSet: '/manus-storage/destination-succes_fc4364b5_w200_ee90210c.webp 200w',
+    fallback: '/manus-storage/destination-succes_optimized_99a77c47.webp',
+    srcSet: '/manus-storage/destination-succes_optimized_99a77c47.webp 200w',
     width: 200,
     height: 200,
   },
@@ -104,8 +104,8 @@ export const imageAssets: Record<string, ImageAsset> = {
     height: 720,
   },
   'jlm-ensam_ea0f3c20.png': {
-    fallback: '/manus-storage/jlm-ensam_ea0f3c20.png',
-    srcSet: '/manus-storage/jlm-ensam_ea0f3c20_w200_1662333d.webp 200w',
+    fallback: '/manus-storage/jlm-ensam_optimized_17780ac8.webp',
+    srcSet: '/manus-storage/jlm-ensam_optimized_17780ac8.webp 200w',
     width: 200,
     height: 200,
   },
@@ -153,7 +153,7 @@ export const imageAssets: Record<string, ImageAsset> = {
   },
   'portrait_89c0c2e8.png': {
     fallback: '/manus-storage/portrait_89c0c2e8.png',
-    srcSet: '/manus-storage/portrait_89c0c2e8_w320_ab76167e.webp 320w, /manus-storage/portrait_89c0c2e8_w640_29af8865.webp 640w, /manus-storage/portrait_89c0c2e8_w1000_0e1ab4a6.webp 1000w, /manus-storage/portrait_89c0c2e8_w1254_5bae8d4c.webp 1254w',
+    srcSet: '/manus-storage/portrait_89c0c2e8_w320_ab76167e.webp 320w, /manus-storage/portrait_480_b734d2ee.webp 480w, /manus-storage/portrait_89c0c2e8_w640_29af8865.webp 640w, /manus-storage/portrait_89c0c2e8_w1000_0e1ab4a6.webp 1000w, /manus-storage/portrait_89c0c2e8_w1254_5bae8d4c.webp 1254w',
     width: 1254,
     height: 1254,
   },

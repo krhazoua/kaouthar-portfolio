@@ -1,0 +1,58 @@
+[before]
+performance: 72
+accessibility: 100
+best-practices: 77
+seo: 100
+first-contentful-paint: score=0.42 display=3.2 s savingsMs=None savingsBytes=None
+largest-contentful-paint: score=0.21 display=5.3 s savingsMs=None savingsBytes=None
+speed-index: score=0.91 display=3.2 s savingsMs=None savingsBytes=None
+total-blocking-time: score=0.96 display=130 ms savingsMs=None savingsBytes=None
+max-potential-fid: score=0.37 display=290 ms savingsMs=None savingsBytes=None
+interactive: score=0.66 display=5.9 s savingsMs=None savingsBytes=None
+render-blocking-insight: score=0 display=Est savings of 1,050 ms savingsMs=None savingsBytes=None
+network-dependency-tree-insight: score=0 display=None savingsMs=None savingsBytes=None
+font-display-insight: score=1 display=None savingsMs=None savingsBytes=None
+image-delivery-insight: score=1 display=None savingsMs=None savingsBytes=None
+cache-insight: score=1 display=None savingsMs=None savingsBytes=None
+resources:
+  Image 7060 http://127.0.0.1:4173/manus-storage/portrait_89c0c2e8_w640_29af8865.webp
+  Image 7060 http://127.0.0.1:4173/manus-storage/kaouthar-engineering-grid_123102cf_w960_352ba82f.webp
+  Stylesheet 1519 https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap
+  Image 369069 http://127.0.0.1:4173/manus-storage/pasted_file_NH3PQa_image_a15be003_w800_a5baf47f.webp
+  Font 22862 https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4C_k3HqU.woff2
+  Font 10178 https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgsAXHNk.woff2
+  Font 40376 https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYbSB4Zh.woff2
+  Font 10238 https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3vAOwlBFgsAXHNk.woff2
+  Font 10169 https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2
+  Image 369069 http://127.0.0.1:4173/manus-storage/destination-succes_fc4364b5_w200_ee90210c.webp
+  Image 369069 http://127.0.0.1:4173/manus-storage/am-mechatronics_b80e96e6_w200_d059406b.webp
+  Other 106262 http://127.0.0.1:4173/manus-storage/kaouthar-mark_63752768.png
+
+[after]
+performance: 68
+accessibility: 100
+best-practices: 77
+seo: 100
+first-contentful-paint: score=0.34 display=3.5 s savingsMs=None savingsBytes=None
+largest-contentful-paint: score=0.08 display=6.6 s savingsMs=None savingsBytes=None
+speed-index: score=0.88 display=3.5 s savingsMs=None savingsBytes=None
+total-blocking-time: score=0.97 display=120 ms savingsMs=None savingsBytes=None
+max-potential-fid: score=0.42 display=270 ms savingsMs=None savingsBytes=None
+interactive: score=0.52 display=7.1 s savingsMs=None savingsBytes=None
+render-blocking-insight: score=0 display=Est savings of 1,350 ms savingsMs=None savingsBytes=None
+network-dependency-tree-insight: score=0 display=None savingsMs=None savingsBytes=None
+font-display-insight: score=1 display=None savingsMs=None savingsBytes=None
+image-delivery-insight: score=1 display=None savingsMs=None savingsBytes=None
+cache-insight: score=1 display=None savingsMs=None savingsBytes=None
+resources:
+  Image 6611 http://127.0.0.1:4173/manus-storage/portrait_89c0c2e8_w640_29af8865.webp
+  Image 368949 http://127.0.0.1:4173/manus-storage/kaouthar-engineering-grid_123102cf_w960_352ba82f.webp
+  Font 106381 http://127.0.0.1:4173/manus-storage/space-grotesk-500_3b751d34.woff2
+  Font 106381 http://127.0.0.1:4173/manus-storage/ibm-plex-mono-500_6d24c65a.woff2
+  Font 106381 http://127.0.0.1:4173/manus-storage/ibm-plex-sans-400_27630e6c.woff2
+  Font 106381 http://127.0.0.1:4173/manus-storage/ibm-plex-mono-600_96abf621.woff2
+  Font 106381 http://127.0.0.1:4173/manus-storage/ibm-plex-mono-400_ba8ba6bb.woff2
+  Image 109236 http://127.0.0.1:4173/manus-storage/destination-succes_fc4364b5_w200_ee90210c.webp
+  Image 109236 http://127.0.0.1:4173/manus-storage/am-mechatronics_b80e96e6_w200_d059406b.webp
+  Other 106381 http://127.0.0.1:4173/manus-storage/kaouthar-mark_63752768.png
+

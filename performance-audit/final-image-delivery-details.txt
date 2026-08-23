@@ -1,0 +1,20 @@
+[image-delivery-insight] Improve image delivery score=0.5 display=Est savings of 5 KiB
+  type table
+  headings [{'key': 'node', 'valueType': 'node', 'label': ''}, {'key': 'url', 'valueType': 'url', 'label': 'URL', 'subItemsHeading': {'key': 'reason', 'valueType': 'text'}}, {'key': 'totalBytes', 'valueType': 'bytes', 'label': 'Resource Size'}, {'key': 'wastedBytes', 'valueType': 'bytes', 'label': 'Est Savings', 'subItemsHeading': {'key': 'wastedBytes', 'valueType': 'bytes'}}]
+  debugData {'type': 'debugdata', 'wastedBytes': 5449}
+  {'node': {'type': 'node', 'lhId': 'page-1-IMG', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,2,MAIN,3,SECTION,1,DIV,1,DIV,1,ARTICLE,0,DIV,1,PICTURE,1,IMG', 'selector': 'article.leadership-card > div.leadership-top > picture.responsive-picture > img', 'boundingRect': {'top': 3796, 'bottom': 3846, 'left': 333, 'right': 383, 'width': 50, 'height': 50}, 'snippet': '<img data-loc="client/src/pages/Home.tsx:20" alt="JLM ENSAM Casablanca logo" width="200" height="200" loading="lazy" decoding="async" fetchpriority="low" src="https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-stora…">', 'nodeLabel': 'JLM ENSAM Casablanca logo'}, 'url': 'https://d36hbw14aib5lz.cloudfront.net/310519663887426210/gmtmGRbZvQJxTG9eAcggWz/am-mechatronics_b80e96e6_w200_d059406b.webp?Expires=1787492959&Signature=rVGDWLRTZx-pg5TvEDkBAUcHrn~pbhG08nRWNbq04s-RUMcaiq8noGE3Ot19fFjZZzjtDw8Dgavs6WfSAsfQKb7ridjwZzdgJYEdOSSApjplrxh6rOnnpvV4-ITWkIGk5rskhJcRPYwamgO3UY45DcCJ6IohDwKi~E~NF87fc4GZG13L2dVPJEC1avOxA0kd77TeGopZsuTxCCtPjUIij4bcgq8CEQzpFaJUlwXsQQMK6943Agk3AsaGVXpGatHyOiIoi-QH43rBWd-6djh1qtW~eRPlIPGLlohUrq2LSBul7oxNs3HY-Yu~uFVcnPC2DEmhVO9hv3dgSeZAEko17w__&Key-Pair-Id=K1MP89RTKNH4J', 'totalBytes': 12116, 'wastedBytes': 5449, 'subItems': {'type': 'subitems', 'items': [{'reason': "Increasing the image compression factor could improve this image's download size.", 'wastedBytes': 5449}]}}
+[image-size-responsive] Serves images with appropriate resolution score=1 display=None
+  type table
+  headings [{'key': 'node', 'valueType': 'node', 'label': ''}, {'key': 'url', 'valueType': 'url', 'label': 'URL'}, {'key': 'displayedSize', 'valueType': 'text', 'label': 'Displayed size'}, {'key': 'actualSize', 'valueType': 'text', 'label': 'Actual size'}, {'key': 'expectedSize', 'valueType': 'text', 'label': 'Expected size'}]
+[resource-summary] Resources Summary score=1 display=None
+  type table
+  headings [{'key': 'label', 'valueType': 'text', 'label': 'Resource Type'}, {'key': 'requestCount', 'valueType': 'numeric', 'label': 'Requests'}, {'key': 'transferSize', 'valueType': 'bytes', 'label': 'Transfer Size'}]
+  {'resourceType': 'total', 'label': 'Total', 'requestCount': 70, 'transferSize': 3872370}
+  {'resourceType': 'script', 'label': 'Script', 'requestCount': 46, 'transferSize': 3179230}
+  {'resourceType': 'document', 'label': 'Document', 'requestCount': 1, 'transferSize': 369805}
+  {'resourceType': 'font', 'label': 'Font', 'requestCount': 5, 'transferSize': 115838}
+  {'resourceType': 'image', 'label': 'Image', 'requestCount': 4, 'transferSize': 111259}
+  {'resourceType': 'other', 'label': 'Other', 'requestCount': 14, 'transferSize': 96238}
+  {'resourceType': 'stylesheet', 'label': 'Stylesheet', 'requestCount': 0, 'transferSize': 0}
+  {'resourceType': 'media', 'label': 'Media', 'requestCount': 0, 'transferSize': 0}
+  {'resourceType': 'third-party', 'label': 'Third-party', 'requestCount': 13, 'transferSize': 320245}

@@ -1,0 +1,26 @@
+[image-aspect-ratio] score=1 display=None title=Displays images with correct aspect ratio
+  savings: None None
+[image-size-responsive] score=1 display=None title=Serves images with appropriate resolution
+  savings: None None
+[unsized-images] score=1 display=None title=Image elements have explicit `width` and `height`
+  savings: None None
+[image-alt] score=1 display=None title=Image elements have `[alt]` attributes
+  savings: None None
+[bf-cache] score=0 display=1 failure reason title=Page prevented back/forward cache restoration
+  savings: None None
+  {}
+[cache-insight] score=1 display=None title=Use efficient cache lifetimes
+  savings: None None
+[font-display-insight] score=1 display=None title=Font display
+  savings: None None
+[image-delivery-insight] score=1 display=None title=Improve image delivery
+  savings: None None
+[network-dependency-tree-insight] score=0 display=None title=Network dependency tree
+  savings: None None
+  {'value': {'type': 'network-tree', 'chains': {'5F83ED9C89E1C2058AC5D54CE7C4F864': {'url': 'http://127.0.0.1:4173/', 'navStartToEndTime': 40, 'transferSize': 106262, 'isLongest': True, 'children': {'36955.6': {'url': 'http://127.0.0.1:4173/assets/index-CodrmbzQ.js', 'navStartToEndTime': 113, 'transferSize': 167683, 'isLongest': True, 'children': {}}, '36955.7': {'url': 'http://127.0.0.1:4173/assets/index-BoVIDC2Q.css', 'navStartToEndTime': 52, 'transferSize': 23044, 'children': {}}}}}, 'longestChain': {'duration': 113}}}
+  {'value': {'type': 'table', 'headings': [{'key': 'origin', 'valueType': 'text', 'subItemsHeading': {'key': 'warning'}, 'label': 'Origin'}, {'key': 'source', 'valueType': 'node', 'label': 'Source'}], 'items': [{'origin': 'https://fonts.googleapis.com/', 'source': {'type': 'node', 'lhId': 'page-5-LINK', 'path': '1,HTML,0,HEAD,8,LINK', 'selector': 'head > link', 'boundingRect': {'top': 0, 'bottom': 0, 'left': 0, 'right': 0, 'width': 0, 'height': 0}, 'snippet': '<link rel="preconnect" href="https://fonts.googleapis.com">', 'nodeLabel': 'head > link'}, 'subItems': {'type': 'subitems', 'items': []}}, {'origin': 'https://fonts.gstatic.com/', 'source': {'type': 'node', 'lhId': 'page-6-LINK', 'path': '1,HTML,0,HEAD,9,LINK', 'selector': 'head > link', 'boundingRect': {'top': 0, 'bottom': 0, 'left': 0, 'right': 0, 'width': 0, 'height': 0}, 'snippet': '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">', 'nodeLabel': 'head > link'}, 'subItems': {'type': 'subitems', 'items': [{'warning': 'Unused preconnect. Check that the crossorigin attribute is used properly.'}]}}]}}
+  {'value': {'type': 'table', 'headings': [{'key': 'origin', 'valueType': 'text', 'label': 'Origin'}, {'key': 'wastedMs', 'valueType': 'ms', 'label': 'Est LCP savings'}], 'items': [{'origin': 'https://fonts.gstatic.com', 'wastedMs': 302.332}]}}
+[render-blocking-insight] score=0 display=Est savings of 1,050 ms title=Render-blocking requests
+  savings: None None
+  {'url': 'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap', 'wastedMs': 768, 'totalBytes': 1519}
+  {'url': 'http://127.0.0.1:4173/assets/index-BoVIDC2Q.css', 'wastedMs': 313, 'totalBytes': 23044}

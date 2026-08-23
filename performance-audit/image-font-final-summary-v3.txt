@@ -1,0 +1,32 @@
+performance: 47
+accessibility: 100
+best-practices: 81
+seo: 100
+metrics:
+first-contentful-paint: 10.8 s | score=0
+largest-contentful-paint: 19.5 s | score=0
+speed-index: 10.8 s | score=0.07
+total-blocking-time: 360 ms | score=0.71
+max-potential-fid: 200 ms | score=0.66
+interactive: 19.5 s | score=0.02
+render-blocking-insight: None | score=1
+network-dependency-tree-insight: None | score=0
+font-display-insight: None | score=1
+image-delivery-insight: None | score=1
+cache-insight: None | score=1
+resources:
+None | 503 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/portrait_480_b734d2ee.webp
+None | 524 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/kaouthar-engineering-grid_123102cf_w960_352ba82f.webp
+None | 503 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/space_2424ef5f.woff2
+None | 502 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/mono-a_6c806657.woff2
+None | 501 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/sans_d10458b7.woff2
+Font | 40797 B | https://d36hbw14aib5lz.cloudfront.net/310519663887426210/gmtmGRbZvQJxTG9eAcggWz/sans_d10458b7.woff2?Expires=1787493181&Signature=YX5SWS5RHAZWAfM~YfF1daSpSXDku6Zk~8CgO2Oi4t0ntp7-S51XPuBppwKtjtFUU54mEY0~sl9QS98lgBsg0qSi9SWOzjMdRYXTnIcQKUMp~N-izZeuR7ULCaqGLsKpNo3Q0UcDkO2Jg8U0XRhbIyorDP~wPMYxnIx59ENVjSjLnfcbX6ESsPrv-jEK8aqpgYrFzfKoMB0FUlOYdMOw-f6eES7F3ySyywySG2OiIuqadiRdMa48mYe7VuaZ0ko4rSeJFkFQAd5RdG0jt5icANRS8XO-XHrOgcF6Pz0W1z7qD-1syz5PItnmfbUEARAm8cEcIhdVzzDFN3jVJaLNuQ__&Key-Pair-Id=K1MP89RTKNH4J
+Font | 22849 B | https://d36hbw14aib5lz.cloudfront.net/310519663887426210/gmtmGRbZvQJxTG9eAcggWz/space_2424ef5f.woff2?Expires=1787493181&Signature=uV8OsQSDVn~Yc4ByTXp0rQKUdvFCvnQjoOG~0BkYFwf18duDMFkS2vMrZTw78XewoMDPrRXFSb3PNOjHG4D4rAw6aHmBrA3rJqg~DbYx9KO2-HUw~IQWHYsdzEV9dXohaMzCwqrg68sBw9Ttt8rquiQ18U5rM8etHdJCHh5lAa01hITXCDUApdYssph2nwepe-XYBupessnOPALH5~NcB7w5TK98GkojIRn4LAw6DwjGdR9lME54v1Hq8YXKXYjRRi37UAvxJRmp77HfrT2hb6jXzMKKT4mECmHOUnrNgpSURUlDW8HwKws4kOyzbZe9KcbOuMoHw3Biv-e4-s9D-w__&Key-Pair-Id=K1MP89RTKNH4J
+Font | 10578 B | https://d36hbw14aib5lz.cloudfront.net/310519663887426210/gmtmGRbZvQJxTG9eAcggWz/mono-a_6c806657.woff2?Expires=1787493182&Signature=EGlgezJtoDxV4F6Emz6kFACoOB2i2mr6JJrps01OSX34TWUcIAyvyMcfzyDtPtFv~A8IO7lKF2tHmaJNSxFG0UEulg8FArvfrD~02yzQiItDKpkN9n0Wqx9SXt3y6obJ5owPXtNpOgCMpbLxkMD6e2r7Mg28DAxCy3FbJ9~U1DR63jpfq5g0Ur5t3hUw3knNxCXJe54CxV6BmOIe5n~rFMih1EmkcIj7Qn-MnoMdnjLtP7gYubjn2L5-CNUpvqRUElIGATDmD3nUfWKgaIEJ31OJ74kKLVqv3GEYgYWGM6CyCrdB5bxc92BGnYS42YBVOIbI4~KG31VA1E7DReHCtQ__&Key-Pair-Id=K1MP89RTKNH4J
+None | 503 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/mono-b_d3e94b38.woff2
+None | 503 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/mono-c_e3ccda84.woff2
+None | 513 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/destination-succes_optimized_99a77c47.webp
+None | 514 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/am-mechatronics_optimized_45890203.webp
+Font | 10630 B | https://d36hbw14aib5lz.cloudfront.net/310519663887426210/gmtmGRbZvQJxTG9eAcggWz/mono-b_d3e94b38.woff2?Expires=1787493182&Signature=T4~tZHXvfwHy3ttG8xMuTMdcyA8io79UrqhyrfhJ0zTWzClNSyVacSSfitojV75rnpseBfmxELvrrZENdu1j3XjLzlRgH9qGXA3pxUEps9QuFXtrJZwgLU2dXtE9zVNASgf1TeGEeazBY39cZhMV9ArEd0N7VSXwwLNiq0AARpcfRuM7189jP~KOfrGrLlJGOahJ~czYD3lD8ZJJAikHOshh3iR42u2kWvUWNeK~9zctpJknOnjT~LzWFSeXHyfKxTG3b7ctpTD1ZJjJFEzVWfa6ZGE2Y2SXGPuWGNN0BwNpvK1xPlB5Y5IRYaqlPL0uqt8mOVwubiN14ZQpWNmp2g__&Key-Pair-Id=K1MP89RTKNH4J
+Font | 10563 B | https://d36hbw14aib5lz.cloudfront.net/310519663887426210/gmtmGRbZvQJxTG9eAcggWz/mono-c_e3ccda84.woff2?Expires=1787493182&Signature=LdJ7wrmsIHrWmnarJLFY7cw-V6ZTGmPjj-6nQOk15AYdw9bjlaIgi-3zCYu6JMXHzkPzFZMR72Qf6lOm-HKTvDXJMLougzsO3geB4xW85S6eTI4dm697kmoAO6UFErOT9bdRhwkLHTBQrTmURU1Ja8mdnSc5qkYwpiD33v8sPFoZiNTG425-7JXL3ejsfj~YbE85Nb6XkZgAAOV6MNhurB18JvL~uneRDiv4BEMog4Tt1vHCm0zBYAUGSdf5tUMj4NnJEhQjbSlAcrbZhtPvy0vusZZk67KiXqHNJ553W71zS~~zAEzgFKqax7XEkqGCVoGKXIL3z8dP-Y9rJaJfMg__&Key-Pair-Id=K1MP89RTKNH4J
+None | 509 B | https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/manus-storage/kaouthar-mark_63752768.png

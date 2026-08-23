@@ -325,3 +325,11 @@
 .program-card .company { color: #4f5963 !important; }
 .about-facts strong { color: #2057d6; }
 .program-index { color: #1e52c2; }
+
+
+/* Performance delivery — same Système Signal typography, locally served to remove the external font stylesheet waterfall. */
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("/manus-storage/mono-c_e3ccda84.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 500; font-display: swap; src: url("/manus-storage/mono-a_6c806657.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 600; font-display: swap; src: url("/manus-storage/mono-b_d3e94b38.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("/manus-storage/sans_d10458b7.woff2") format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 500 700; font-display: swap; src: url("/manus-storage/space_2424ef5f.woff2") format("woff2"); }

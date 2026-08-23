@@ -122,3 +122,7 @@
 - [x] Identifier les alertes Lighthouse d’accessibilité et de SEO encore présentes.
 - [x] Corriger les noms accessibles, contrastes, métadonnées et robots.txt sans changer le contenu visuel.
 - [x] Relancer Lighthouse desktop/mobile et vérifier l’absence de régression.
+
+- [x] Mesurer le chemin critique mobile actuel pour les images et les polices.
+- [x] Optimiser la livraison responsive des images et le chargement des polices sans changement visuel.
+- [x] Rejouer Lighthouse mobile et vérifier le rendu responsive avant livraison.
