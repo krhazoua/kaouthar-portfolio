@@ -20,10 +20,10 @@ const projects = [
     number: "02",
     type: "INDUSTRIAL DIGITALIZATION",
     title: "VoR gateway — JESA",
-    summary: "Conception d’une gateway de validation des demandes NAMUR NE178, avec une architecture REST API pensée pour sécuriser et tracer les échanges entre systèmes IT et OT.",
-    proof: "NAMUR VoR Solution · juin — août 2026",
+    summary: "Developed a software-driven industrial validation solution to strengthen secure, reliable, and traceable control workflows. The project combined automated validation logic with REST API and database architecture for process, safety, authorization, and data-integrity workflows.",
+    proof: "Industrial Automation & IT/OT Integration · JESA · Jun — Aug 2026",
     image: `${A}jesa_61e28434.png`,
-    tags: ["REST API", "OT / IT", "NAMUR NE178", "Process optimization"],
+    tags: ["REST API", "Database architecture", "IT / OT", "Industry 4.0 / 5.0", "Traceability"],
   },
   {
     id: "automation",
