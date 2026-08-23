@@ -14,3 +14,6 @@
 - [x] Ajouter les images du Techathon — Capgemini Engineering et la thématique “Smarter Worlds with AI”.
 - [x] Ajouter les deux images Ramadan’IA et remplacer le placeholder par le Ramadan’IA National Hackathon.
 - [x] Remplacer le placeholder General AI Systems Day par les deux visuels fournis et préciser ENSAM Casablanca comme organisme décernant le prix.
+- [x] Remplacer la description JESA par Industrial Automation & IT/OT Integration | Digital Engineering.
+- [x] Ajouter une section Volunteering & Leadership pour le rôle de President of CIEC.
+- [x] Agrandir les images des Awards et appliquer un traitement visuel plus élégant.

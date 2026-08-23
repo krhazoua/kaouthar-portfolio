@@ -18,3 +18,53 @@
 @media (max-width: 900px) { .system-rail { display: none; } .topbar { padding: 0 5vw; } .nav { display: none; position: absolute; top: 76px; right: 0; left: 0; padding: 28px 5vw; background: #171a20; flex-direction: column; align-items: flex-start; gap: 22px; } .nav.open { display: flex; } .nav-contact { border: 0 !important; padding: 0 !important; } .menu-toggle { display: block; } .hero { padding-left: 8vw; padding-right: 8vw; min-height: 850px; } .hero-copy { width: 75%; } .hero-portrait { position: absolute; right: 5vw; bottom: 160px; width: 28%; opacity: .7; } .portrait-note { display: none; } .about-layout, .experience-layout, .skills-layout, .contact-layout { grid-template-columns: 1fr; gap: 40px; } .project-feature { grid-template-columns: 1fr; } .project-image { min-height: 400px; } .gallery { grid-template-columns: 1fr; gap: 45px; } .gallery-intro { padding-left: 0; } }
 @media (max-width: 600px) { .hero { min-height: 800px; padding-top: 130px; } .hero-copy { width: 100%; } h1 { font-size: clamp(4rem,18vw,6rem); } .hero-portrait { opacity: .24; width: 55%; right: -10px; bottom: 130px; } .hero-footer { left: 8vw; right: 8vw; font-size: 8px; } .scroll-hint { display: none; } .section-light, .section-dark, .section-blue { padding-left: 7vw; padding-right: 7vw; padding-bottom: 82px; } .section-label { padding-top: 20px; } .about-layout, .experience-layout, .skills-layout, .contact-layout, .projects-head, .achievements-head { margin-top: 58px; } .about-facts { gap: 10px; } .about-facts strong { font-size: 20px; } .about-facts span { font-size: 9px; } .timeline article { grid-template-columns: 1fr; gap: 10px; } .project-switcher { overflow-x: auto; } .project-switcher button { min-width: 160px; } .project-info { padding: 35px 25px; } .achievements-head { display: block; } .achievements-head img { width: 100%; height: 180px; margin-top: 25px; } .award-row { grid-template-columns: 45px 1fr 92px 16px; gap: 10px; } .award-placeholder { grid-column: 3; grid-row: 1 / span 2; } .award-pair { grid-column: 3; grid-row: 1 / span 2; } .award-row p { grid-column: 2 / 3; margin-top: -7px; } .gallery { padding: 75px 7vw; } .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 170px 170px; } .gallery-wide { grid-row: auto; grid-column: span 2; } footer { margin-top: 70px; display: block; line-height: 2.2; } footer span { display: block; } }
 @media (prefers-reduced-motion: reduce) { *, *:before, *:after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+
+/* Design: Système Signal — Leadership devient une interface de transmission; Awards privilégie des cartes de preuve larges, une lumière ivoire contrôlée et un cobalt réservé aux états actifs. */
+.leadership { padding-top: 1px; }
+.leadership-layout { max-width: 1080px; margin: 86px auto 0; display: grid; grid-template-columns: 40% 1fr; gap: 10%; }
+.leadership .section-lede { max-width: 350px; }
+.leadership-stack { border-top: 1px solid var(--line); }
+.leadership-card { display: grid; grid-template-columns: 62px 1fr; gap: 18px; padding: 28px 0 30px; border-bottom: 1px solid var(--line); position: relative; }
+.leadership-card::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: var(--cobalt); transform: scaleY(0); transform-origin: top; transition: transform .25s var(--ease-out); }
+.leadership-card:hover::before { transform: scaleY(1); }
+.leadership-index { color: var(--cobalt); font: 500 11px var(--mono); letter-spacing: .08em; padding-top: 4px; }
+.leadership-card h3 { font: 600 24px var(--display); letter-spacing: -.04em; margin-bottom: 8px; }
+.leadership-card .company { color: #6b7078 !important; margin-bottom: 14px; }
+.leadership-card p:not(.company) { color: #60666e; line-height: 1.65; font-size: 14px; max-width: 520px; }
+.achievements { background: linear-gradient(115deg, #141820 0%, #1a202b 58%, #202631 100%); border-left: 4px solid var(--cobalt); }
+.achievements-head { margin-bottom: 64px; }
+.achievements-head img { width: 320px; height: 190px; border: 1px solid rgba(180,227,74,.35); padding: 5px; background: rgba(255,255,255,.04); }
+.award-list { border-top: 1px solid rgba(255,255,255,.28); }
+.award-row { grid-template-columns: 72px minmax(0,1fr) 250px 20px; align-items: start; gap: 24px; padding: 26px 0; }
+.award-year { padding-top: 5px; color: var(--green) !important; }
+.award-copy { min-width: 0; }
+.award-copy strong { display: block; font: 600 20px/1.05 var(--display); letter-spacing: -.03em; color: #fff; margin-bottom: 9px; }
+.award-copy p { color: rgba(255,255,255,.7); line-height: 1.55; max-width: 560px; }
+.award-pair, .award-placeholder { height: 116px; }
+.award-pair img { height: 116px; border-color: rgba(180,227,74,.65); box-shadow: 0 10px 20px rgba(0,0,0,.12); }
+.award-placeholder { background: rgba(255,255,255,.03); }
+.award-row > svg { margin-top: 5px; color: rgba(255,255,255,.65); }
+@media (max-width: 900px) {
+  .leadership-layout { grid-template-columns: 1fr; gap: 40px; }
+  .achievements-head img { width: min(46vw, 320px); height: 170px; }
+  .award-row { grid-template-columns: 56px minmax(0,1fr) 18px; gap: 16px; }
+  .award-pair, .award-placeholder { grid-column: 2 / -1; width: min(100%, 480px); height: 150px; margin-top: 6px; }
+  .award-pair img { height: 150px; }
+}
+@media (max-width: 600px) {
+  .leadership-card { grid-template-columns: 42px 1fr; gap: 12px; }
+  .leadership-card h3 { font-size: 20px; }
+  .achievements-head { align-items: start; flex-direction: column; gap: 24px; }
+  .achievements-head img { width: 100%; max-width: none; height: 180px; }
+  .award-row { grid-template-columns: 44px minmax(0,1fr); gap: 12px; }
+  .award-row > svg { display: none; }
+  .award-pair, .award-placeholder { grid-column: 2; width: 100%; height: 124px; }
+  .award-pair img { height: 124px; }
+  .award-copy strong { font-size: 18px; }
+}
+
+/* Design: Système Signal — les responsabilités JESA se lisent comme un protocole : rythme court, repères cobalt et densité maîtrisée. */
+.experience-points { list-style: none; padding: 0; margin: 18px 0 20px; display: grid; gap: 9px; }
+.experience-points li { color: #9ca0a9; font-size: 13px; line-height: 1.55; padding-left: 18px; position: relative; }
+.experience-points li::before { content: '↳'; position: absolute; left: 0; color: var(--cobalt); font: 12px var(--mono); }
+@media (max-width: 600px) { .experience-points li { font-size: 12px; } }
