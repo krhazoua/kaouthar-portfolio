@@ -101,3 +101,7 @@
 - [x] Associer les prix demandés à leurs URLs LinkedIn correspondantes.
 - [x] Rendre les lignes cliquables avec ouverture sécurisée dans un nouvel onglet.
 - [x] Laisser JNITI non cliquable et vérifier tous les liens.
+
+- [x] Ajouter l’infobulle « Voir sur LinkedIn » au survol des prix cliquables.
+- [x] Vérifier que JNITI reste sans infobulle et sans lien.
+- [x] Vérifier le rendu desktop/mobile après l’ajout.

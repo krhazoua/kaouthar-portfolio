@@ -25,7 +25,7 @@ type Award = readonly [year: string, title: string, event: string, href?: string
 function AwardRow({ award }: { award: Award }) {
   const [year, title, event, href] = award;
   const content = <><span className="award-year">{year}</span><div className="award-copy"><strong>{title}<ArrowUpRight className="award-title-arrow" size={14} aria-hidden="true" /></strong><p>{event}</p></div><ArrowUpRight size={16} /></>;
-  return href ? <a className="award-row award-row-link" href={href} target="_blank" rel="noreferrer" aria-label={`Open ${title} on LinkedIn`}>{content}</a> : <div className="award-row">{content}</div>;
+  return href ? <a className="award-row award-row-link" href={href} target="_blank" rel="noreferrer" aria-label={`Open ${title} on LinkedIn`}>{content}<span className="award-link-tooltip" role="tooltip">Voir sur LinkedIn</span></a> : <div className="award-row">{content}</div>;
 }
 
 const projects = [
