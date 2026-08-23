@@ -1,0 +1,144 @@
+[lighthouse-desktop.json]
+
+ largest-contentful-paint-element Largest Contentful Paint element 3,580 ms
+{'type': 'table', 'headings': [{'key': 'node', 'valueType': 'node', 'label': 'Element'}], 'items': [{'node': {'type': 'node', 'lhId': 'page-0-SECTION', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,2,MAIN,0,SECTION', 'selector': 'div#root > div.site-shell > main > section#home', 'boundingRect': {'top': 0, 'bottom': 891, 'left': 0, 'right': 1335, 'width': 1335, 'height': 891}, 'snippet': '<section data-loc="client/src/pages/Home.tsx:133" id="home" class="hero">', 'nodeLabel': 'SYSTEM ACTIVE / CASABLANCA, MA\n\nKAOUTHAR RHAZOUANE — 2026\n\nFrom signal\nto impac…'}}]}
+{'type': 'table', 'headings': [{'key': 'phase', 'valueType': 'text', 'label': 'Phase'}, {'key': 'percent', 'valueType': 'text', 'label': '% of LCP'}, {'key': 'timing', 'valueType': 'ms', 'label': 'Timing'}], 'items': [{'phase': 'TTFB', 'timing': 173.955, 'percent': '5%'}, {'phase': 'Load Delay', 'timing': 400.4372879830389, 'percent': '11%'}, {'phase': 'Load Time', 'timing': 23.803490779872504, 'percent': '1%'}, {'phase': 'Render Delay', 'timing': 2980.235221237088, 'percent': '83%'}]}
+
+ render-blocking-resources Eliminate render-blocking resources Est savings of 340 ms
+savings 336 None
+{'url': 'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap', 'totalBytes': 1519, 'wastedMs': 218}
+
+ unused-javascript Reduce unused JavaScript Est savings of 956 KiB
+savings 760 979389
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/react-dom_client.js?v=d5016ff5', 'totalBytes': 1005983, 'wastedBytes': 482219, 'wastedPercent': 47.93510427114573, 'subItems': {'type': 'subitems', 'items': [{'source': '…react-dom@19.2.1_react@19.2.1/node_modules/react-dom/cjs/react-dom-client.development.js', 'sourceBytes': 992532, 'sourceWastedBytes': 479524}, {'source': '…scheduler@0.27.0/node_modules/scheduler/cjs/scheduler.development.js', 'sourceBytes': 11422, 'sourceWastedBytes': 2695}]}}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/', 'totalBytes': 366823, 'wastedBytes': 222728, 'wastedPercent': 60.718112004972426}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=d5016ff5', 'totalBytes': 119444, 'wastedBytes': 103324, 'wastedPercent': 86.50413582934262, 'subItems': {'type': 'subitems', 'items': [{'source': '…floating-ui+core@1.7.3/node_modules/@floating-ui/core/dist/floating-ui.core.mjs', 'sourceBytes': 23379, 'sourceWastedBytes': 23189}, {'source': '…floating-ui+dom@1.7.4/node_modules/@floating-ui/dom/dist/floating-ui.dom.mjs', 'sourceBytes': 20476, 'sourceWastedBytes': 19904}, {'source': '…radix-ui+react-tooltip@1.2.8_@types+react-dom@19.2.1_@types+react@19.2.1__@types+react_cf38e8bef4fd3f50a3a3839d1868f5b4/node_modules/@radix-ui/react-tooltip/src/tooltip.tsx', 'sourceBytes': 17160, 'sourceWastedBytes': 14684}, {'source': '…radix-ui+react-popper@1.2.8_@types+react-dom@19.2.1_@types+react@19.2.1__@types+react@_5e23a2e04f687b9473cf38c895236d04/node_modules/@radix-ui/react-popper/src/popper.tsx', 'sourceBytes': 8546, 'sourceWastedBytes': 7565}, {'source': '…radix-ui+react-dismissable-layer@1.1.11_@types+react-dom@19.2.1_@types+react@19.2.1__@_6938744f5e4e35f3d76d7cb8422ccfb4/node_modules/@radix-ui/react-dismissable-layer/src/dismissable-layer.tsx', 'sourceBytes': 8059, 'sourceWastedBytes': 7265}]}}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/chunk-SNLB5SHR.js?v=d5016ff5', 'totalBytes': 91328, 'wastedBytes': 87997, 'wastedPercent': 96.35270672740013, 'subItems': {'type': 'subitems', 'items': [{'source': '…default-config.ts', 'sourceBytes': 30142, 'sourceWastedBytes': 30117}, {'source': '…class-group-utils.ts', 'sourceBytes': 3598, 'sourceWastedBytes': 3333}, {'source': '…parse-class-name.ts', 'sourceBytes': 2525, 'sourceWastedBytes': 2346}, {'source': '…validators.ts', 'sourceBytes': 3461, 'sourceWastedBytes': 1996}, {'source': '…merge-classlist.ts', 'sourceBytes': 1907, 'sourceWastedBytes': 1851}]}}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/sonner.js?v=d5016ff5', 'totalBytes': 58511, 'wastedBytes': 34371, 'wastedPercent': 58.74280049905146, 'subItems': {'type': 'subitems', 'items': [{'source': '…', 'sourceBytes': 57933, 'sourceWastedBytes': 34371}]}}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/lucide-react.js?v=d5016ff5', 'totalBytes': 948595, 'wastedBytes': 24404, 'wastedPercent': 2.572646914647452, 'subItems': {'type': 'subitems', 'items': [{'source': '…lucide-react/dist/esm/icons/index.js', 'sourceBytes': 48861, 'sourceWastedBytes': 24404}]}}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/chunk-HLYKEPLF.js?v=d5016ff5', 'totalBytes': 45826, 'wastedBytes': 24346, 'wastedPercent': 53.12704578187055, 'subItems': {'type': 'subitems', 'items': [{'source': '…cjs/react.development.js', 'sourceBytes': 44925, 'sourceWastedBytes': 24346}]}}
+
+ unused-css-rules Reduce unused CSS Est savings of 17 KiB
+savings 0 17044
+{'url': '/*! tailwindcss v4.1.14 | MIT License | https://tailwindcss.com */\n@layer properties;\n@layer theme,…', 'wastedBytes': 17044, 'wastedPercent': 53.693435991783964, 'totalBytes': 31743}
+
+ uses-long-cache-ttl Uses efficient cache policy on static assets 0 resources found
+
+ unminified-javascript Minify JavaScript Est savings of 1,144 KiB
+savings 910 1171117
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/react-dom_client.js?v=d5016ff5', 'totalBytes': 1006052, 'wastedBytes': 306779, 'wastedPercent': 30.493358237664058}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/lucide-react.js?v=d5016ff5', 'totalBytes': 948595, 'wastedBytes': 292576, 'wastedPercent': 30.843088989505528}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@vite/client', 'totalBytes': 177015, 'wastedBytes': 149741, 'wastedPercent': 84.59226619213061}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/src/pages/Home.tsx?t=1787486967074', 'totalBytes': 212974, 'wastedBytes': 117946, 'wastedPercent': 55.38053795981279}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@react-refresh', 'totalBytes': 111894, 'wastedBytes': 101665, 'wastedPercent': 90.85831233131356}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/chunk-SNLB5SHR.js?v=d5016ff5', 'totalBytes': 91328, 'wastedBytes': 48968, 'wastedPercent': 53.61772950245269}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=d5016ff5', 'totalBytes': 119444, 'wastedBytes': 31701, 'wastedPercent': 26.54047084826362}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/src/imageAssets.ts', 'totalBytes': 29394, 'wastedBytes': 19729, 'wastedPercent': 67.11913996053616}
+
+ uses-text-compression Enable text compression Est savings of 2,763 KiB
+savings 2230 2829442
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/react-dom_client.js?v=d5016ff5', 'totalBytes': 1006052, 'wastedBytes': 835220}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/lucide-react.js?v=d5016ff5', 'totalBytes': 948595, 'wastedBytes': 785827}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/', 'totalBytes': 369068, 'wastedBytes': 262976}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/src/pages/Home.tsx?t=1787486967074', 'totalBytes': 212974, 'wastedBytes': 175478}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/src/index.css?t=1787486967074', 'totalBytes': 168702, 'wastedBytes': 144078}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@vite/client', 'totalBytes': 177015, 'wastedBytes': 140148}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=d5016ff5', 'totalBytes': 119444, 'wastedBytes': 93275}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@react-refresh', 'totalBytes': 111894, 'wastedBytes': 87799}
+
+ total-byte-weight Avoid enormous network payloads Total size was 3,943 KiB
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/react-dom_client.js?v=d5016ff5', 'totalBytes': 1007373}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/lucide-react.js?v=d5016ff5', 'totalBytes': 949870}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/', 'totalBytes': 369759}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/src/pages/Home.tsx?t=1787486967074', 'totalBytes': 213408}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@vite/client', 'totalBytes': 177420}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/src/index.css?t=1787486967074', 'totalBytes': 169081}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=d5016ff5', 'totalBytes': 119772}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@react-refresh', 'totalBytes': 112191}
+
+ modern-image-formats Serve images in next-gen formats 
+
+ uses-responsive-images Properly size images 
+
+ offscreen-images Defer offscreen images 
+
+ mainthread-work-breakdown Minimizes main-thread work 0.8 s
+{'group': 'styleLayout', 'groupLabel': 'Style & Layout', 'duration': 343.031}
+{'group': 'other', 'groupLabel': 'Other', 'duration': 281.4369999999989}
+{'group': 'scriptEvaluation', 'groupLabel': 'Script Evaluation', 'duration': 160.0719999999996}
+{'group': 'scriptParseCompile', 'groupLabel': 'Script Parsing & Compilation', 'duration': 25.984000000000005}
+{'group': 'paintCompositeRender', 'groupLabel': 'Rendering', 'duration': 11.794}
+{'group': 'parseHTML', 'groupLabel': 'Parse HTML & CSS', 'duration': 9.059000000000001}
+{'group': 'garbageCollection', 'groupLabel': 'Garbage Collection', 'duration': 7.337999999999997}
+[lighthouse-mobile.json]
+
+ largest-contentful-paint-element Largest Contentful Paint element 19,960 ms
+{'type': 'table', 'headings': [{'key': 'node', 'valueType': 'node', 'label': 'Element'}], 'items': [{'node': {'type': 'node', 'lhId': 'page-0-SECTION', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,2,MAIN,0,SECTION', 'selector': 'div#root > div.site-shell > main > section#home', 'boundingRect': {'top': 0, 'bottom': 813, 'left': 0, 'right': 412, 'width': 412, 'height': 813}, 'snippet': '<section data-loc="client/src/pages/Home.tsx:133" id="home" class="hero">', 'nodeLabel': 'SYSTEM ACTIVE / CASABLANCA, MA\n\nKAOUTHAR RHAZOUANE — 2026\n\nFrom signal\nto impac…'}}]}
+{'type': 'table', 'headings': [{'key': 'phase', 'valueType': 'text', 'label': 'Phase'}, {'key': 'percent', 'valueType': 'text', 'label': '% of LCP'}, {'key': 'timing', 'valueType': 'ms', 'label': 'Timing'}], 'items': [{'phase': 'TTFB', 'timing': 611.9905, 'percent': '3%'}, {'phase': 'Load Delay', 'timing': 3298.2270479835533, 'percent': '17%'}, {'phase': 'Load Time', 'timing': 163.54994399184307, 'percent': '1%'}, {'phase': 'Render Delay', 'timing': 15888.223008024604, 'percent': '80%'}]}
+
+ render-blocking-resources Eliminate render-blocking resources Est savings of 1,460 ms
+savings 1456 None
+{'url': 'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap', 'totalBytes': 1519, 'wastedMs': 771}
+
+ unused-javascript Reduce unused JavaScript Est savings of 957 KiB
+savings 4800 979921
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/react-dom_client.js?v=d5016ff5', 'totalBytes': 1005983, 'wastedBytes': 482751, 'wastedPercent': 47.98798786858227, 'subItems': {'type': 'subitems', 'items': [{'source': '…react-dom@19.2.1_react@19.2.1/node_modules/react-dom/cjs/react-dom-client.development.js', 'sourceBytes': 992532, 'sourceWastedBytes': 480056}, {'source': '…scheduler@0.27.0/node_modules/scheduler/cjs/scheduler.development.js', 'sourceBytes': 11422, 'sourceWastedBytes': 2695}]}}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/', 'totalBytes': 366823, 'wastedBytes': 222728, 'wastedPercent': 60.718112004972426}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=d5016ff5', 'totalBytes': 119444, 'wastedBytes': 103324, 'wastedPercent': 86.50413582934262, 'subItems': {'type': 'subitems', 'items': [{'source': '…floating-ui+core@1.7.3/node_modules/@floating-ui/core/dist/floating-ui.core.mjs', 'sourceBytes': 23379, 'sourceWastedBytes': 23189}, {'source': '…floating-ui+dom@1.7.4/node_modules/@floating-ui/dom/dist/floating-ui.dom.mjs', 'sourceBytes': 20476, 'sourceWastedBytes': 19904}, {'source': '…radix-ui+react-tooltip@1.2.8_@types+react-dom@19.2.1_@types+react@19.2.1__@types+react_cf38e8bef4fd3f50a3a3839d1868f5b4/node_modules/@radix-ui/react-tooltip/src/tooltip.tsx', 'sourceBytes': 17160, 'sourceWastedBytes': 14684}, {'source': '…radix-ui+react-popper@1.2.8_@types+react-dom@19.2.1_@types+react@19.2.1__@types+react@_5e23a2e04f687b9473cf38c895236d04/node_modules/@radix-ui/react-popper/src/popper.tsx', 'sourceBytes': 8546, 'sourceWastedBytes': 7565}, {'source': '…radix-ui+react-dismissable-layer@1.1.11_@types+react-dom@19.2.1_@types+react@19.2.1__@_6938744f5e4e35f3d76d7cb8422ccfb4/node_modules/@radix-ui/react-dismissable-layer/src/dismissable-layer.tsx', 'sourceBytes': 8059, 'sourceWastedBytes': 7265}]}}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/chunk-SNLB5SHR.js?v=d5016ff5', 'totalBytes': 91328, 'wastedBytes': 87997, 'wastedPercent': 96.35270672740013, 'subItems': {'type': 'subitems', 'items': [{'source': '…default-config.ts', 'sourceBytes': 30142, 'sourceWastedBytes': 30117}, {'source': '…class-group-utils.ts', 'sourceBytes': 3598, 'sourceWastedBytes': 3333}, {'source': '…parse-class-name.ts', 'sourceBytes': 2525, 'sourceWastedBytes': 2346}, {'source': '…validators.ts', 'sourceBytes': 3461, 'sourceWastedBytes': 1996}, {'source': '…merge-classlist.ts', 'sourceBytes': 1907, 'sourceWastedBytes': 1851}]}}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/sonner.js?v=d5016ff5', 'totalBytes': 58511, 'wastedBytes': 34371, 'wastedPercent': 58.74280049905146, 'subItems': {'type': 'subitems', 'items': [{'source': '…', 'sourceBytes': 57933, 'sourceWastedBytes': 34371}]}}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/lucide-react.js?v=d5016ff5', 'totalBytes': 948595, 'wastedBytes': 24404, 'wastedPercent': 2.572646914647452, 'subItems': {'type': 'subitems', 'items': [{'source': '…lucide-react/dist/esm/icons/index.js', 'sourceBytes': 48861, 'sourceWastedBytes': 24404}]}}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/chunk-HLYKEPLF.js?v=d5016ff5', 'totalBytes': 45826, 'wastedBytes': 24346, 'wastedPercent': 53.12704578187055, 'subItems': {'type': 'subitems', 'items': [{'source': '…cjs/react.development.js', 'sourceBytes': 44925, 'sourceWastedBytes': 24346}]}}
+
+ unused-css-rules Reduce unused CSS Est savings of 15 KiB
+savings 0 15742
+{'url': '/*! tailwindcss v4.1.14 | MIT License | https://tailwindcss.com */\n@layer properties;\n@layer theme,…', 'wastedBytes': 15742, 'wastedPercent': 49.59360862935847, 'totalBytes': 31743}
+
+ uses-long-cache-ttl Uses efficient cache policy on static assets 0 resources found
+
+ unminified-javascript Minify JavaScript Est savings of 1,144 KiB
+savings 5700 1171117
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/react-dom_client.js?v=d5016ff5', 'totalBytes': 1006052, 'wastedBytes': 306779, 'wastedPercent': 30.493358237664058}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/lucide-react.js?v=d5016ff5', 'totalBytes': 948595, 'wastedBytes': 292576, 'wastedPercent': 30.843088989505528}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@vite/client', 'totalBytes': 177015, 'wastedBytes': 149741, 'wastedPercent': 84.59226619213061}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/src/pages/Home.tsx?t=1787486967074', 'totalBytes': 212974, 'wastedBytes': 117946, 'wastedPercent': 55.38053795981279}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@react-refresh', 'totalBytes': 111894, 'wastedBytes': 101665, 'wastedPercent': 90.85831233131356}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/chunk-SNLB5SHR.js?v=d5016ff5', 'totalBytes': 91328, 'wastedBytes': 48968, 'wastedPercent': 53.61772950245269}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=d5016ff5', 'totalBytes': 119444, 'wastedBytes': 31701, 'wastedPercent': 26.54047084826362}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/src/imageAssets.ts', 'totalBytes': 29394, 'wastedBytes': 19729, 'wastedPercent': 67.11913996053616}
+
+ uses-text-compression Enable text compression Est savings of 2,763 KiB
+savings 13870 2829442
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/react-dom_client.js?v=d5016ff5', 'totalBytes': 1006052, 'wastedBytes': 835220}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/lucide-react.js?v=d5016ff5', 'totalBytes': 948595, 'wastedBytes': 785827}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/', 'totalBytes': 369068, 'wastedBytes': 262976}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/src/pages/Home.tsx?t=1787486967074', 'totalBytes': 212974, 'wastedBytes': 175478}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/src/index.css?t=1787486967074', 'totalBytes': 168702, 'wastedBytes': 144078}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@vite/client', 'totalBytes': 177015, 'wastedBytes': 140148}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=d5016ff5', 'totalBytes': 119444, 'wastedBytes': 93275}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@react-refresh', 'totalBytes': 111894, 'wastedBytes': 87799}
+
+ total-byte-weight Avoid enormous network payloads Total size was 3,931 KiB
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/react-dom_client.js?v=d5016ff5', 'totalBytes': 1007435}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/lucide-react.js?v=d5016ff5', 'totalBytes': 950005}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/', 'totalBytes': 369687}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/src/pages/Home.tsx?t=1787486967074', 'totalBytes': 213399}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@vite/client', 'totalBytes': 177411}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/src/index.css?t=1787486967074', 'totalBytes': 169071}
+{'url': 'https://d36hbw14aib5lz.cloudfront.net/310519663887426210/gmtmGRbZvQJxTG9eAcggWz/pasted_file_NH3PQa_image_a15be003_w800_a5baf47f.webp?Expires=1787490814&Signature=WEzxA7Zi1Ury7dja7~G3ZCfhr5qHA9ykZ7X8aaV7uouTjqKjppjEax3B4Dmwn3JGo-nccRM5SyGV-y6VRoi8j~tUx41Z88oy-lmvtRrnrMvyTPo-U8w4y3N~eywJshHFX8VyDPeiVp0Xq9WUwUZ6SQtbmfSfF94pm0~jmhAHK7PBE~uKUnw9pBssduBjQ9u58CeTqeR7ktTsYUsR75JTc-FRcVoyyp9RLlbuO-WmLqNBjSXxSgqoeHkfpz7cvzCHV6xP8b9~WyfpovE5yivjrt-K9dEBLby1druzVVauTCysdm3HU2mW1G8kjPjtiMJ-UQIzS4q5zeRk3IHeCrQEFw__&Key-Pair-Id=K1MP89RTKNH4J', 'totalBytes': 148539}
+{'url': 'https://3000-i5hqk09hqiesgtm5muu33-5195624c.us5.manus.computer/@fs/home/ubuntu/kaouthar-portfolio/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=d5016ff5', 'totalBytes': 119790}
+
+ modern-image-formats Serve images in next-gen formats 
+
+ uses-responsive-images Properly size images 
+
+ offscreen-images Defer offscreen images 
+
+ mainthread-work-breakdown Minimize main-thread work 3.1 s
+{'group': 'styleLayout', 'groupLabel': 'Style & Layout', 'duration': 1164.692}
+{'group': 'other', 'groupLabel': 'Other', 'duration': 1036.1759999999986}
+{'group': 'scriptEvaluation', 'groupLabel': 'Script Evaluation', 'duration': 628.6639999999984}
+{'group': 'scriptParseCompile', 'groupLabel': 'Script Parsing & Compilation', 'duration': 107.188}
+{'group': 'paintCompositeRender', 'groupLabel': 'Rendering', 'duration': 59.60799999999998}
+{'group': 'parseHTML', 'groupLabel': 'Parse HTML & CSS', 'duration': 51.43600000000001}
+{'group': 'garbageCollection', 'groupLabel': 'Garbage Collection', 'duration': 27.115999999999996}

@@ -1,0 +1,112 @@
+[lighthouse-production-desktop.json]
+
+ largest-contentful-paint-element Largest Contentful Paint element 2,060 ms
+{'type': 'table', 'headings': [{'key': 'node', 'valueType': 'node', 'label': 'Element'}], 'items': [{'node': {'type': 'node', 'lhId': 'page-0-H1', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,2,MAIN,0,SECTION,1,DIV,2,H1', 'selector': 'main > section#home > div.hero-copy > h1', 'boundingRect': {'top': 235, 'bottom': 462, 'left': 122, 'right': 733, 'width': 612, 'height': 227}, 'snippet': '<h1 data-loc="client/src/pages/Home.tsx:138">', 'nodeLabel': 'From signal\nto impact.'}}]}
+{'type': 'table', 'headings': [{'key': 'phase', 'valueType': 'text', 'label': 'Phase'}, {'key': 'percent', 'valueType': 'text', 'label': '% of LCP'}, {'key': 'timing', 'valueType': 'ms', 'label': 'Timing'}], 'items': [{'phase': 'TTFB', 'timing': 123.67965, 'percent': '6%'}, {'phase': 'Load Delay', 'timing': 0, 'percent': '0%'}, {'phase': 'Load Time', 'timing': 0, 'percent': '0%'}, {'phase': 'Render Delay', 'timing': 1935.199125, 'percent': '94%'}]}
+
+ render-blocking-resources Eliminate render-blocking resources Est savings of 320 ms
+savings 320 None
+{'url': 'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap', 'totalBytes': 1519, 'wastedMs': 222}
+{'url': 'http://localhost:4173/assets/index-BMrABIX1.css', 'totalBytes': 123270, 'wastedMs': 324}
+
+ unused-javascript Reduce unused JavaScript Est savings of 482 KiB
+savings 440 493386
+{'url': 'http://localhost:4173/assets/index-2g-3awrB.js', 'totalBytes': 626187, 'wastedBytes': 268621, 'wastedPercent': 42.89788833048275}
+{'url': 'http://localhost:4173/', 'totalBytes': 366824, 'wastedBytes': 224765, 'wastedPercent': 61.27325365843021}
+
+ unused-css-rules Reduce unused CSS Est savings of 58 KiB
+savings 40 59888
+{'url': 'http://localhost:4173/assets/index-BMrABIX1.css', 'wastedBytes': 59888, 'wastedPercent': 48.70921039789179, 'totalBytes': 122950}
+
+ uses-long-cache-ttl Uses efficient cache policy on static assets 0 resources found
+
+ unminified-javascript Minify JavaScript Est savings of 10 KiB
+savings 0 10169
+{'url': 'http://localhost:4173/__manus__/debug-collector.js', 'totalBytes': 25168, 'wastedBytes': 10169, 'wastedPercent': 40.40295660467335}
+
+ uses-text-compression Enable text compression Est savings of 817 KiB
+savings 640 837068
+{'url': 'http://localhost:4173/assets/index-2g-3awrB.js', 'totalBytes': 626426, 'wastedBytes': 453376}
+{'url': 'http://localhost:4173/', 'totalBytes': 368896, 'wastedBytes': 262893}
+{'url': 'http://localhost:4173/assets/index-BMrABIX1.css', 'totalBytes': 122950, 'wastedBytes': 101336}
+{'url': 'http://localhost:4173/__manus__/debug-collector.js', 'totalBytes': 25168, 'wastedBytes': 19463}
+
+ total-byte-weight Avoids enormous network payloads Total size was 2,570 KiB
+{'url': 'http://localhost:4173/assets/index-2g-3awrB.js', 'totalBytes': 626760}
+{'url': 'http://localhost:4173/', 'totalBytes': 369217}
+{'url': 'http://localhost:4173/manus-storage/kaouthar-mark_63752768.png', 'totalBytes': 369217}
+{'url': 'http://localhost:4173/manus-storage/kaouthar-engineering-grid_123102cf.png', 'totalBytes': 368896}
+{'url': 'http://localhost:4173/manus-storage/pasted_file_NH3PQa_image_a15be003_w480_2ddd9a65.webp', 'totalBytes': 368896}
+{'url': 'http://localhost:4173/manus-storage/portrait_89c0c2e8_w640_29af8865.webp', 'totalBytes': 134847}
+{'url': 'http://localhost:4173/assets/index-BMrABIX1.css', 'totalBytes': 123270}
+{'url': 'http://localhost:4173/manus-storage/am-mechatronics_b80e96e6_w200_d059406b.webp', 'totalBytes': 69311}
+
+ modern-image-formats Serve images in next-gen formats 
+
+ uses-responsive-images Properly size images 
+
+ offscreen-images Defer offscreen images 
+
+ mainthread-work-breakdown Minimizes main-thread work 0.5 s
+{'group': 'styleLayout', 'groupLabel': 'Style & Layout', 'duration': 283.834}
+{'group': 'scriptEvaluation', 'groupLabel': 'Script Evaluation', 'duration': 124.79300000000016}
+{'group': 'other', 'groupLabel': 'Other', 'duration': 73.35600000000017}
+{'group': 'scriptParseCompile', 'groupLabel': 'Script Parsing & Compilation', 'duration': 20.670999999999996}
+{'group': 'parseHTML', 'groupLabel': 'Parse HTML & CSS', 'duration': 11.785}
+{'group': 'paintCompositeRender', 'groupLabel': 'Rendering', 'duration': 11.281}
+[lighthouse-production-mobile.json]
+
+ largest-contentful-paint-element Largest Contentful Paint element 11,010 ms
+{'type': 'table', 'headings': [{'key': 'node', 'valueType': 'node', 'label': 'Element'}], 'items': [{'node': {'type': 'node', 'lhId': 'page-0-H1', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,2,MAIN,0,SECTION,1,DIV,2,H1', 'selector': 'main > section#home > div.hero-copy > h1', 'boundingRect': {'top': 235, 'bottom': 360, 'left': 33, 'right': 379, 'width': 346, 'height': 125}, 'snippet': '<h1 data-loc="client/src/pages/Home.tsx:138">', 'nodeLabel': 'From signal\nto impact.'}}]}
+{'type': 'table', 'headings': [{'key': 'phase', 'valueType': 'text', 'label': 'Phase'}, {'key': 'percent', 'valueType': 'text', 'label': '% of LCP'}, {'key': 'timing', 'valueType': 'ms', 'label': 'Timing'}], 'items': [{'phase': 'TTFB', 'timing': 452.25935, 'percent': '4%'}, {'phase': 'Load Delay', 'timing': 0, 'percent': '0%'}, {'phase': 'Load Time', 'timing': 0, 'percent': '0%'}, {'phase': 'Render Delay', 'timing': 10557.5187, 'percent': '96%'}]}
+
+ render-blocking-resources Eliminate render-blocking resources Est savings of 1,050 ms
+savings 1050 None
+{'url': 'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap', 'totalBytes': 1519, 'wastedMs': 767}
+{'url': 'http://localhost:4173/assets/index-BMrABIX1.css', 'totalBytes': 123270, 'wastedMs': 1802}
+
+ unused-javascript Reduce unused JavaScript Est savings of 482 KiB
+savings 2400 493386
+{'url': 'http://localhost:4173/assets/index-2g-3awrB.js', 'totalBytes': 626187, 'wastedBytes': 268621, 'wastedPercent': 42.89788833048275}
+{'url': 'http://localhost:4173/', 'totalBytes': 366824, 'wastedBytes': 224765, 'wastedPercent': 61.27325365843021}
+
+ unused-css-rules Reduce unused CSS Est savings of 53 KiB
+savings 300 54708
+{'url': 'http://localhost:4173/assets/index-BMrABIX1.css', 'wastedBytes': 54708, 'wastedPercent': 44.49604710934704, 'totalBytes': 122950}
+
+ uses-long-cache-ttl Uses efficient cache policy on static assets 0 resources found
+
+ unminified-javascript Minify JavaScript Est savings of 10 KiB
+savings 0 10169
+{'url': 'http://localhost:4173/__manus__/debug-collector.js', 'totalBytes': 25168, 'wastedBytes': 10169, 'wastedPercent': 40.40295660467335}
+
+ uses-text-compression Enable text compression Est savings of 817 KiB
+savings 3900 837068
+{'url': 'http://localhost:4173/assets/index-2g-3awrB.js', 'totalBytes': 626426, 'wastedBytes': 453376}
+{'url': 'http://localhost:4173/', 'totalBytes': 368896, 'wastedBytes': 262893}
+{'url': 'http://localhost:4173/assets/index-BMrABIX1.css', 'totalBytes': 122950, 'wastedBytes': 101336}
+{'url': 'http://localhost:4173/__manus__/debug-collector.js', 'totalBytes': 25168, 'wastedBytes': 19463}
+
+ total-byte-weight Avoids enormous network payloads Total size was 2,663 KiB
+{'url': 'http://localhost:4173/assets/index-2g-3awrB.js', 'totalBytes': 626760}
+{'url': 'http://localhost:4173/', 'totalBytes': 369217}
+{'url': 'http://localhost:4173/manus-storage/kaouthar-mark_63752768.png', 'totalBytes': 369217}
+{'url': 'http://localhost:4173/manus-storage/am-mechatronics_b80e96e6_w200_d059406b.webp', 'totalBytes': 368896}
+{'url': 'http://localhost:4173/manus-storage/destination-succes_fc4364b5_w200_ee90210c.webp', 'totalBytes': 368896}
+{'url': 'http://localhost:4173/manus-storage/pasted_file_NH3PQa_image_a15be003_w800_a5baf47f.webp', 'totalBytes': 368896}
+{'url': 'http://localhost:4173/assets/index-BMrABIX1.css', 'totalBytes': 123270}
+{'url': 'https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYbSB4Zh.woff2', 'totalBytes': 40376}
+
+ modern-image-formats Serve images in next-gen formats 
+
+ uses-responsive-images Properly size images 
+
+ offscreen-images Defer offscreen images 
+
+ mainthread-work-breakdown Minimizes main-thread work 2.0 s
+{'group': 'styleLayout', 'groupLabel': 'Style & Layout', 'duration': 1036.336}
+{'group': 'scriptEvaluation', 'groupLabel': 'Script Evaluation', 'duration': 484.39600000000115}
+{'group': 'other', 'groupLabel': 'Other', 'duration': 262.644000000001}
+{'group': 'scriptParseCompile', 'groupLabel': 'Script Parsing & Compilation', 'duration': 80.836}
+{'group': 'parseHTML', 'groupLabel': 'Parse HTML & CSS', 'duration': 51.164}
+{'group': 'paintCompositeRender', 'groupLabel': 'Rendering', 'duration': 43.231999999999985}

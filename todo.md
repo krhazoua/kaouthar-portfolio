@@ -109,3 +109,12 @@
 - [x] Auditer le poids, le format et le chargement de l’image Green Hydrogen Camp.
 - [x] Optimiser uniquement sa livraison sans changer sa qualité perçue ni son affichage.
 - [x] Comparer son chargement avant/après et vérifier le build.
+
+- [x] Exécuter Lighthouse sur la page actuelle en desktop et mobile.
+- [x] Analyser les métriques et opportunités de chargement.
+- [x] Documenter les recommandations sans modifier le portfolio.
+
+- [x] Auditer le build et les réponses serveur avant optimisation.
+- [x] Appliquer compression, réduction du payload et amélioration du chemin critique.
+- [x] Rejouer Lighthouse desktop/mobile et comparer les résultats.
+- [x] Vérifier qu’aucune régression visuelle ou fonctionnelle n’est introduite.

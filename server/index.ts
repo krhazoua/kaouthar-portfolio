@@ -1,3 +1,4 @@
+import compression from "compression";
 import express from "express";
 import { createServer } from "http";
 import path from "path";
@@ -16,7 +17,12 @@ async function startServer() {
       ? path.resolve(__dirname, "public")
       : path.resolve(__dirname, "..", "dist", "public");
 
-  app.use(express.static(staticPath));
+  // Compress text responses; image formats remain untouched.
+  app.use(compression({ threshold: 0 }));
+
+  // Hashed build assets can be cached safely for a year.
+  app.use("/assets", express.static(path.join(staticPath, "assets"), { maxAge: "1y", immutable: true }));
+  app.use(express.static(staticPath, { etag: true }));
 
   // Handle client-side routing - serve index.html for all routes
   app.get("*", (_req, res) => {
