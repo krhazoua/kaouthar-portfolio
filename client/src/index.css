@@ -140,3 +140,9 @@
 .project-gallery-hint { margin: 8px 0 0; color: #7a8087; font: 9px/1.4 var(--mono); letter-spacing: .06em; }
 .flagship-project .project-image { border-color: rgba(47,107,255,.55); box-shadow: 12px 12px 0 rgba(47,107,255,.10); }
 @media (max-width: 600px) { .project-gallery-head { align-items: flex-start; } .project-gallery-card { flex-basis: 84vw; aspect-ratio: 16 / 8; } .project-gallery-head strong { font-size: 12px; } .gallery-controls button { width: 28px; height: 28px; } }
+
+/* Design: Système Signal — Project 04 action is a clear outbound command, not a decorative button. */
+.project-action { display: inline-flex; align-items: center; justify-content: space-between; gap: 18px; width: fit-content; margin: 18px 0 2px; padding: 12px 14px; color: white; background: var(--cobalt); border: 1px solid var(--cobalt); font: 600 10px var(--mono); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; transition: transform .18s var(--ease-out), background .18s var(--ease-out), box-shadow .18s var(--ease-out); }
+.project-action:hover { color: white; background: #1d5be0; transform: translateY(-2px); box-shadow: 5px 5px 0 rgba(47,107,255,.16); }
+.project-action:active { transform: scale(.97); }
+@media (max-width: 600px) { .project-action { width: 100%; } }

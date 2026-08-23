@@ -37,6 +37,9 @@
 - [x] Vérifier le build et le rendu après réduction de la galerie.
 - [x] Conserver une seule image dans la galerie du projet 04 et retirer l’autre.
 - [x] Vérifier le build et le rendu après cette réduction finale.
+- [x] Vérifier et utiliser le lien LinkedIn fourni pour l’action du Projet 04.
+- [x] Ajouter le bouton d’action stylisé sous le Projet 04.
+- [x] Vérifier le build et le fonctionnement du lien.
 - [x] Remplacer la section Volunteering & Leadership par les trois expériences détaillées fournies.
 - [x] Ajouter les logos A&M Mechatronics, JLM ENSAM Casablanca et Destination succès avec une composition sophistiquée.
 - [x] Réattribuer les logos : rouge pour Technical Trainer, vert pour JLM ENSAM Casablanca, noir pour Destination succès.
