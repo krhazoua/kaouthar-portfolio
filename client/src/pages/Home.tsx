@@ -132,6 +132,7 @@ export default function Home() {
   const [mobileTechOpen, setMobileTechOpen] = useState(false);
   const [copiedProject, setCopiedProject] = useState<string | null>(null);
   const [contactOpen, setContactOpen] = useState(false);
+  const [contactEmailTouched, setContactEmailTouched] = useState(false);
   const [contactForm, setContactForm] = useState({ name: "", email: "", message: "" });
   const navigationCleanup = useRef<(() => void) | null>(null);
   const copyFeedbackTimer = useRef<number | null>(null);
@@ -151,11 +152,19 @@ export default function Home() {
   };
   const handleContactSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    const email = contactForm.email.trim();
+    const isEmailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if (!isEmailValid) {
+      setContactEmailTouched(true);
+      toast.error("Check your email", { description: "Enter a valid email address before sending.", duration: 2800 });
+      return;
+    }
     const subject = `Portfolio enquiry from ${contactForm.name}`;
-    const body = [`Name: ${contactForm.name}`, `Email: ${contactForm.email}`, "", contactForm.message].join("\n");
+    const body = [`Name: ${contactForm.name}`, `Email: ${email}`, "", contactForm.message].join("\n");
     const mailtoUrl = `mailto:rhazouanekaouthar@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     setContactOpen(false);
     setContactForm({ name: "", email: "", message: "" });
+    setContactEmailTouched(false);
     toast.success("Message ready to send", { description: "Your email client is opening now.", duration: 3200 });
     window.setTimeout(() => { window.location.href = mailtoUrl; }, 160);
   };
@@ -286,7 +295,7 @@ export default function Home() {
           </DialogHeader>
           <form className="contact-form" onSubmit={handleContactSubmit}>
             <div className="contact-form-field"><label htmlFor="contact-name">Name</label><input id="contact-name" name="name" type="text" value={contactForm.name} onChange={(event) => setContactForm((form) => ({ ...form, name: event.target.value }))} autoComplete="name" required /></div>
-            <div className="contact-form-field"><label htmlFor="contact-email">Email</label><input id="contact-email" name="email" type="email" value={contactForm.email} onChange={(event) => setContactForm((form) => ({ ...form, email: event.target.value }))} autoComplete="email" required /></div>
+            <div className="contact-form-field"><label htmlFor="contact-email">Email</label><input id="contact-email" name="email" type="email" value={contactForm.email} onChange={(event) => { setContactEmailTouched(true); setContactForm((form) => ({ ...form, email: event.target.value })); }} onBlur={() => setContactEmailTouched(true)} autoComplete="email" required aria-invalid={contactEmailTouched && contactForm.email.length > 0 && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contactForm.email.trim())} aria-describedby={contactEmailTouched && contactForm.email.length > 0 ? "contact-email-feedback" : undefined} className={contactEmailTouched && contactForm.email.length > 0 && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contactForm.email.trim()) ? "is-invalid" : contactEmailTouched && contactForm.email.length > 0 ? "is-valid" : ""} />{contactEmailTouched && contactForm.email.length > 0 ? <p id="contact-email-feedback" className={`contact-field-feedback ${/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contactForm.email.trim()) ? "valid" : "invalid"}`} aria-live="polite">{/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contactForm.email.trim()) ? <><Check size={12} aria-hidden="true" /> Email format looks good.</> : "Enter a valid email address."}</p> : null}</div>
             <div className="contact-form-field"><label htmlFor="contact-message">Message</label><textarea id="contact-message" name="message" value={contactForm.message} onChange={(event) => setContactForm((form) => ({ ...form, message: event.target.value }))} rows={5} required /></div>
             <DialogFooter className="contact-dialog-footer"><button type="submit" className="contact-submit">Prepare email <ArrowUpRight size={15} aria-hidden="true" /></button></DialogFooter>
           </form>

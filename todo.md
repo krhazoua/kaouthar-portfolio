@@ -182,3 +182,7 @@
 - [x] Analyser le flux de soumission actuel du formulaire.
 - [x] Ajouter une confirmation de succès visuelle après soumission.
 - [x] Vérifier l’accessibilité et le comportement de soumission.
+
+- [x] Analyser l’état actuel du formulaire et de la validation native.
+- [x] Implémenter la validation email en temps réel avec feedback accessible.
+- [x] Vérifier le feedback, la soumission bloquée et le responsive.

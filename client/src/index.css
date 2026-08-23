@@ -1110,3 +1110,24 @@
   .contact-form-field textarea,
   .contact-submit { transition: none; }
 }
+
+
+/* Système Signal live email validation — immediate, low-noise feedback with a clear accessible state. */
+.contact-form-field input.is-invalid {
+  border-color: #e77a83;
+}
+
+.contact-form-field input.is-valid {
+  border-color: var(--green);
+}
+
+.contact-field-feedback {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font: 500 10px/1.35 var(--mono);
+}
+
+.contact-field-feedback.valid { color: var(--green); }
+.contact-field-feedback.invalid { color: #ff9da5; }
