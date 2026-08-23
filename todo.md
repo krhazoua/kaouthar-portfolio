@@ -76,3 +76,10 @@
 - [x] Téléverser et intégrer le logo CIEC ENSAM Casablanca.
 - [x] Ajouter une section Volunteering & Leadership pour le rôle de President of CIEC.
 - [x] Agrandir les images des Awards et appliquer un traitement visuel plus élégant.
+
+- [x] Restaurer le checkpoint e2d3254d demandé par l’utilisateur.
+- [x] Vérifier l’état restauré et le build du portfolio.
+
+- [x] Auditer les règles restaurées de la section Proof points that count.
+- [x] Stabiliser le positionnement des images par compétition sans modifier le contenu.
+- [x] Vérifier le rendu desktop/mobile après correction.
