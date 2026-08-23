@@ -933,3 +933,36 @@
 @media (prefers-reduced-motion: reduce) {
   .contact-fab { transition: none; }
 }
+
+
+/* Système Signal FAB tooltip — hover/focus-only guidance that floats clear of the email action. */
+.contact-fab-tooltip {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 12px);
+  visibility: hidden;
+  padding: 8px 10px;
+  border: 1px solid rgba(180, 227, 74, .52);
+  background: #15171c;
+  color: #fff;
+  opacity: 0;
+  pointer-events: none;
+  white-space: nowrap;
+  font: 500 9px var(--mono);
+  letter-spacing: .06em;
+  line-height: 1;
+  text-transform: uppercase;
+  transform: translateY(4px);
+  transition: opacity .16s var(--ease-out), transform .16s var(--ease-out), visibility .16s var(--ease-out);
+}
+
+.contact-fab:hover .contact-fab-tooltip,
+.contact-fab:focus-visible .contact-fab-tooltip {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-fab-tooltip { transition: none; }
+}

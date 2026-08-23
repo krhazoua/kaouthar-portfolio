@@ -170,3 +170,7 @@
 - [x] Analyser les actions de contact et les zones fixes existantes.
 - [x] Implémenter un FAB email accessible et responsive.
 - [x] Vérifier l’accessibilité, les chevauchements et le rendu desktop/mobile.
+
+- [x] Analyser le FAB et les composants d’infobulle existants.
+- [x] Implémenter l’infobulle « Contact Kaouthar » au survol et au focus.
+- [x] Vérifier le rendu responsive et l’absence de débordement.
