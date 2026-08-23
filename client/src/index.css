@@ -108,3 +108,17 @@
 .project-flow span { display: block; margin-bottom: 7px; color: var(--cobalt); font: 600 9px/1.2 var(--mono); letter-spacing: .13em; }
 .project-flow p { margin: 0; color: #5c6470; font: 500 11px/1.65 var(--mono); }
 @media (max-width: 600px) { .hero-support { font-size: 12px; } .project-flow p { font-size: 10px; line-height: 1.7; } }
+
+/* Design: Système Signal — diagrammes natifs, sobres et lisibles; l’architecture reste une preuve éditable, pas une image décorative. */
+.architecture-diagram { margin: 24px 0 20px; padding: 15px 0 16px; border-top: 1px solid #d4d7d2; border-bottom: 1px solid #d4d7d2; position: relative; background-image: linear-gradient(rgba(47,107,255,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(47,107,255,.045) 1px, transparent 1px); background-size: 16px 16px; }
+.architecture-label { margin-bottom: 12px; color: var(--cobalt); font: 600 9px/1.2 var(--mono); letter-spacing: .14em; }
+.architecture-track { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+.architecture-step { display: flex; align-items: center; gap: 7px; min-width: 0; }
+.architecture-node { display: inline-flex; align-items: center; min-height: 31px; padding: 7px 9px; border: 1px solid #cbd0d5; background: rgba(249,250,248,.92); color: #27303a; font: 600 9px/1.25 var(--mono); letter-spacing: -.01em; }
+.architecture-step:first-child .architecture-node { border-color: var(--cobalt); box-shadow: 3px 3px 0 rgba(47,107,255,.12); }
+.architecture-arrow { color: var(--cobalt); font: 700 16px/1 var(--mono); }
+@media (max-width: 720px) { .architecture-track { display: grid; grid-template-columns: 1fr; gap: 4px; } .architecture-step { display: grid; grid-template-columns: 1fr; gap: 3px; } .architecture-node { width: 100%; } .architecture-arrow { transform: rotate(90deg); justify-self: center; height: 16px; } }
+
+/* Design: Système Signal — le CV devient l’action de sortie la plus nette du contact, traitée comme un bouton de commande plutôt qu’un lien secondaire. */
+.contact-actions .cv-link { background: var(--cobalt); color: white; border-color: var(--cobalt); padding: 16px 18px; box-shadow: 6px 6px 0 rgba(47,107,255,.14); }
+.contact-actions .cv-link:hover { background: #1d5be0; color: white; transform: translateY(-2px); }
