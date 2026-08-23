@@ -51,9 +51,6 @@ const projects = [
     gallery: [
       { src: `${A}pasted_file_9c3T7C_image_bf3a2d3b.png`, alt: "MES ERP compliance and standards dashboard" },
       { src: `${A}pasted_file_FhoQ8c_image_fcb6ebd9.png`, alt: "MES ERP stocks and movements dashboard" },
-      { src: `${A}pasted_file_mOMfNP_image_7793f9a3.png`, alt: "MES ERP production performance dashboard" },
-      { src: `${A}pasted_file_9VNMYr_image_0d289e3d.png`, alt: "MES ERP maintenance dashboard" },
-      { src: `${A}pasted_file_j2LDI8_image_5707ae2c.png`, alt: "MES ERP resources and skills dashboard" },
     ],
   },
 ];
@@ -86,7 +83,7 @@ function ArchitectureDiagram({ flow }: { flow: string }) {
 function ProjectGallery({ images, title }: { images: { src: string; alt: string }[]; title: string }) {
   const trackRef = useRef<HTMLDivElement>(null);
   const move = (direction: number) => trackRef.current?.scrollBy({ left: direction * 360, behavior: "smooth" });
-  return <div className="project-gallery"><div className="project-gallery-head"><div><span>PROJECT EVIDENCE / 04</span><strong>{title}</strong></div><div className="gallery-controls"><button type="button" onClick={() => move(-1)} aria-label="Previous project screenshot">←</button><button type="button" onClick={() => move(1)} aria-label="Next project screenshot">→</button></div></div><div className="project-gallery-track" ref={trackRef}>{images.map((image) => <button type="button" className="project-gallery-card" key={image.src} onClick={() => window.open(image.src, "_blank", "noopener,noreferrer")} aria-label={`Open larger view: ${image.alt}`}><img src={image.src} alt={image.alt} /></button>)}</div><p className="project-gallery-hint">Swipe or scroll horizontally to inspect each MES / ERP screen.</p></div>;
+  return <div className="project-gallery"><div className="project-gallery-head"><div><span>PROJECT EVIDENCE / 04</span><strong>{title}</strong></div><div className="gallery-controls"><button type="button" onClick={() => move(-1)} aria-label="Previous project screenshot">←</button><button type="button" onClick={() => move(1)} aria-label="Next project screenshot">→</button></div></div><div className="project-gallery-track" ref={trackRef}>{images.map((image) => <button type="button" className="project-gallery-card" key={image.src} onClick={() => window.open(image.src, "_blank", "noopener,noreferrer")} aria-label={`Open larger view: ${image.alt}`}><img src={image.src} alt={image.alt} /></button>)}</div><p className="project-gallery-hint">Swipe or scroll horizontally to inspect the two MES / ERP evidence screens.</p></div>;
 }
 
 export default function Home() {
