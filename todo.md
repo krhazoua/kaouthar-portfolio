@@ -256,3 +256,14 @@
 - [x] Générer des variantes mobiles WebP/AVIF de qualité adaptée.
 - [x] Mettre à jour le registre, `srcset` et `sizes` sans modifier l’apparence.
 - [x] Mesurer les tailles, vérifier la lisibilité mobile et le rendu responsive.
+
+## Relance Lighthouse mobile
+- [x] Exécuter un nouvel audit Lighthouse mobile sur l’aperçu live.
+- [x] Comparer Performance, LCP, FCP, TTI, poids réseau et accessibilité avec l’audit précédent.
+- [x] Documenter le gain réel et les limites de comparaison.
+
+## Optimisation JavaScript initial et LCP
+- [x] Auditer le bundle initial, les imports et les ressources LCP.
+- [x] Définir une stratégie de réduction du JavaScript sans régression.
+- [x] Appliquer les optimisations de découpage et de découverte LCP.
+- [x] Mesurer bundle, Lighthouse mobile et rendu responsive.

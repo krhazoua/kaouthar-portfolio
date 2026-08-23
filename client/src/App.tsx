@@ -1,5 +1,4 @@
 import { Toaster } from "@/components/ui/sonner";
-import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
@@ -30,10 +29,8 @@ function App() {
         defaultTheme="dark"
         switchable
       >
-        <TooltipProvider>
-          <Toaster position="bottom-right" visibleToasts={2} toastOptions={{ duration: 2200, classNames: { toast: "signal-toast", title: "signal-toast-title", description: "signal-toast-description" } }} />
-          <Router />
-        </TooltipProvider>
+        <Toaster position="bottom-right" visibleToasts={2} toastOptions={{ duration: 2200, classNames: { toast: "signal-toast", title: "signal-toast-title", description: "signal-toast-description" } }} />
+        <Router />
       </ThemeProvider>
     </ErrorBoundary>
   );

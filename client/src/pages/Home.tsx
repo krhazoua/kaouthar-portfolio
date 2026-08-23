@@ -1,12 +1,13 @@
 // Design: Système Signal — composition éditoriale asymétrique, fond graphite, accent Signal Cobalt, métadonnées monospaces.
-import { type FormEvent, useRef, useState } from "react";
+import { lazy, Suspense, type FormEvent, useRef, useState } from "react";
 import { ArrowUpRight, Check, ChevronDown, Copy, Download, ExternalLink, Github, Linkedin, Mail, Menu, Moon, Sun, X } from "lucide-react";
 import { getImageAsset } from "../imageAssets";
 import { toast } from "sonner";
-import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "../components/ui/dialog";
+import type { ContactFormState } from "../components/ContactDialog";
 import { useTheme } from "../contexts/ThemeContext";
 
 const A = "/manus-storage/";
+const LazyContactDialog = lazy(() => import("../components/ContactDialog"));
 
 type GalleryImage = { name: string; alt: string };
 
@@ -370,21 +371,17 @@ export default function Home() {
 
         <section id="contact" className="contact section-dark"><div className="contact-orbit" /><div className="section-label"><span>SYS / 10</span><span>OPEN CHANNEL</span></div><div className="contact-layout"><div><p className="kicker blue">10 — CONTACT</p><h2>Activate<br /><i>what’s next.</i></h2><p className="section-lede">Looking for an engineer who understands the field, the data and the system? The channel is open.</p></div><div className="contact-actions"><a className="contact-link" href="mailto:rhazouanekaouthar@gmail.com"><Mail size={19} /><span>rhazouanekaouthar@gmail.com</span><ArrowUpRight size={17} /></a><a className="contact-link" href="https://www.linkedin.com/in/kaouthar-rhazouane/" target="_blank" rel="noreferrer"><Linkedin size={19} /><span>LinkedIn / Kaouthar Rhazouane</span><ExternalLink size={16} /></a><a className="cv-link" href={`${A}Kaouthar_Rhazouane_Resume_a064e092.pdf`} target="_blank" rel="noreferrer"><Download size={17} /> Download Resume <span>PDF</span></a></div></div><footer><span>KAOUTHAR RHAZOUANE</span><span>INTELLIGENT ELECTRICAL SYSTEMS</span><span>© 2026 / CASABLANCA</span></footer></section>
       <button type="button" className="contact-fab" onClick={() => setContactOpen(true)} aria-label="Open contact form for Kaouthar Rhazouane" aria-haspopup="dialog" title="Contact Kaouthar"><Mail size={17} aria-hidden="true" /><span>EMAIL ME</span><ArrowUpRight size={14} aria-hidden="true" /><span className="contact-fab-tooltip" role="tooltip" aria-hidden="true">Contact Kaouthar</span></button>
-      <Dialog open={contactOpen} onOpenChange={setContactOpen}>
-        <DialogContent className="contact-dialog">
-          <DialogHeader className="contact-dialog-header">
-            <p className="contact-dialog-kicker">OPEN CHANNEL / 10</p>
-            <DialogTitle>Send a signal.</DialogTitle>
-            <DialogDescription>Share a few details and your email client will open a ready-to-send message.</DialogDescription>
-          </DialogHeader>
-          <form className="contact-form" onSubmit={handleContactSubmit}>
-            <div className="contact-form-field"><label htmlFor="contact-name">Name</label><input id="contact-name" name="name" type="text" value={contactForm.name} onChange={(event) => setContactForm((form) => ({ ...form, name: event.target.value }))} autoComplete="name" required /></div>
-            <div className="contact-form-field"><label htmlFor="contact-email">Email</label><input id="contact-email" name="email" type="email" value={contactForm.email} onChange={(event) => { setContactEmailTouched(true); setContactForm((form) => ({ ...form, email: event.target.value })); }} onBlur={() => setContactEmailTouched(true)} autoComplete="email" required aria-invalid={contactEmailTouched && contactForm.email.length > 0 && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contactForm.email.trim())} aria-describedby={contactEmailTouched && contactForm.email.length > 0 ? "contact-email-feedback" : undefined} className={contactEmailTouched && contactForm.email.length > 0 && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contactForm.email.trim()) ? "is-invalid" : contactEmailTouched && contactForm.email.length > 0 ? "is-valid" : ""} />{contactEmailTouched && contactForm.email.length > 0 ? <p id="contact-email-feedback" className={`contact-field-feedback ${/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contactForm.email.trim()) ? "valid" : "invalid"}`} aria-live="polite">{/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contactForm.email.trim()) ? <><Check size={12} aria-hidden="true" /> Email format looks good.</> : "Enter a valid email address."}</p> : null}</div>
-            <div className="contact-form-field"><label htmlFor="contact-message">Message</label><textarea id="contact-message" name="message" value={contactForm.message} onChange={(event) => setContactForm((form) => ({ ...form, message: event.target.value }))} rows={5} required /></div>
-            <DialogFooter className="contact-dialog-footer"><button type="submit" className="contact-submit">Prepare email <ArrowUpRight size={15} aria-hidden="true" /></button></DialogFooter>
-          </form>
-        </DialogContent>
-      </Dialog>
+      <Suspense fallback={null}>
+        {contactOpen ? <LazyContactDialog
+          open={contactOpen}
+          onOpenChange={setContactOpen}
+          contactForm={contactForm}
+          onFieldChange={(field: keyof ContactFormState, value: string) => setContactForm((form) => ({ ...form, [field]: value }))}
+          contactEmailTouched={contactEmailTouched}
+          onEmailTouch={() => setContactEmailTouched(true)}
+          onSubmit={handleContactSubmit}
+        /> : null}
+      </Suspense>
       </main>
     </div>
   );
