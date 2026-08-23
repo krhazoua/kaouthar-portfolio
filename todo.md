@@ -94,3 +94,6 @@
 
 - [x] Ajouter un effet de survol subtil aux textes des prix dans Awards.
 - [x] Vérifier l’accessibilité et le rendu desktop/mobile après l’ajout.
+
+- [x] Ajouter une petite flèche au survol des titres des prix.
+- [x] Vérifier le rendu desktop/mobile et la stabilité du texte.
