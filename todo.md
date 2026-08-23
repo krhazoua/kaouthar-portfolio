@@ -54,6 +54,10 @@
 - [x] Téléverser la photographie jointe pour Smart Energy Guardian.
 - [x] Remplacer la référence d’image du projet sans modifier les autres projets.
 - [x] Vérifier le build et le rendu responsive après remplacement.
+- [x] Auditer les formats, poids et dimensions des images existantes.
+- [x] Préparer des variantes WebP/AVIF et responsive sans altérer la perception visuelle.
+- [x] Intégrer srcset, sizes, priorité et lazy-loading sans modifier le rendu.
+- [x] Comparer le rendu avant/après et vérifier le build final.
 - [x] Remplacer la section Volunteering & Leadership par les trois expériences détaillées fournies.
 - [x] Ajouter les logos A&M Mechatronics, JLM ENSAM Casablanca et Destination succès avec une composition sophistiquée.
 - [x] Réattribuer les logos : rouge pour Technical Trainer, vert pour JLM ENSAM Casablanca, noir pour Destination succès.
