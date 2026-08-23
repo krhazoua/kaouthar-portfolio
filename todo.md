@@ -8,3 +8,4 @@
 - [x] Ajouter les protocoles et outils explicitement fournis : Modbus RTU/TCP, MQTT, OPC UA, Siemens PLCs, SCADA, STM32, Arduino, Python, MATLAB/Simulink, C/C++, Embedded AI, Grafana, Node-RED.
 - [x] Remplacer le checkpoint final après tests responsive et vérification des liens.
 - [ ] Ajouter un espace réservé image pour chaque distinction dans la section Awards.
+- [x] Remplacer le placeholder General AI Systems Day par les deux visuels fournis et préciser ENSAM Casablanca comme organisme décernant le prix.
