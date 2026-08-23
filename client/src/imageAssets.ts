@@ -193,8 +193,13 @@ export const imageAssets: Record<string, ImageAsset> = {
     width: 1600,
     height: 779,
   },
+  'immersive-virtual-factory.png': {
+    fallback: '/manus-storage/immersive-virtual-factory_66f6d399.png',
+    srcSet: '/manus-storage/immersive-virtual-factory_66f6d399.png 938w',
+    width: 938,
+    height: 523,
+  },
 };
-
 export function getImageAsset(name: string): ImageAsset {
   const asset = imageAssets[name];
   if (!asset) throw new Error(`Unknown image asset: ${name}`);

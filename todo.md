@@ -218,3 +218,20 @@
 - [x] Comparer les transitions du sélecteur et du contenu des projets 01 à 04.
 - [x] Aligner la transition du projet 05 sur le comportement partagé.
 - [x] Vérifier le rendu, prefers-reduced-motion et le build.
+
+## Audit chargement des images
+- [x] Mesurer le poids et les formats des images, en priorité Project 05.
+- [x] Vérifier srcset, sizes, lazy-loading et priorité au-dessus de la ligne de flottaison.
+- [x] Appliquer seulement les optimisations sans changement visuel.
+- [x] Tester le rendu et le chargement sur desktop et mobile.
+
+## Audit des cinq projets
+- [x] Inventorier le titre, le contenu, les tags et le diagramme de chaque projet.
+- [x] Vérifier chaque image référencée et détecter les doublons.
+- [x] Contrôler l’ordre, le rendu et la cohérence finale.
+
+## Nouveau projet — Immersive Virtual Factory
+- [x] Auditer le point d’insertion et le registre d’images.
+- [x] Préparer et téléverser l’image jointe sans la modifier.
+- [x] Ajouter le projet avec ses informations industrielles et ses résultats.
+- [x] Vérifier le rendu, le responsive et l’absence de régression.

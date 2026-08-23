@@ -1223,3 +1223,14 @@
     gap: 16px;
   }
 }
+
+
+/* Système Signal immersive factory — preserve the supplied Unity evidence frame in full, without crop or distortion. */
+.immersive-project .project-image {
+  background: #e7e8e3;
+}
+
+.immersive-project .project-image img {
+  object-fit: contain;
+  background: #e7e8e3;
+}
