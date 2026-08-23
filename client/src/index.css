@@ -86,3 +86,18 @@
 .leadership-card { display: block; }
 .leadership-top { width: 100%; min-height: 72px; }
 .leadership-card > div:last-child { max-width: 600px; }
+
+/* Design: Système Signal — la section Leadership passe en mode command center, avec surface graphite, texte ivoire et logo CIEC comme sceau institutionnel. */
+.leadership-section .section-label { color: #737b8a; border-color: #2d323d; }
+.leadership-section h2 { color: white; }
+.leadership-section h2 i { color: var(--cobalt); }
+.leadership-section .section-lede { color: #9298a3; }
+.leadership-section .leadership-card { background: #1b2029; border: 1px solid #343b48; padding: 30px; box-shadow: 12px 12px 0 rgba(47,107,255,.08); }
+.leadership-section .leadership-card:hover { border-color: rgba(47,107,255,.7); }
+.leadership-section .leadership-card .company { color: #b4bbc6 !important; }
+.leadership-section .leadership-card p:not(.company) { color: #c3c8d0; }
+.leadership-section .experience-points li { color: #c3c8d0; }
+.leadership-section .leadership-top img { background: #f8f8f5; }
+.leadership-section .tags span { color: #b7c0cb; border-color: #46505f; }
+.leadership-section .leadership-note small { color: #7d8796; }
+@media (max-width: 600px) { .leadership-section .leadership-card { padding: 22px 18px; } }

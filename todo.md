@@ -19,5 +19,8 @@
 - [x] Ajouter les logos A&M Mechatronics, JLM ENSAM Casablanca et Destination succès avec une composition sophistiquée.
 - [x] Réattribuer les logos : rouge pour Technical Trainer, vert pour JLM ENSAM Casablanca, noir pour Destination succès.
 - [x] Corriger le chevauchement des logos et du texte dans les cartes Leadership.
+- [x] Séparer la section Volunteering de la section Leadership.
+- [x] Conserver les trois rôles précédents sous Volunteering et ajouter President — CIEC sous Leadership.
+- [x] Téléverser et intégrer le logo CIEC ENSAM Casablanca.
 - [x] Ajouter une section Volunteering & Leadership pour le rôle de President of CIEC.
 - [x] Agrandir les images des Awards et appliquer un traitement visuel plus élégant.
