@@ -101,3 +101,10 @@
 .leadership-section .tags span { color: #b7c0cb; border-color: #46505f; }
 .leadership-section .leadership-note small { color: #7d8796; }
 @media (max-width: 600px) { .leadership-section .leadership-card { padding: 22px 18px; } }
+
+/* Design: Système Signal — la précision éditoriale apparaît comme une télémétrie discrète, jamais comme une nouvelle couche visuelle. */
+.hero-support { max-width: 520px; margin: 14px 0 0; color: #a7adb7; font: 500 13px/1.65 var(--sans); letter-spacing: .01em; }
+.project-flow { margin: 24px 0 20px; padding: 13px 0 14px; border-top: 1px solid #d4d7d2; border-bottom: 1px solid #d4d7d2; }
+.project-flow span { display: block; margin-bottom: 7px; color: var(--cobalt); font: 600 9px/1.2 var(--mono); letter-spacing: .13em; }
+.project-flow p { margin: 0; color: #5c6470; font: 500 11px/1.65 var(--mono); }
+@media (max-width: 600px) { .hero-support { font-size: 12px; } .project-flow p { font-size: 10px; line-height: 1.7; } }
