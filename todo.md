@@ -134,3 +134,7 @@
 - [x] Analyser la navigation interne et le comportement de scroll existants.
 - [x] Implémenter des transitions fluides et accessibles entre les sections.
 - [x] Vérifier le rendu, la navigation clavier et prefers-reduced-motion.
+
+- [x] Analyser la structure actuelle des cartes de projets.
+- [x] Implémenter le résumé technologique au survol et au focus clavier.
+- [x] Vérifier le rendu desktop/mobile et prefers-reduced-motion.
