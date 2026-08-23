@@ -130,3 +130,7 @@
 - [x] Définir le comportement du loader initial et son point de sortie.
 - [x] Implémenter un écran de chargement accessible, léger et cohérent avec Système Signal.
 - [x] Vérifier le rendu desktop/mobile et prefers-reduced-motion avant livraison.
+
+- [x] Analyser la navigation interne et le comportement de scroll existants.
+- [x] Implémenter des transitions fluides et accessibles entre les sections.
+- [x] Vérifier le rendu, la navigation clavier et prefers-reduced-motion.

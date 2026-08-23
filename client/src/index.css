@@ -448,3 +448,18 @@
   .initial-loader.is-ready { transition: none; }
   .initial-loader__progress span { animation: none; transform: scaleX(1); }
 }
+
+
+/* Système Signal section navigation — a restrained arrival cue after smooth anchor scrolling, never a layout-changing effect. */
+.section-nav-arrival {
+  animation: section-nav-arrival 460ms var(--ease-out) both;
+}
+
+@keyframes section-nav-arrival {
+  from { opacity: .78; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section-nav-arrival { animation: none; }
+}

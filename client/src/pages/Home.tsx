@@ -114,8 +114,41 @@ function ProjectGallery({ images, title, eyebrow = "PROJECT EVIDENCE / 04", hint
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeProject, setActiveProject] = useState("smart-energy");
+  const navigationCleanup = useRef<(() => void) | null>(null);
   const current = projects.find((p) => p.id === activeProject) ?? projects[0];
-  const scrollTo = (id: string) => { document.getElementById(id)?.scrollIntoView({ behavior: "smooth" }); setMenuOpen(false); };
+  const scrollTo = (id: string) => {
+    const target = document.getElementById(id);
+    if (!target) return;
+    navigationCleanup.current?.();
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let finished = false;
+    const animateArrival = () => {
+      if (finished) return;
+      finished = true;
+      target.classList.remove("section-nav-arrival");
+      void target.offsetWidth;
+      target.classList.add("section-nav-arrival");
+      window.setTimeout(() => target.classList.remove("section-nav-arrival"), 460);
+      navigationCleanup.current = null;
+    };
+    let arrivalTimer: number;
+    const onScrollEnd = () => {
+      window.clearTimeout(arrivalTimer);
+      animateArrival();
+    };
+    if (!reducedMotion && "onscrollend" in window) {
+      arrivalTimer = window.setTimeout(animateArrival, 1400);
+      window.addEventListener("scrollend", onScrollEnd, { once: true });
+    } else {
+      arrivalTimer = window.setTimeout(animateArrival, reducedMotion ? 0 : 380);
+    }
+    navigationCleanup.current = () => {
+      window.clearTimeout(arrivalTimer);
+      window.removeEventListener("scrollend", onScrollEnd);
+    };
+    target.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "start" });
+    setMenuOpen(false);
+  };
 
   return (
     <div className="site-shell">
