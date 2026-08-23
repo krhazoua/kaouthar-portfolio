@@ -87,3 +87,7 @@
 - [x] Auditer les images encore présentes dans 06 — Awards & Challenges.
 - [x] Supprimer uniquement les images associées aux prix et libérer leur espace.
 - [x] Vérifier que tout le reste du portfolio reste inchangé.
+
+- [x] Identifier le style du cadre vert résiduel dans Awards.
+- [x] Retirer uniquement ce cadre sans modifier les autres éléments.
+- [x] Vérifier le rendu après correction.

@@ -236,3 +236,8 @@
   .achievements .award-row { grid-template-columns: 44px minmax(0, 1fr); }
   .achievements .award-row > svg { display: none; }
 }
+
+/* Design: Système Signal — Awards remains text-only; legacy image frames are explicitly neutralized inside this section only. */
+.achievements .achievements-head img,
+.achievements .award-pair,
+.achievements .award-placeholder { display: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; background: transparent !important; }
