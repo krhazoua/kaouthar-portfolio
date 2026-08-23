@@ -146,3 +146,27 @@
 .project-action:hover { color: white; background: #1d5be0; transform: translateY(-2px); box-shadow: 5px 5px 0 rgba(47,107,255,.16); }
 .project-action:active { transform: scale(.97); }
 @media (max-width: 600px) { .project-action { width: 100%; } }
+
+/* Design: Système Signal — Programs & Technical Engagements remains a compact field-program record, lighter than Projects and Awards. */
+.programs-section { padding-top: 1px; background: #eef0eb; border-top: 1px solid #d5d9d4; }
+.program-layout { max-width: 1080px; margin: 72px auto 0; display: grid; grid-template-columns: 34% 1fr; gap: 8%; align-items: start; }
+.program-intro { position: relative; }
+.program-intro .section-lede { max-width: 330px; }
+.program-signal { margin-top: 52px; display: flex; align-items: center; gap: 14px; color: var(--cobalt); }
+.program-signal span { font: 600 40px/1 var(--display); letter-spacing: -.08em; }
+.program-signal small { color: #798089; font: 9px/1.45 var(--mono); letter-spacing: .1em; }
+.program-card { padding: 28px; border: 1px solid #d0d5d1; background: rgba(255,255,255,.42); box-shadow: 10px 10px 0 rgba(47,107,255,.06); }
+.program-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; padding-bottom: 18px; border-bottom: 1px solid #d4d8d4; }
+.program-eyebrow { margin: 0 0 8px; color: var(--cobalt); font: 600 9px/1.35 var(--mono); letter-spacing: .1em; }
+.program-card h3 { margin: 0 0 8px; color: #27303a; font: 600 clamp(22px, 3vw, 32px)/1.02 var(--display); letter-spacing: -.045em; }
+.program-card .company { margin: 0; color: #6c737b; font: 11px var(--mono); }
+.program-card .company b { color: var(--cobalt); padding: 0 4px; }
+.program-index { color: var(--cobalt); font: 600 28px/1 var(--display); letter-spacing: -.08em; }
+.program-description { max-width: 680px; margin: 20px 0 17px; color: #555d65; font: 14px/1.65 var(--body); }
+.program-tags { margin-top: 0; }
+.program-tags span { border-color: #c5cbc7; color: #58616b; background: rgba(255,255,255,.38); }
+.program-card .project-gallery { margin-top: 22px; }
+.program-card .project-gallery-card { flex-basis: min(370px, 72vw); }
+.program-card .project-gallery-hint { margin-top: 7px; }
+@media (max-width: 900px) { .program-layout { grid-template-columns: 1fr; gap: 38px; } .program-signal { margin-top: 28px; } }
+@media (max-width: 600px) { .program-layout { margin-top: 52px; } .program-card { padding: 20px 16px; } .program-card-head { gap: 12px; } .program-index { font-size: 23px; } .program-description { font-size: 13px; } .program-card .project-gallery-card { flex-basis: 84vw; } }

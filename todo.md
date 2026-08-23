@@ -40,6 +40,10 @@
 - [x] Vérifier et utiliser le lien LinkedIn fourni pour l’action du Projet 04.
 - [x] Ajouter le bouton d’action stylisé sous le Projet 04.
 - [x] Vérifier le build et le fonctionnement du lien.
+- [x] Lire pasted_content_6.txt et préparer les trois photos Green Hydrogen Morocco Camp.
+- [x] Créer la section 08 entre Awards & Challenges et Skills sans modifier les autres sections.
+- [x] Intégrer une galerie horizontale responsive dédiée aux trois photos.
+- [x] Vérifier le responsive, l’absence d’overflow global et le build final.
 - [x] Remplacer la section Volunteering & Leadership par les trois expériences détaillées fournies.
 - [x] Ajouter les logos A&M Mechatronics, JLM ENSAM Casablanca et Destination succès avec une composition sophistiquée.
 - [x] Réattribuer les logos : rouge pour Technical Trainer, vert pour JLM ENSAM Casablanca, noir pour Destination succès.
