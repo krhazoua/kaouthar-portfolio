@@ -121,6 +121,14 @@
 .architecture-arrow { color: var(--cobalt); font: 700 16px/1 var(--mono); }
 @media (max-width: 720px) { .architecture-track { display: grid; grid-template-columns: 1fr; gap: 4px; } .architecture-step { display: grid; grid-template-columns: 1fr; gap: 3px; } .architecture-node { width: 100%; } .architecture-arrow { transform: rotate(90deg); justify-self: center; height: 16px; } }
 
+/* Design: Système Signal — la modale de contact affiche un signal de chargement bref, lisible et non intrusif pendant l’import lazy. */
+.contact-dialog-loading { position: fixed; right: 28px; bottom: 28px; z-index: 80; display: inline-flex; align-items: center; gap: 10px; padding: 13px 16px; border: 1px solid rgba(47,107,255,.65); background: #171b23; color: #f5f6f4; box-shadow: 6px 6px 0 rgba(47,107,255,.14); font: 600 10px/1 var(--mono); letter-spacing: .12em; animation: contact-loading-in .2s var(--ease-out) both; }
+.contact-dialog-loading-mark { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px rgba(180,227,74,.12); animation: contact-loading-pulse 1s ease-in-out infinite; }
+@keyframes contact-loading-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes contact-loading-pulse { 0%, 100% { opacity: .55; transform: scale(.86); } 50% { opacity: 1; transform: scale(1); } }
+@media (max-width: 600px) { .contact-dialog-loading { right: 18px; bottom: 86px; max-width: calc(100vw - 36px); } }
+@media (prefers-reduced-motion: reduce) { .contact-dialog-loading, .contact-dialog-loading-mark { animation: none; } }
+
 /* Design: Système Signal — le CV devient l’action de sortie la plus nette du contact, traitée comme un bouton de commande plutôt qu’un lien secondaire. */
 .contact-actions .cv-link { background: var(--cobalt); color: white; border-color: var(--cobalt); padding: 16px 18px; box-shadow: 6px 6px 0 rgba(47,107,255,.14); }
 .contact-actions .cv-link:hover { background: #1d5be0; color: white; transform: translateY(-2px); }

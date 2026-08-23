@@ -267,3 +267,8 @@
 - [x] Définir une stratégie de réduction du JavaScript sans régression.
 - [x] Appliquer les optimisations de découpage et de découverte LCP.
 - [x] Mesurer bundle, Lighthouse mobile et rendu responsive.
+
+## Indicateur de chargement de la modale de contact
+- [x] Analyser le déclenchement lazy actuel.
+- [x] Ajouter un état de chargement visuel et accessible.
+- [x] Vérifier l’affichage mobile, le chargement du chunk et le build.
