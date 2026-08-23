@@ -1,8 +1,9 @@
 // Design: Système Signal — composition éditoriale asymétrique, fond graphite, accent Signal Cobalt, métadonnées monospaces.
-import { useRef, useState } from "react";
+import { type FormEvent, useRef, useState } from "react";
 import { ArrowUpRight, Check, ChevronDown, Copy, Download, ExternalLink, Github, Linkedin, Mail, Menu, Moon, Sun, X } from "lucide-react";
 import { getImageAsset } from "../imageAssets";
 import { toast } from "sonner";
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "../components/ui/dialog";
 import { useTheme } from "../contexts/ThemeContext";
 
 const A = "/manus-storage/";
@@ -130,6 +131,8 @@ export default function Home() {
   const [filterPulse, setFilterPulse] = useState(false);
   const [mobileTechOpen, setMobileTechOpen] = useState(false);
   const [copiedProject, setCopiedProject] = useState<string | null>(null);
+  const [contactOpen, setContactOpen] = useState(false);
+  const [contactForm, setContactForm] = useState({ name: "", email: "", message: "" });
   const navigationCleanup = useRef<(() => void) | null>(null);
   const copyFeedbackTimer = useRef<number | null>(null);
   const filterTransitionTimer = useRef<number | null>(null);
@@ -145,6 +148,15 @@ export default function Home() {
     window.requestAnimationFrame(() => setFilterPulse(true));
     if (filterTransitionTimer.current) window.clearTimeout(filterTransitionTimer.current);
     filterTransitionTimer.current = window.setTimeout(() => setFilterPulse(false), 460);
+  };
+  const handleContactSubmit = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const subject = `Portfolio enquiry from ${contactForm.name}`;
+    const body = [`Name: ${contactForm.name}`, `Email: ${contactForm.email}`, "", contactForm.message].join("\n");
+    window.location.href = `mailto:rhazouanekaouthar@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    setContactOpen(false);
+    setContactForm({ name: "", email: "", message: "" });
+    toast.success("Email draft ready", { description: "Your email client will open with the message.", duration: 2600 });
   };
   const copyProjectLink = async () => {
     const projectUrl = new URL(window.location.href);
@@ -263,7 +275,22 @@ export default function Home() {
         <section className="gallery"><div className="section-label gallery-label"><span>SYS / 09.5</span><span>VISUAL ARCHIVE</span></div><div className="gallery-intro"><p className="kicker blue">FIELD NOTES / 2025—26</p><h2>From Simulation to<br /><i>Industrial Control.</i></h2><p>Simulation, PLC hardware, control logic and real-time supervision connected into one industrial automation workflow.</p></div><div className="gallery-grid"><ResponsiveImage name="tia-network_3e517c2a.png" alt="TIA Portal network configuration" sizes="(max-width: 600px) 100vw, 50vw" /><ResponsiveImage name="plc-hardware_f786d818.png" alt="Siemens S7-300 PLC hardware configuration" sizes="(max-width: 600px) 100vw, 50vw" /><ResponsiveImage name="plc-logic_a37a6dc7.png" alt="PLC control logic in TIA Portal" sizes="(max-width: 600px) 100vw, 50vw" /><ResponsiveImage name="node-red-dashboard_687309cd.png" alt="Node-RED smart concrete plant dashboard" sizes="(max-width: 600px) 100vw, 50vw" /></div></section>
 
         <section id="contact" className="contact section-dark"><div className="contact-orbit" /><div className="section-label"><span>SYS / 10</span><span>OPEN CHANNEL</span></div><div className="contact-layout"><div><p className="kicker blue">10 — CONTACT</p><h2>Activate<br /><i>what’s next.</i></h2><p className="section-lede">Looking for an engineer who understands the field, the data and the system? The channel is open.</p></div><div className="contact-actions"><a className="contact-link" href="mailto:rhazouanekaouthar@gmail.com"><Mail size={19} /><span>rhazouanekaouthar@gmail.com</span><ArrowUpRight size={17} /></a><a className="contact-link" href="https://www.linkedin.com/in/kaouthar-rhazouane/" target="_blank" rel="noreferrer"><Linkedin size={19} /><span>LinkedIn / Kaouthar Rhazouane</span><ExternalLink size={16} /></a><a className="cv-link" href={`${A}Kaouthar_Rhazouane_Resume_a064e092.pdf`} target="_blank" rel="noreferrer"><Download size={17} /> Download Resume <span>PDF</span></a></div></div><footer><span>KAOUTHAR RHAZOUANE</span><span>INTELLIGENT ELECTRICAL SYSTEMS</span><span>© 2026 / CASABLANCA</span></footer></section>
-      <a className="contact-fab" href="mailto:rhazouanekaouthar@gmail.com" aria-label="Email Kaouthar Rhazouane" title="Contact Kaouthar"><Mail size={17} aria-hidden="true" /><span>EMAIL ME</span><ArrowUpRight size={14} aria-hidden="true" /><span className="contact-fab-tooltip" role="tooltip" aria-hidden="true">Contact Kaouthar</span></a>
+      <button type="button" className="contact-fab" onClick={() => setContactOpen(true)} aria-label="Open contact form for Kaouthar Rhazouane" aria-haspopup="dialog" title="Contact Kaouthar"><Mail size={17} aria-hidden="true" /><span>EMAIL ME</span><ArrowUpRight size={14} aria-hidden="true" /><span className="contact-fab-tooltip" role="tooltip" aria-hidden="true">Contact Kaouthar</span></button>
+      <Dialog open={contactOpen} onOpenChange={setContactOpen}>
+        <DialogContent className="contact-dialog">
+          <DialogHeader className="contact-dialog-header">
+            <p className="contact-dialog-kicker">OPEN CHANNEL / 10</p>
+            <DialogTitle>Send a signal.</DialogTitle>
+            <DialogDescription>Share a few details and your email client will open a ready-to-send message.</DialogDescription>
+          </DialogHeader>
+          <form className="contact-form" onSubmit={handleContactSubmit}>
+            <div className="contact-form-field"><label htmlFor="contact-name">Name</label><input id="contact-name" name="name" type="text" value={contactForm.name} onChange={(event) => setContactForm((form) => ({ ...form, name: event.target.value }))} autoComplete="name" required /></div>
+            <div className="contact-form-field"><label htmlFor="contact-email">Email</label><input id="contact-email" name="email" type="email" value={contactForm.email} onChange={(event) => setContactForm((form) => ({ ...form, email: event.target.value }))} autoComplete="email" required /></div>
+            <div className="contact-form-field"><label htmlFor="contact-message">Message</label><textarea id="contact-message" name="message" value={contactForm.message} onChange={(event) => setContactForm((form) => ({ ...form, message: event.target.value }))} rows={5} required /></div>
+            <DialogFooter className="contact-dialog-footer"><button type="submit" className="contact-submit">Prepare email <ArrowUpRight size={15} aria-hidden="true" /></button></DialogFooter>
+          </form>
+        </DialogContent>
+      </Dialog>
       </main>
     </div>
   );

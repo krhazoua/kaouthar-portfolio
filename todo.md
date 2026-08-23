@@ -174,3 +174,7 @@
 - [x] Analyser le FAB et les composants d’infobulle existants.
 - [x] Implémenter l’infobulle « Contact Kaouthar » au survol et au focus.
 - [x] Vérifier le rendu responsive et l’absence de débordement.
+
+- [x] Analyser le FAB et les composants de dialogue existants.
+- [x] Implémenter une modale accessible avec formulaire de contact simple.
+- [x] Vérifier le clavier, la validation, l’envoi mailto et le responsive.
