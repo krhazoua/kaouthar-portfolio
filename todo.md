@@ -158,3 +158,7 @@
 - [x] Analyser les technologies disponibles et le comportement de sélection des projets.
 - [x] Implémenter des filtres technologiques accessibles avec réinitialisation.
 - [x] Vérifier le filtrage, les liens profonds et le responsive desktop/mobile.
+
+- [x] Analyser le rendu actuel des filtres et des cartes projet.
+- [x] Implémenter une transition fluide lors de l’application d’un filtre.
+- [x] Vérifier l’animation, le responsive et prefers-reduced-motion.

@@ -728,3 +728,26 @@
 @media (prefers-reduced-motion: reduce) {
   .project-filter { transition: none; }
 }
+
+
+/* Système Signal filter transition — a short signal handoff for the active project, limited to transform and opacity. */
+@keyframes project-filter-arrival {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.project-feature.filter-transition .project-image,
+.project-feature.filter-transition .project-info {
+  animation: project-filter-arrival .42s var(--ease-out) both;
+}
+
+.project-feature.filter-transition .project-info {
+  animation-delay: 45ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-feature.filter-transition .project-image,
+  .project-feature.filter-transition .project-info {
+    animation: none;
+  }
+}
