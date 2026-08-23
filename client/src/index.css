@@ -333,3 +333,118 @@
 @font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 600; font-display: swap; src: url("/manus-storage/mono-b_d3e94b38.woff2") format("woff2"); }
 @font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("/manus-storage/sans_d10458b7.woff2") format("woff2"); }
 @font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 500 700; font-display: swap; src: url("/manus-storage/space_2424ef5f.woff2") format("woff2"); }
+
+
+/* Système Signal loader — brief initial boot layer; removed after React mounts, with no effect on the portfolio layout. */
+.initial-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #101116;
+  color: #f4f5f8;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 260ms cubic-bezier(.23,1,.32,1), visibility 0s linear 260ms;
+}
+
+.initial-loader.is-ready {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.initial-loader__scan {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, transparent 0 49.8%, rgba(43, 105, 255, .13) 50%, transparent 50.2%),
+    linear-gradient(180deg, transparent 0 49.8%, rgba(43, 105, 255, .11) 50%, transparent 50.2%),
+    radial-gradient(circle at 52% 45%, rgba(43, 105, 255, .16), transparent 31%);
+  background-size: 100% 100%, 100% 100%, 100% 100%;
+  opacity: .68;
+}
+
+.initial-loader__frame {
+  position: relative;
+  width: min(420px, calc(100% - 48px));
+  padding: 24px 0;
+}
+
+.initial-loader__meta,
+.initial-loader__status {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  color: #a8afc0;
+  font: 500 10px/1.3 var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.initial-loader__meta i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin: 0 7px 1px 0;
+  border-radius: 50%;
+  background: #b7ed3c;
+  box-shadow: 0 0 0 4px rgba(183, 237, 60, .08);
+}
+
+.initial-loader__title {
+  margin: 52px 0 30px;
+  color: #f4f5f8;
+  font: 600 clamp(2.6rem, 9vw, 4.8rem)/.9 var(--display);
+  letter-spacing: -.06em;
+}
+
+.initial-loader__title strong {
+  color: #2f6bff;
+  font: inherit;
+}
+
+.initial-loader__progress {
+  height: 2px;
+  overflow: hidden;
+  background: rgba(244, 245, 248, .16);
+}
+
+.initial-loader__progress span {
+  display: block;
+  width: 42%;
+  height: 100%;
+  background: #2f6bff;
+  transform-origin: left center;
+  animation: initial-loader-progress 900ms cubic-bezier(.23,1,.32,1) forwards;
+}
+
+.initial-loader__status {
+  margin-top: 13px;
+  color: #737c91;
+  font-size: 9px;
+}
+
+.initial-loader__status b {
+  color: #2f6bff;
+  font-weight: 600;
+  letter-spacing: .18em;
+}
+
+@keyframes initial-loader-progress {
+  from { transform: scaleX(.08); }
+  to { transform: scaleX(1); }
+}
+
+@media (max-width: 600px) {
+  .initial-loader__frame { width: calc(100% - 60px); }
+  .initial-loader__title { margin-top: 44px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .initial-loader,
+  .initial-loader.is-ready { transition: none; }
+  .initial-loader__progress span { animation: none; transform: scaleX(1); }
+}

@@ -126,3 +126,7 @@
 - [x] Mesurer le chemin critique mobile actuel pour les images et les polices.
 - [x] Optimiser la livraison responsive des images et le chargement des polices sans changement visuel.
 - [x] Rejouer Lighthouse mobile et vérifier le rendu responsive avant livraison.
+
+- [x] Définir le comportement du loader initial et son point de sortie.
+- [x] Implémenter un écran de chargement accessible, léger et cohérent avec Système Signal.
+- [x] Vérifier le rendu desktop/mobile et prefers-reduced-motion avant livraison.
