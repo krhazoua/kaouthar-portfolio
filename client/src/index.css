@@ -663,6 +663,35 @@
   }
 }
 
+/* Système Signal toast motion — restrained signal handoff with opacity/transform only. */
+@keyframes signal-toast-enter {
+  from { opacity: 0; transform: translate3d(0, 10px, 0) scale(.98); }
+  to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes signal-toast-exit {
+  from { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+  to { opacity: 0; transform: translate3d(0, 8px, 0) scale(.98); }
+}
+
+.signal-toast {
+  animation: signal-toast-enter 260ms var(--ease-out) both;
+  will-change: opacity, transform;
+}
+
+.signal-toast[data-removed="true"] {
+  animation: signal-toast-exit 220ms var(--ease-out) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signal-toast,
+  .signal-toast[data-removed="true"] {
+    animation: none !important;
+    transition: none !important;
+    will-change: auto;
+  }
+}
+
 
 /* Système Signal project filters — compact discovery rail; only this inner row may scroll on narrow screens. */
 .project-filters {

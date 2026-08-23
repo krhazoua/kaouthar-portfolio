@@ -191,3 +191,8 @@
 - [x] Analyser le déclenchement mailto et le toast actuel.
 - [x] Ajouter une confirmation après le déclenchement du client email.
 - [x] Vérifier l’accessibilité, le responsive et le build.
+
+## Animation douce des notifications toast
+- [x] Analyser les classes et tokens d’animation du système Sonner.
+- [x] Ajouter une entrée et une sortie fluides cohérentes avec Système Signal.
+- [x] Vérifier le rendu responsive, l’accessibilité et prefers-reduced-motion.
