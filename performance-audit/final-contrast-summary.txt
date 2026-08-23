@@ -1,0 +1,20 @@
+[lighthouse-accessibility-seo-final-desktop.json]
+color-contrast: 5 items
+div.leadership-layout > div.leadership-intro > div.leadership-note > small | 50+ MEMBERS / / 100+ STUDENTS / / 200+ STUDENTS | Fix any of the following:   Element has insufficient color contrast of 2.9 (foreground color: #5b626b, background color: #15171c, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1
+div.leadership-stack > article.leadership-card > div > p.company | CIEC ENSAM Casablanca | May 2025 — Present | Fix any of the following:   Element has insufficient color contrast of 2.6 (foreground color: #59616a, background color: #1b2029, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1
+div.leadership-stack > article.leadership-card > div > p.company | Casablanca Metropolitan Area · On-site | Fix any of the following:   Element has insufficient color contrast of 2.6 (foreground color: #59616a, background color: #1b2029, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1
+div.program-layout > div.program-intro > div.program-signal > small | GREEN HYDROGEN / POWER-TO-X / INDUSTRIAL DECARBONIZATION | Fix any of the following:   Element has insufficient color contrast of 3.47 (foreground color: #798089, background color: #eef0eb, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1
+article.program-card > div.program-card-head > div > p.company | GIZ Morocco | IRESEN | UM6P | Fix any of the following:   Element has insufficient color contrast of 2.36 (foreground color: #9ca2ac, background color: #f5f6f3, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1
+label-content-name-mismatch: 0 items
+
+[lighthouse-accessibility-seo-final-mobile.json]
+color-contrast: 7 items
+div.about-body > div.about-facts > div > strong | 2022—27 | Fix any of the following:   Element has insufficient color contrast of 3.93 (foreground color: #2f6bff, background color: #f0f0ec, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1
+div.about-body > div.about-facts > div > strong | 50+ | Fix any of the following:   Element has insufficient color contrast of 3.93 (foreground color: #2f6bff, background color: #f0f0ec, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1
+div.about-body > div.about-facts > div > strong | 02 | Fix any of the following:   Element has insufficient color contrast of 3.93 (foreground color: #2f6bff, background color: #f0f0ec, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1
+div.leadership-layout > div.leadership-intro > div.leadership-note > small | 50+ MEMBERS / / 100+ STUDENTS / / 200+ STUDENTS | Fix any of the following:   Element has insufficient color contrast of 2.9 (foreground color: #5b626b, background color: #15171c, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1
+div.program-layout > div.program-intro > div.program-signal > small | GREEN HYDROGEN / POWER-TO-X / INDUSTRIAL DECARBONIZATION | Fix any of the following:   Element has insufficient color contrast of 3.47 (foreground color: #798089, background color: #eef0eb, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1
+article.program-card > div.program-card-head > div > p.company | GIZ Morocco | IRESEN | UM6P | Fix any of the following:   Element has insufficient color contrast of 2.36 (foreground color: #9ca2ac, background color: #f5f6f3, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1
+div.program-layout > article.program-card > div.program-card-head > span.program-index | 08 | Fix any of the following:   Element has insufficient color contrast of 4.14 (foreground color: #2f6bff, background color: #f5f6f3, font size: 17.3pt (23px), font weight: normal). Expected contrast ratio of 4.5:1
+label-content-name-mismatch: 0 items
+

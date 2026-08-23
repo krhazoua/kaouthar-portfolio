@@ -118,3 +118,7 @@
 - [x] Appliquer compression, réduction du payload et amélioration du chemin critique.
 - [x] Rejouer Lighthouse desktop/mobile et comparer les résultats.
 - [x] Vérifier qu’aucune régression visuelle ou fonctionnelle n’est introduite.
+
+- [x] Identifier les alertes Lighthouse d’accessibilité et de SEO encore présentes.
+- [x] Corriger les noms accessibles, contrastes, métadonnées et robots.txt sans changer le contenu visuel.
+- [x] Relancer Lighthouse desktop/mobile et vérifier l’absence de régression.

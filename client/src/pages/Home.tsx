@@ -25,7 +25,7 @@ type Award = readonly [year: string, title: string, event: string, href?: string
 function AwardRow({ award }: { award: Award }) {
   const [year, title, event, href] = award;
   const content = <><span className="award-year">{year}</span><div className="award-copy"><strong>{title}<ArrowUpRight className="award-title-arrow" size={14} aria-hidden="true" /></strong><p>{event}</p></div><ArrowUpRight size={16} /></>;
-  return href ? <a className="award-row award-row-link" href={href} target="_blank" rel="noreferrer" aria-label={`Open ${title} on LinkedIn`}>{content}<span className="award-link-tooltip" role="tooltip">Voir sur LinkedIn</span></a> : <div className="award-row">{content}</div>;
+  return href ? <a className="award-row award-row-link" href={href} target="_blank" rel="noreferrer" title="Voir sur LinkedIn">{content}<span className="award-link-tooltip" role="tooltip">Voir sur LinkedIn</span></a> : <div className="award-row">{content}</div>;
 }
 
 const projects = [
@@ -120,7 +120,7 @@ export default function Home() {
   return (
     <div className="site-shell">
       <header className="topbar">
-        <button className="brand" onClick={() => scrollTo("home")} aria-label="Retour à l’accueil"><SignalMark small /><span>KAOUTHAR<br /><em>RHAZOUANE</em></span></button>
+        <button className="brand" onClick={() => scrollTo("home")} aria-label="KAOUTHAR RHAZOUANE — Retour à l’accueil"><SignalMark small /><span>KAOUTHAR<br /><em>RHAZOUANE</em></span></button>
         <nav className={menuOpen ? "nav open" : "nav"} aria-label="Navigation principale">
           {["about", "experience", "projects", "leadership", "achievements", "programs", "skills", "volunteering"].map((item, i) => <button key={item} onClick={() => scrollTo(item)}><span>0{i + 1}</span>{item === "about" ? "About" : item === "experience" ? "Experience" : item === "volunteering" ? "Volunteering" : item === "leadership" ? "Leadership" : item === "projects" ? "Projects" : item === "achievements" ? "Awards" : item === "programs" ? "Programs" : "Skills"}</button>)}
           <button className="nav-contact" onClick={() => scrollTo("contact")}>Open a channel <ArrowUpRight size={15} /></button>

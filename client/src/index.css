@@ -278,3 +278,50 @@
   .achievements .award-link-tooltip { right: 18px; top: auto; bottom: 10px; transform: translateX(4px); }
   .achievements .award-row-link:focus-visible .award-link-tooltip { transform: translateX(0); }
 }
+
+
+/* Accessibility pass — Système Signal preserved: only foreground colors move to WCAG-safe values; layout, surfaces, spacing and interaction states remain unchanged. */
+.section-label { color: #4f5761; }
+.kicker { color: #5a616a; }
+.about-facts span { color: #5b626b; }
+.project-count { color: #5d646c; }
+.project-switcher button { color: #5d646c; }
+.project-switcher button span,
+.skill-row > span { color: #2057d6; }
+.section-light .blue,
+.projects .blue,
+.gallery .blue,
+.programs-section .blue { color: #2057d6; }
+.project-info .blue { color: #1f53c5; }
+.gallery-intro > p:last-child { color: #4f565e; }
+.leadership .leadership-note small { color: #5b626b; }
+.leadership .leadership-card .company { color: #59616a !important; }
+.leadership .tags span { color: #555f6a; }
+.experience .section-label,
+.contact .section-label,
+.leadership-section .section-label { color: #aeb7c2; }
+.experience .blue,
+.contact .blue,
+.leadership-section .blue { color: #72a0ff; }
+.experience .timeline-year { color: #72a0ff; }
+.contact-actions .cv-link { background: #255ddd; border-color: #255ddd; }
+.contact-actions .cv-link:hover { background: #1d5be0; border-color: #1d5be0; }
+.contact-actions .cv-link span { color: #f3f6fc; }
+.contact footer { color: #aeb7c2; }
+.programs-section .section-label { color: #4f5761; }
+.program-eyebrow,
+.program-card .project-gallery-head span { color: #1e52c2; }
+.program-card .company { color: #4f5963; }
+.program-card .project-gallery-hint { color: #5e676f; }
+.project-action { background: #255ddd; border-color: #255ddd; }
+.project-action:hover { background: #1d5be0; border-color: #1d5be0; }
+.gallery-controls button:hover { background: #255ddd; border-color: #255ddd; }
+
+
+/* Accessibility refinement — preserve the established palette hierarchy while correcting context-specific foreground/background pairs. */
+.leadership-section .leadership-note small { color: #aeb7c2; }
+.leadership-section .leadership-card .company { color: #b4bbc6 !important; }
+.program-signal small { color: #5c646d; }
+.program-card .company { color: #4f5963 !important; }
+.about-facts strong { color: #2057d6; }
+.program-index { color: #1e52c2; }
