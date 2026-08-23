@@ -138,3 +138,7 @@
 - [x] Analyser la structure actuelle des cartes de projets.
 - [x] Implémenter le résumé technologique au survol et au focus clavier.
 - [x] Vérifier le rendu desktop/mobile et prefers-reduced-motion.
+
+- [x] Analyser l’état interactif actuel des cartes projet.
+- [x] Implémenter l’affichage persistant du résumé après un tap mobile.
+- [x] Vérifier le tap, le clavier, le survol desktop et prefers-reduced-motion.

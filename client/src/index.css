@@ -528,3 +528,11 @@
 @media (prefers-reduced-motion: reduce) {
   .project-tech-reveal { transition: none; transform: none; }
 }
+
+
+@media (hover: none), (pointer: coarse) {
+  .project-image.tech-open .project-tech-reveal {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
