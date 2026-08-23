@@ -8,6 +8,7 @@
 - [x] Ajouter les protocoles et outils explicitement fournis : Modbus RTU/TCP, MQTT, OPC UA, Siemens PLCs, SCADA, STM32, Arduino, Python, MATLAB/Simulink, C/C++, Embedded AI, Grafana, Node-RED.
 - [x] Remplacer le checkpoint final après tests responsive et vérification des liens.
 - [ ] Ajouter un espace réservé image pour chaque distinction dans la section Awards.
+- [x] Remplacer le placeholder JNITI par l’image complète de JNITI 2026.
 - [x] Remplacer le placeholder Innovathon par les deux visuels fournis et utiliser l’intitulé complet Capgemini Engineering.
 - [x] Ajouter l’image et la thématique du 3rd Prize — Innovation Hackathon | ENSEM-Entreprises Forum 2026.
 - [x] Ajouter les images du Techathon — Capgemini Engineering et la thématique “Smarter Worlds with AI”.
