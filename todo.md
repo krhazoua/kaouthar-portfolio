@@ -105,3 +105,7 @@
 - [x] Ajouter l’infobulle « Voir sur LinkedIn » au survol des prix cliquables.
 - [x] Vérifier que JNITI reste sans infobulle et sans lien.
 - [x] Vérifier le rendu desktop/mobile après l’ajout.
+
+- [x] Auditer le poids, le format et le chargement de l’image Green Hydrogen Camp.
+- [x] Optimiser uniquement sa livraison sans changer sa qualité perçue ni son affichage.
+- [x] Comparer son chargement avant/après et vérifier le build.
