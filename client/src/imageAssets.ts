@@ -50,7 +50,7 @@ export const imageAssets: Record<string, ImageAsset> = {
     height: 1364,
   },
   'factory-io_b1ad76b2.png': {
-    fallback: '/manus-storage/factory-io_b1ad76b2.png',
+    fallback: '/manus-storage/factory-io_b1ad76b2_w1366_dd3b868c.webp',
     srcSet: '/manus-storage/factory-io_b1ad76b2_w480_535bc97d.webp 480w, /manus-storage/factory-io_b1ad76b2_w800_d9b75575.webp 800w, /manus-storage/factory-io_b1ad76b2_w1200_f6a828bc.webp 1200w, /manus-storage/factory-io_b1ad76b2_w1366_dd3b868c.webp 1366w',
     width: 1366,
     height: 720,
@@ -134,7 +134,7 @@ export const imageAssets: Record<string, ImageAsset> = {
     height: 595,
   },
   'pasted_file_NH3PQa_image_a15be003.png': {
-    fallback: '/manus-storage/pasted_file_NH3PQa_image_a15be003.png',
+    fallback: '/manus-storage/pasted_file_NH3PQa_image_a15be003_w1080_e70c6e4a.webp',
     srcSet: '/manus-storage/pasted_file_NH3PQa_image_a15be003_w480_2ddd9a65.webp 480w, /manus-storage/pasted_file_NH3PQa_image_a15be003_w800_a5baf47f.webp 800w, /manus-storage/pasted_file_NH3PQa_image_a15be003_w1080_e70c6e4a.webp 1080w',
     width: 1080,
     height: 896,
@@ -146,31 +146,31 @@ export const imageAssets: Record<string, ImageAsset> = {
     height: 421,
   },
   'plc-hardware_f786d818.png': {
-    fallback: '/manus-storage/plc-hardware_f786d818.png',
+    fallback: '/manus-storage/plc-hardware_f786d818_w1600_e4f2b24b.webp',
     srcSet: '/manus-storage/plc-hardware_f786d818_w480_cef8945f.webp 480w, /manus-storage/plc-hardware_f786d818_w800_f93ad0c1.webp 800w, /manus-storage/plc-hardware_f786d818_w1200_97f08b14.webp 1200w, /manus-storage/plc-hardware_f786d818_w1600_e4f2b24b.webp 1600w',
     width: 1600,
     height: 803,
   },
   'plc-logic_a37a6dc7.png': {
-    fallback: '/manus-storage/plc-logic_a37a6dc7.png',
+    fallback: '/manus-storage/plc-logic_a37a6dc7_w1600_20247e1a.webp',
     srcSet: '/manus-storage/plc-logic_a37a6dc7_w480_d6b23ead.webp 480w, /manus-storage/plc-logic_a37a6dc7_w800_b6c91fd9.webp 800w, /manus-storage/plc-logic_a37a6dc7_w1200_e3a3b298.webp 1200w, /manus-storage/plc-logic_a37a6dc7_w1600_20247e1a.webp 1600w',
     width: 1600,
     height: 837,
   },
   'portrait_89c0c2e8.png': {
-    fallback: '/manus-storage/portrait_89c0c2e8.png',
+    fallback: '/manus-storage/portrait_89c0c2e8_w1254_5bae8d4c.webp',
     srcSet: '/manus-storage/portrait_89c0c2e8_w320_ab76167e.webp 320w, /manus-storage/portrait_480_b734d2ee.webp 480w, /manus-storage/portrait_89c0c2e8_w640_29af8865.webp 640w, /manus-storage/portrait_89c0c2e8_w1000_0e1ab4a6.webp 1000w, /manus-storage/portrait_89c0c2e8_w1254_5bae8d4c.webp 1254w',
     width: 1254,
     height: 1254,
   },
   'ramadania-stage_59515ca7.png': {
-    fallback: '/manus-storage/ramadania-stage_59515ca7.png',
+    fallback: '/manus-storage/ramadania-stage_59515ca7_w800_20fa0066.webp',
     srcSet: '/manus-storage/ramadania-stage_59515ca7_w480_127bb5ac.webp 480w, /manus-storage/ramadania-stage_59515ca7_w800_20fa0066.webp 800w',
     width: 800,
     height: 600,
   },
   'ramadania-team_d362d354.png': {
-    fallback: '/manus-storage/ramadania-team_d362d354.png',
+    fallback: '/manus-storage/ramadania-team_d362d354_w800_2297627e.webp',
     srcSet: '/manus-storage/ramadania-team_d362d354_w480_83537e1d.webp 480w, /manus-storage/ramadania-team_d362d354_w800_2297627e.webp 800w',
     width: 800,
     height: 600,
@@ -188,7 +188,7 @@ export const imageAssets: Record<string, ImageAsset> = {
     height: 1600,
   },
   'tia-network_3e517c2a.png': {
-    fallback: '/manus-storage/tia-network_3e517c2a.png',
+    fallback: '/manus-storage/tia-network_3e517c2a_w1600_f94b2aed.webp',
     srcSet: '/manus-storage/tia-network_3e517c2a_w480_dd9f23fa.webp 480w, /manus-storage/tia-network_3e517c2a_w800_3012b0fa.webp 800w, /manus-storage/tia-network_3e517c2a_w1200_31d3dd44.webp 1200w, /manus-storage/tia-network_3e517c2a_w1600_f94b2aed.webp 1600w',
     width: 1600,
     height: 779,

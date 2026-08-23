@@ -272,3 +272,15 @@
 - [x] Analyser le déclenchement lazy actuel.
 - [x] Ajouter un état de chargement visuel et accessible.
 - [x] Vérifier l’affichage mobile, le chargement du chunk et le build.
+
+## Audit global du chargement des images
+- [x] Inventorier les images et variantes référencées par le portfolio.
+- [x] Mesurer poids, formats, cache et temps de réponse de chaque asset.
+- [x] Vérifier srcset, sizes, lazy-loading et rendu mobile.
+- [x] Documenter les images éventuellement lentes et les recommandations.
+
+## Conversion des fallbacks lourds en WebP
+- [x] Sélectionner les fallbacks PNG/JPEG lourds réellement utilisés.
+- [x] Convertir et téléverser les variantes WebP haute qualité.
+- [x] Mettre à jour le registre sans changer les images affichées.
+- [x] Mesurer le gain et vérifier le rendu responsive.
