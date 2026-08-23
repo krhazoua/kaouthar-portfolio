@@ -208,3 +208,8 @@
 - [x] Préparer et téléverser l’image fournie comme visuel principal.
 - [x] Ajouter le projet avec uniquement les informations du fichier fourni.
 - [x] Vérifier l’absence de régression et le rendu responsive.
+
+## Correction théorique et ordre du projet photovoltaïque
+- [x] Vérifier l’ordre des projets 01 à 05 dans le sélecteur.
+- [x] Remplacer la formulation par « theoretically » sans modifier les autres contenus.
+- [x] Vérifier l’identité visuelle, le build et le rendu responsive.
