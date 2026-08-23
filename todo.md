@@ -12,4 +12,5 @@
 - [x] Remplacer le placeholder Innovathon par les deux visuels fournis et utiliser l’intitulé complet Capgemini Engineering.
 - [x] Ajouter l’image et la thématique du 3rd Prize — Innovation Hackathon | ENSEM-Entreprises Forum 2026.
 - [x] Ajouter les images du Techathon — Capgemini Engineering et la thématique “Smarter Worlds with AI”.
+- [x] Ajouter les deux images Ramadan’IA et remplacer le placeholder par le Ramadan’IA National Hackathon.
 - [x] Remplacer le placeholder General AI Systems Day par les deux visuels fournis et préciser ENSAM Casablanca comme organisme décernant le prix.
