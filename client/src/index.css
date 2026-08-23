@@ -586,3 +586,51 @@
 @media (prefers-reduced-motion: reduce) {
   .project-touch-hint-dot { animation: none; }
 }
+
+
+/* Système Signal project sharing — compact secondary action with a clear copied state and no layout shift. */
+.project-share {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 100%;
+  margin-top: 18px;
+  padding: 11px 13px;
+  border: 1px solid #aeb2af;
+  background: transparent;
+  color: #555b62;
+  cursor: pointer;
+  font: 600 10px var(--mono);
+  letter-spacing: .07em;
+  line-height: 1;
+  text-transform: uppercase;
+  transition: color .18s var(--ease-out), background .18s var(--ease-out), border-color .18s var(--ease-out), transform .16s var(--ease-out);
+}
+
+.project-share:hover,
+.project-share:focus-visible {
+  border-color: var(--cobalt);
+  background: rgba(47, 107, 255, .08);
+  color: #1f53c5;
+  outline: none;
+  transform: translateY(-2px);
+}
+
+.project-share:focus-visible {
+  box-shadow: 0 0 0 3px rgba(47, 107, 255, .16);
+}
+
+.project-share:active { transform: scale(.97); }
+
+.project-share.copied {
+  border-color: #6b9d2a;
+  color: #4e8c15;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-share { transition: none; }
+}
+
+@media (max-width: 600px) {
+  .project-share { width: 100%; justify-content: center; }
+}

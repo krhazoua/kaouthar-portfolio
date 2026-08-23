@@ -146,3 +146,7 @@
 - [x] Analyser le composant de carte projet sur mobile.
 - [x] Ajouter un indicateur tactile discret visible uniquement sur mobile.
 - [x] Vérifier le rendu responsive, le contraste et l’accessibilité.
+
+- [x] Analyser les cartes et les liens uniques de chaque projet.
+- [x] Implémenter un bouton de partage avec copie du lien et feedback accessible.
+- [x] Vérifier le copier-coller, le repli navigateur et le rendu responsive.
