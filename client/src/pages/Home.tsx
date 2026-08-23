@@ -2,6 +2,7 @@
 import { useRef, useState } from "react";
 import { ArrowUpRight, Check, ChevronDown, Copy, Download, ExternalLink, Github, Linkedin, Mail, Menu, X } from "lucide-react";
 import { getImageAsset } from "../imageAssets";
+import { toast } from "sonner";
 
 const A = "/manus-storage/";
 
@@ -153,6 +154,10 @@ export default function Home() {
     }
     if (!copied) return;
     setCopiedProject(current.id);
+    toast.success("Project link copied", {
+      description: `${current.title} is ready to share.`,
+      duration: 2200,
+    });
     if (copyFeedbackTimer.current) window.clearTimeout(copyFeedbackTimer.current);
     copyFeedbackTimer.current = window.setTimeout(() => setCopiedProject(null), 2200);
   };

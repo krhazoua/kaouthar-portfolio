@@ -31,7 +31,7 @@ function App() {
         // switchable
       >
         <TooltipProvider>
-          <Toaster />
+          <Toaster position="bottom-right" visibleToasts={2} toastOptions={{ duration: 2200, classNames: { toast: "signal-toast", title: "signal-toast-title", description: "signal-toast-description" } }} />
           <Router />
         </TooltipProvider>
       </ThemeProvider>

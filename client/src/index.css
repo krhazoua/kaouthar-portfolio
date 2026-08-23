@@ -634,3 +634,31 @@
 @media (max-width: 600px) {
   .project-share { width: 100%; justify-content: center; }
 }
+
+
+/* Système Signal global toast — restrained confirmation layer for copy actions, readable on desktop and mobile. */
+.signal-toast {
+  width: min(360px, calc(100vw - 32px));
+  border: 1px solid rgba(47, 107, 255, .65) !important;
+  border-radius: 0 !important;
+  background: #15171c !important;
+  color: #f4f5f8 !important;
+  box-shadow: 8px 8px 0 rgba(47, 107, 255, .12) !important;
+  font-family: var(--sans) !important;
+}
+
+.signal-toast-title {
+  color: #f4f5f8 !important;
+  font: 600 13px/1.2 var(--display) !important;
+}
+
+.signal-toast-description {
+  color: #aeb5c2 !important;
+  font: 10px/1.4 var(--mono) !important;
+}
+
+@media (max-width: 600px) {
+  .signal-toast {
+    margin: 0 16px 16px;
+  }
+}

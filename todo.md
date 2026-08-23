@@ -150,3 +150,7 @@
 - [x] Analyser les cartes et les liens uniques de chaque projet.
 - [x] Implémenter un bouton de partage avec copie du lien et feedback accessible.
 - [x] Vérifier le copier-coller, le repli navigateur et le rendu responsive.
+
+- [x] Analyser l’état de copie et le système de notification existant.
+- [x] Implémenter un toast global, discret et accessible après copie réussie.
+- [x] Vérifier le responsive, le délai de disparition et prefers-reduced-motion.
