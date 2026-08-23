@@ -235,3 +235,13 @@
 - [x] Préparer et téléverser l’image jointe sans la modifier.
 - [x] Ajouter le projet avec ses informations industrielles et ses résultats.
 - [x] Vérifier le rendu, le responsive et l’absence de régression.
+
+## Vérification mobile — projet 06
+- [x] Identifier le comportement de la carte, du touch overlay et de la fenêtre associée.
+- [x] Vérifier l’affichage mobile et les interactions tactiles.
+- [x] Contrôler l’accessibilité, la réactivité et l’absence de débordement.
+
+## Audit accessibilité globale
+- [x] Auditer la structure sémantique, les labels et la navigation clavier.
+- [x] Vérifier les contrastes en modes sombre et clair ainsi que les focus visibles.
+- [x] Tester le parcours dans le navigateur et corriger les problèmes bloquants.
