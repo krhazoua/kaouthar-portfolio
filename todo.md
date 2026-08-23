@@ -83,3 +83,7 @@
 - [x] Auditer les règles restaurées de la section Proof points that count.
 - [x] Stabiliser le positionnement des images par compétition sans modifier le contenu.
 - [x] Vérifier le rendu desktop/mobile après correction.
+
+- [x] Auditer les images encore présentes dans 06 — Awards & Challenges.
+- [x] Supprimer uniquement les images associées aux prix et libérer leur espace.
+- [x] Vérifier que tout le reste du portfolio reste inchangé.

@@ -226,3 +226,13 @@
   .achievements .award-pair, .achievements .award-placeholder { grid-column: 2; width: 100%; height: 132px; margin-top: 14px; }
   .achievements .award-pair img { height: 132px; }
 }
+
+/* Design: Système Signal — Awards are text-only in this state; remove the former evidence column and keep a clean reading rhythm. */
+.achievements .award-row { grid-template-columns: 72px minmax(0, 1fr) 20px; }
+@media (max-width: 900px) {
+  .achievements .award-row { grid-template-columns: 56px minmax(0, 1fr) 18px; }
+}
+@media (max-width: 600px) {
+  .achievements .award-row { grid-template-columns: 44px minmax(0, 1fr); }
+  .achievements .award-row > svg { display: none; }
+}
