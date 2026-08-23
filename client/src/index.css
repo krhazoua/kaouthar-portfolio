@@ -170,3 +170,8 @@
 .program-card .project-gallery-hint { margin-top: 7px; }
 @media (max-width: 900px) { .program-layout { grid-template-columns: 1fr; gap: 38px; } .program-signal { margin-top: 28px; } }
 @media (max-width: 600px) { .program-layout { margin-top: 52px; } .program-card { padding: 20px 16px; } .program-card-head { gap: 12px; } .program-index { font-size: 23px; } .program-description { font-size: 13px; } .program-card .project-gallery-card { flex-basis: 84vw; } }
+
+/* Design: Système Signal — the single Summer Camp proof frame follows the source image ratio instead of forcing a wide crop. */
+.program-card .project-gallery-card { flex-basis: min(430px, 100%); aspect-ratio: 135 / 112; }
+.program-card .project-gallery-card img { object-fit: contain; }
+@media (max-width: 600px) { .program-card .project-gallery-card { flex-basis: 100%; aspect-ratio: 135 / 112; } }
