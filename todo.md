@@ -213,3 +213,8 @@
 - [x] Vérifier l’ordre des projets 01 à 05 dans le sélecteur.
 - [x] Remplacer la formulation par « theoretically » sans modifier les autres contenus.
 - [x] Vérifier l’identité visuelle, le build et le rendu responsive.
+
+## Harmonisation transition projet 05
+- [x] Comparer les transitions du sélecteur et du contenu des projets 01 à 04.
+- [x] Aligner la transition du projet 05 sur le comportement partagé.
+- [x] Vérifier le rendu, prefers-reduced-motion et le build.
