@@ -20,6 +20,14 @@ function ResponsiveImage({ name, alt, sizes = "100vw", priority = false, classNa
   return <picture className="responsive-picture"><source type="image/webp" srcSet={asset.srcSet} sizes={sizes} /><img className={className} src={asset.fallback} alt={alt} width={asset.width} height={asset.height} loading={priority ? "eager" : "lazy"} decoding={priority ? "sync" : "async"} fetchPriority={priority ? "high" : "low"} /></picture>;
 }
 
+type Award = readonly [year: string, title: string, event: string, href?: string];
+
+function AwardRow({ award }: { award: Award }) {
+  const [year, title, event, href] = award;
+  const content = <><span className="award-year">{year}</span><div className="award-copy"><strong>{title}<ArrowUpRight className="award-title-arrow" size={14} aria-hidden="true" /></strong><p>{event}</p></div><ArrowUpRight size={16} /></>;
+  return href ? <a className="award-row award-row-link" href={href} target="_blank" rel="noreferrer" aria-label={`Open ${title} on LinkedIn`}>{content}</a> : <div className="award-row">{content}</div>;
+}
+
 const projects = [
   {
     id: "smart-energy",
@@ -68,12 +76,12 @@ const projects = [
   },
 ];
 
-const awards = [
-  ["2026", "1st Prize", "General AI Systems Day — ENSAM Casablanca · AAM Mechatronics Club"],
-  ["2026", "2nd Place — Best Innovation Award", "Innovathon 2026 — Capgemini Engineering Inter-School & University Robotics Competition"],
-  ["2026", "3rd Prize — Innovation Hackathon", "ENSEM-Entreprises Forum 2026 · Autonomous Industry & Cyber-Physical Systems · Represented ENSAM CASA OFFICIEL"],
-  ["2026", "Jury’s Choice Award", "Ramadan’IA National Hackathon — Ministry of Digital Transition & Administrative Reform · Jazari Institute"],
-  ["2025", "Finalist — Techathon", "Techathon — Capgemini Engineering · Smarter Worlds with AI"],
+const awards: Award[] = [
+  ["2026", "1st Prize", "General AI Systems Day — ENSAM Casablanca · AAM Mechatronics Club", "https://www.linkedin.com/posts/activity-7454412780377530368-ynT0?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFLwkv0B7IOen7Fv3mneZeC8PPnM670j83U"],
+  ["2026", "2nd Place — Best Innovation Award", "Innovathon 2026 — Capgemini Engineering Inter-School & University Robotics Competition", "https://lnkd.in/p/ezfzmcmg"],
+  ["2026", "3rd Prize — Innovation Hackathon", "ENSEM-Entreprises Forum 2026 · Autonomous Industry & Cyber-Physical Systems · Represented ENSAM CASA OFFICIEL", "https://www.linkedin.com/posts/activity-7429182551673430016-0bV-?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFLwkv0B7IOen7Fv3mneZeC8PPnM670j83U"],
+  ["2026", "Jury’s Choice Award", "Ramadan’IA National Hackathon — Ministry of Digital Transition & Administrative Reform · Jazari Institute", "https://www.linkedin.com/posts/activity-7445044794558664704-3D_8?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFLwkv0B7IOen7Fv3mneZeC8PPnM670j83U"],
+  ["2025", "Finalist — Techathon", "Techathon — Capgemini Engineering · Smarter Worlds with AI", "https://lnkd.in/p/ef5ksjeU"],
   ["2026", "Finalist — JNITI", "JNITI 2026 — National Day of Technological Innovation in Engineering · Innovation as a vector of growth and driver of progress · Mohammed V University of Rabat"],
 ];
 
@@ -149,7 +157,7 @@ export default function Home() {
 
         <section id="projects" className="projects section-light"><div className="section-label"><span>SYS / 05</span><span>SELECTED WORK</span></div><div className="projects-head"><div><p className="kicker">05 — SELECTED PROJECTS</p><h2>Complex problems.<br /><i>Concrete responses.</i></h2></div><span className="project-count">04 / 04</span></div><div className="project-switcher">{projects.map((project) => <button key={project.id} className={activeProject === project.id ? "active" : ""} onClick={() => setActiveProject(project.id)}><span>{project.number}</span>{project.title}</button>)}</div><div className={`project-feature ${current.id === "smart-energy" ? "flagship-project" : ""} ${current.id === "mes-platform" ? "compact-project" : ""}`}><div className="project-image"><ResponsiveImage name={current.image} alt={current.title} sizes="(max-width: 900px) 100vw, 50vw" /><div className="image-caption">{current.type} <span>↗</span></div></div><div className="project-info"><p className="kicker blue">PROJECT / {current.number}</p><h3>{current.title}</h3><p className="project-summary">{current.summary}</p>{current.flow && <ArchitectureDiagram flow={current.flow} />}{current.action && <a className="project-action" href={current.action.href} target="_blank" rel="noreferrer"><span>{current.action.label}</span><ExternalLink size={15} /></a>}<div className="proof"><Check size={15} /><span>{current.proof}</span></div><div className="tags dark-tags">{current.tags.map((tag) => <span key={tag}>{tag}</span>)}</div></div></div></section>
 
-        <section id="achievements" className="achievements section-blue"><div className="section-label"><span>SYS / 06</span><span>VERIFIED OUTPUT</span></div><div className="achievements-head"><div><p className="kicker">06 — AWARDS &amp; CHALLENGES</p><h2>Proof points<br /><i>that count.</i></h2></div></div><div className="award-list">{awards.map(([year, title, event]) => <div className="award-row" key={event}><span className="award-year">{year}</span><div className="award-copy"><strong>{title}<ArrowUpRight className="award-title-arrow" size={14} aria-hidden="true" /></strong><p>{event}</p></div><ArrowUpRight size={16} /></div>)}</div></section>
+        <section id="achievements" className="achievements section-blue"><div className="section-label"><span>SYS / 06</span><span>VERIFIED OUTPUT</span></div><div className="achievements-head"><div><p className="kicker">06 — AWARDS &amp; CHALLENGES</p><h2>Proof points<br /><i>that count.</i></h2></div></div><div className="award-list">{awards.map((award) => <AwardRow key={award[2]} award={award} />)}</div></section>
 
         <section id="programs" className="programs-section section-light"><div className="section-label"><span>SYS / 08</span><span>PROGRAMS &amp; TECHNICAL ENGAGEMENTS</span></div><div className="program-layout"><div className="program-intro"><p className="kicker blue">08 — PROGRAMS &amp; TECHNICAL ENGAGEMENTS</p><h2>Energy transition,<br /><i>made tangible.</i></h2><p className="section-lede">A concise technical engagement connecting emerging energy technologies with real-world industrial challenges.</p><div className="program-signal"><span>GH2</span><small>GREEN HYDROGEN<br />POWER-TO-X<br />INDUSTRIAL DECARBONIZATION</small></div></div><article className="program-card"><div className="program-card-head"><div><p className="program-eyebrow">SUMMER SCHOOL &amp; HACKATHON · GH2CAMP_3.0</p><h3>Green Hydrogen Morocco Camp 2026</h3><p className="company">GIZ Morocco <b>|</b> IRESEN <b>|</b> UM6P</p></div><span className="program-index">08</span></div><p className="program-description">Selected participant in a technical summer school and hackathon focused on green hydrogen, renewable energy integration, Power-to-X and industrial decarbonization, connecting emerging energy technologies with real-world industrial challenges.</p><div className="tags program-tags"><span>Green Hydrogen</span><span>Power-to-X</span><span>Renewable Energy</span><span>Energy Transition</span><span>Industrial Decarbonization</span></div><ProjectGallery images={greenHydrogenImages} title="Green Hydrogen Morocco Camp 2026" eyebrow="PROGRAM EVIDENCE / 08" hint="Open the Green Hydrogen Morocco Camp evidence photograph for a larger view." /></article></div></section>
 

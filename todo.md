@@ -97,3 +97,7 @@
 
 - [x] Ajouter une petite flèche au survol des titres des prix.
 - [x] Vérifier le rendu desktop/mobile et la stabilité du texte.
+
+- [x] Associer les prix demandés à leurs URLs LinkedIn correspondantes.
+- [x] Rendre les lignes cliquables avec ouverture sécurisée dans un nouvel onglet.
+- [x] Laisser JNITI non cliquable et vérifier tous les liens.

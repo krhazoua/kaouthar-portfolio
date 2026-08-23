@@ -258,3 +258,8 @@
 @media (hover: none) {
   .achievements .award-title-arrow { display: none; }
 }
+
+/* Design: Système Signal — linked award rows preserve the evidence-list appearance while exposing a precise keyboard focus state. */
+.achievements .award-row-link { color: inherit; text-decoration: none; cursor: pointer; }
+.achievements .award-row-link:focus-visible { outline: 1px solid var(--green); outline-offset: 4px; }
+.achievements .award-row-link:hover { color: inherit; }
