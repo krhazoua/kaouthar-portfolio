@@ -122,3 +122,21 @@
 /* Design: Système Signal — le CV devient l’action de sortie la plus nette du contact, traitée comme un bouton de commande plutôt qu’un lien secondaire. */
 .contact-actions .cv-link { background: var(--cobalt); color: white; border-color: var(--cobalt); padding: 16px 18px; box-shadow: 6px 6px 0 rgba(47,107,255,.14); }
 .contact-actions .cv-link:hover { background: #1d5be0; color: white; transform: translateY(-2px); }
+
+/* Design: Système Signal — Project 04 is an evidence archive: controlled, horizontal and readable, never a collage. */
+.compact-project { max-width: 1120px; }
+.project-gallery { margin-top: 26px; padding-top: 18px; border-top: 1px solid rgba(39,48,58,.18); }
+.project-gallery-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; margin-bottom: 12px; }
+.project-gallery-head > div:first-child { display: grid; gap: 5px; }
+.project-gallery-head span { color: var(--cobalt); font: 600 9px/1.2 var(--mono); letter-spacing: .14em; }
+.project-gallery-head strong { color: #27303a; font: 600 13px/1.3 var(--display); }
+.gallery-controls { display: flex; gap: 6px; }
+.gallery-controls button { width: 30px; height: 30px; border: 1px solid #cbd0d5; background: transparent; color: #27303a; font: 600 16px/1 var(--mono); transition: background .18s var(--ease-out), color .18s var(--ease-out), transform .18s var(--ease-out); }
+.gallery-controls button:hover { background: var(--cobalt); color: white; border-color: var(--cobalt); transform: translateY(-1px); }
+.project-gallery-track { display: flex; gap: 12px; overflow-x: auto; overscroll-behavior-inline: contain; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: var(--cobalt) #dfe2de; padding: 2px 2px 12px; }
+.project-gallery-card { flex: 0 0 min(390px, 76vw); aspect-ratio: 16 / 7; padding: 0; border: 1px solid #d0d4d5; background: #f7f8f6; overflow: hidden; scroll-snap-align: start; cursor: zoom-in; }
+.project-gallery-card img { display: block; width: 100%; height: 100%; object-fit: contain; transition: transform .22s var(--ease-out); }
+.project-gallery-card:hover img { transform: scale(1.025); }
+.project-gallery-hint { margin: 8px 0 0; color: #7a8087; font: 9px/1.4 var(--mono); letter-spacing: .06em; }
+.flagship-project .project-image { border-color: rgba(47,107,255,.55); box-shadow: 12px 12px 0 rgba(47,107,255,.10); }
+@media (max-width: 600px) { .project-gallery-head { align-items: flex-start; } .project-gallery-card { flex-basis: 84vw; aspect-ratio: 16 / 8; } .project-gallery-head strong { font-size: 12px; } .gallery-controls button { width: 28px; height: 28px; } }

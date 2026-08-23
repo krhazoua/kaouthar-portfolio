@@ -29,6 +29,10 @@
 - [x] Vérifier le rendu et préparer la mise à jour du portfolio existant.
 - [x] Appliquer uniquement les six raffinements finaux demandés sans redesign ni ajout de contenu.
 - [x] Vérifier le build et le rendu desktop/mobile après ces corrections ciblées.
+- [x] Ajouter le projet 04 Production Scheduling & MES Platform dans le sélecteur existant.
+- [x] Intégrer les six captures MES/ERP uniquement dans une galerie horizontale dédiée au projet 04.
+- [x] Ajouter l’ouverture en nouvelle vue, la navigation et le responsive de la galerie.
+- [x] Vérifier les quatre projets et préparer la livraison.
 - [x] Remplacer la section Volunteering & Leadership par les trois expériences détaillées fournies.
 - [x] Ajouter les logos A&M Mechatronics, JLM ENSAM Casablanca et Destination succès avec une composition sophistiquée.
 - [x] Réattribuer les logos : rouge pour Technical Trainer, vert pour JLM ENSAM Casablanca, noir pour Destination succès.
