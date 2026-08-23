@@ -9,4 +9,5 @@
 - [x] Remplacer le checkpoint final après tests responsive et vérification des liens.
 - [ ] Ajouter un espace réservé image pour chaque distinction dans la section Awards.
 - [x] Remplacer le placeholder Innovathon par les deux visuels fournis et utiliser l’intitulé complet Capgemini Engineering.
+- [x] Ajouter l’image et la thématique du 3rd Prize — Innovation Hackathon | ENSEM-Entreprises Forum 2026.
 - [x] Remplacer le placeholder General AI Systems Day par les deux visuels fournis et préciser ENSAM Casablanca comme organisme décernant le prix.
