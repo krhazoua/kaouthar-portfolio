@@ -76,6 +76,3 @@
 - [x] Téléverser et intégrer le logo CIEC ENSAM Casablanca.
 - [x] Ajouter une section Volunteering & Leadership pour le rôle de President of CIEC.
 - [x] Agrandir les images des Awards et appliquer un traitement visuel plus élégant.
-- [x] Auditer les images et cadres présents dans Awards & Challenges.
-- [x] Supprimer les images et cadres de la section Awards en conservant le texte.
-- [x] Vérifier le rendu responsive après suppression.
