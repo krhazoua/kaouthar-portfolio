@@ -91,3 +91,6 @@
 - [x] Identifier le style du cadre vert résiduel dans Awards.
 - [x] Retirer uniquement ce cadre sans modifier les autres éléments.
 - [x] Vérifier le rendu après correction.
+
+- [x] Ajouter un effet de survol subtil aux textes des prix dans Awards.
+- [x] Vérifier l’accessibilité et le rendu desktop/mobile après l’ajout.

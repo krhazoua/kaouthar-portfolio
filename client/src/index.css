@@ -241,3 +241,11 @@
 .achievements .achievements-head img,
 .achievements .award-pair,
 .achievements .award-placeholder { display: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; background: transparent !important; }
+
+/* Design: Système Signal — award text responds like a quiet status signal, using color only and never shifting layout. */
+@media (hover: hover) {
+  .achievements .award-copy strong,
+  .achievements .award-copy p { transition: color .18s var(--ease-out), text-shadow .18s var(--ease-out); }
+  .achievements .award-row:hover .award-copy strong { color: var(--green); text-shadow: 0 0 14px rgba(191,230,113,.16); }
+  .achievements .award-row:hover .award-copy p { color: rgba(255,255,255,.92); }
+}
