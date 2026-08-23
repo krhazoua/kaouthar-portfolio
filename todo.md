@@ -51,6 +51,9 @@
 - [x] Inventorier les images utilisées par chaque projet et chaque galerie.
 - [x] Vérifier l’absence de références répétées et corriger les doublons éventuels.
 - [x] Vérifier le build et le rendu après l’audit des images.
+- [x] Téléverser la photographie jointe pour Smart Energy Guardian.
+- [x] Remplacer la référence d’image du projet sans modifier les autres projets.
+- [x] Vérifier le build et le rendu responsive après remplacement.
 - [x] Remplacer la section Volunteering & Leadership par les trois expériences détaillées fournies.
 - [x] Ajouter les logos A&M Mechatronics, JLM ENSAM Casablanca et Destination succès avec une composition sophistiquée.
 - [x] Réattribuer les logos : rouge pour Technical Trainer, vert pour JLM ENSAM Casablanca, noir pour Destination succès.

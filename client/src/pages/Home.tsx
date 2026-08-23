@@ -12,7 +12,7 @@ const projects = [
     title: "Smart Energy Guardian",
     summary: "An AI-powered industrial energy management platform combining machine learning, computer vision and real-time monitoring to optimize energy consumption and support predictive maintenance.",
     proof: "Winner — Falling Walls Lab Morocco 2026",
-    image: `${A}smart-energy_b1803adc.jpeg`,
+    image: `${A}smart-energy-guardian-project_f20e1c50.jpeg`,
     tags: ["Python", "OpenCV", "YOLO", "ESP32", "Predictive Analytics"],
     flow: "ESP32/Sensors → Data Acquisition → AI & Computer Vision → Analytics → Energy Intelligence → Monitoring",
   },
