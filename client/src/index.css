@@ -68,3 +68,16 @@
 .experience-points li { color: #9ca0a9; font-size: 13px; line-height: 1.55; padding-left: 18px; position: relative; }
 .experience-points li::before { content: '↳'; position: absolute; left: 0; color: var(--cobalt); font: 12px var(--mono); }
 @media (max-width: 600px) { .experience-points li { font-size: 12px; } }
+
+/* Design: Système Signal — les logos deviennent des balises de réseau, contenus dans des plaques ivoire et reliés par une ligne de statut cobalt. */
+.leadership-intro { position: relative; }
+.leadership-note { margin-top: 62px; display: flex; align-items: center; gap: 15px; color: var(--cobalt); }
+.leadership-note > span { font: 600 42px var(--display); letter-spacing: -.08em; }
+.leadership-note small { color: #7a8087; font: 9px/1.45 var(--mono); letter-spacing: .1em; }
+.leadership-card { gap: 22px; }
+.leadership-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.leadership-top img { width: 58px; height: 58px; object-fit: contain; border: 1px solid #c7cac5; padding: 6px; background: #f8f8f5; box-shadow: 5px 5px 0 rgba(47,107,255,.1); }
+.leadership-index { padding-top: 7px; }
+.leadership-card h3 { max-width: 430px; }
+.leadership-card .tags { margin-top: 17px; }
+@media (max-width: 600px) { .leadership-note { margin-top: 35px; } .leadership-top img { width: 50px; height: 50px; } }
