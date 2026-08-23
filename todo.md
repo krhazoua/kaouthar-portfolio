@@ -178,3 +178,7 @@
 - [x] Analyser le FAB et les composants de dialogue existants.
 - [x] Implémenter une modale accessible avec formulaire de contact simple.
 - [x] Vérifier le clavier, la validation, l’envoi mailto et le responsive.
+
+- [x] Analyser le flux de soumission actuel du formulaire.
+- [x] Ajouter une confirmation de succès visuelle après soumission.
+- [x] Vérifier l’accessibilité et le comportement de soumission.

@@ -153,10 +153,11 @@ export default function Home() {
     event.preventDefault();
     const subject = `Portfolio enquiry from ${contactForm.name}`;
     const body = [`Name: ${contactForm.name}`, `Email: ${contactForm.email}`, "", contactForm.message].join("\n");
-    window.location.href = `mailto:rhazouanekaouthar@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const mailtoUrl = `mailto:rhazouanekaouthar@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     setContactOpen(false);
     setContactForm({ name: "", email: "", message: "" });
-    toast.success("Email draft ready", { description: "Your email client will open with the message.", duration: 2600 });
+    toast.success("Message ready to send", { description: "Your email client is opening now.", duration: 3200 });
+    window.setTimeout(() => { window.location.href = mailtoUrl; }, 160);
   };
   const copyProjectLink = async () => {
     const projectUrl = new URL(window.location.href);
