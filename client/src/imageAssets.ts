@@ -13,6 +13,18 @@ export const imageAssets: Record<string, ImageAsset> = {
     width: 200,
     height: 200,
   },
+  'techathon-team-capgemini-2026.webp': {
+    fallback: '/manus-storage/techathon-team-capgemini-2026_b6acec28.webp',
+    srcSet: '/manus-storage/techathon-team-capgemini-2026_w480_c4cff9c9.webp 480w, /manus-storage/techathon-team-capgemini-2026_w800_efb9602b.webp 800w, /manus-storage/techathon-team-capgemini-2026_w1200_be488eeb.webp 1200w, /manus-storage/techathon-team-capgemini-2026_w1600_571034e4.webp 1600w, /manus-storage/techathon-team-capgemini-2026_w2048_7c0e8dcf.webp 2048w',
+    width: 2048,
+    height: 1536,
+  },
+  'techathon-prototype-capgemini-2026.jpeg': {
+    fallback: '/manus-storage/techathon-prototype-capgemini-2026_5c537766.jpeg',
+    srcSet: '/manus-storage/techathon-prototype-capgemini-2026_w480_f26d242a.webp 480w, /manus-storage/techathon-prototype-capgemini-2026_w800_aa4703f0.webp 800w, /manus-storage/techathon-prototype-capgemini-2026_w1200_11c64af9.webp 1200w',
+    width: 1201,
+    height: 1600,
+  },
   'cee-award_a239196d.webp': {
     fallback: '/manus-storage/cee-award_a239196d.webp',
     srcSet: '/manus-storage/cee-award_a239196d_w480_1ce1977b.webp 480w, /manus-storage/cee-award_a239196d_w800_27d2ce71.webp 800w, /manus-storage/cee-award_a239196d_w1200_a70d5dff.webp 1200w, /manus-storage/cee-award_a239196d_w2048_8b83e7f5.webp 2048w',

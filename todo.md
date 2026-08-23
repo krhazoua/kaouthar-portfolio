@@ -61,6 +61,9 @@
 - [x] Auditer l’alignement des images dans Awards & Challenges et Visual Archive.
 - [x] Regrouper et aligner les visuels par compétition et par preuve technique.
 - [x] Vérifier le rendu responsive après réorganisation.
+- [x] Téléverser les deux images jointes pour Finalist — Techathon.
+- [x] Remplacer uniquement les deux preuves visuelles de la ligne Techathon.
+- [x] Vérifier le positionnement desktop/mobile après remplacement.
 - [x] Remplacer la section Volunteering & Leadership par les trois expériences détaillées fournies.
 - [x] Ajouter les logos A&M Mechatronics, JLM ENSAM Casablanca et Destination succès avec une composition sophistiquée.
 - [x] Réattribuer les logos : rouge pour Technical Trainer, vert pour JLM ENSAM Casablanca, noir pour Destination succès.
