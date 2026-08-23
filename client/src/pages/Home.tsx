@@ -166,7 +166,12 @@ export default function Home() {
     setContactForm({ name: "", email: "", message: "" });
     setContactEmailTouched(false);
     toast.success("Message ready to send", { description: "Your email client is opening now.", duration: 3200 });
-    window.setTimeout(() => { window.location.href = mailtoUrl; }, 160);
+    window.setTimeout(() => {
+      window.location.href = mailtoUrl;
+      window.setTimeout(() => {
+        toast.success("Email client opened", { description: "Your message is ready to review and send.", duration: 3200 });
+      }, 500);
+    }, 160);
   };
   const copyProjectLink = async () => {
     const projectUrl = new URL(window.location.href);

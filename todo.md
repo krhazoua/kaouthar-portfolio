@@ -186,3 +186,8 @@
 - [x] Analyser l’état actuel du formulaire et de la validation native.
 - [x] Implémenter la validation email en temps réel avec feedback accessible.
 - [x] Vérifier le feedback, la soumission bloquée et le responsive.
+
+## Confirmation post-ouverture du client de messagerie
+- [x] Analyser le déclenchement mailto et le toast actuel.
+- [x] Ajouter une confirmation après le déclenchement du client email.
+- [x] Vérifier l’accessibilité, le responsive et le build.
