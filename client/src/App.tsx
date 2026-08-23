@@ -26,9 +26,9 @@ function Router() {
 function App() {
   return (
     <ErrorBoundary>
-      <ThemeProvider
+        <ThemeProvider
         defaultTheme="dark"
-        // switchable
+        switchable
       >
         <TooltipProvider>
           <Toaster position="bottom-right" visibleToasts={2} toastOptions={{ duration: 2200, classNames: { toast: "signal-toast", title: "signal-toast-title", description: "signal-toast-description" } }} />

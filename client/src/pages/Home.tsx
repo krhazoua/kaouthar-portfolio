@@ -1,8 +1,9 @@
 // Design: Système Signal — composition éditoriale asymétrique, fond graphite, accent Signal Cobalt, métadonnées monospaces.
 import { useRef, useState } from "react";
-import { ArrowUpRight, Check, ChevronDown, Copy, Download, ExternalLink, Github, Linkedin, Mail, Menu, X } from "lucide-react";
+import { ArrowUpRight, Check, ChevronDown, Copy, Download, ExternalLink, Github, Linkedin, Mail, Menu, Moon, Sun, X } from "lucide-react";
 import { getImageAsset } from "../imageAssets";
 import { toast } from "sonner";
+import { useTheme } from "../contexts/ThemeContext";
 
 const A = "/manus-storage/";
 
@@ -119,6 +120,7 @@ function ProjectGallery({ images, title, eyebrow = "PROJECT EVIDENCE / 04", hint
 }
 
 export default function Home() {
+  const { theme, toggleTheme } = useTheme();
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeProject, setActiveProject] = useState(() => {
     const projectFromUrl = new URLSearchParams(window.location.search).get("project");
@@ -220,7 +222,7 @@ export default function Home() {
           {["about", "experience", "projects", "leadership", "achievements", "programs", "skills", "volunteering"].map((item, i) => <button key={item} onClick={() => scrollTo(item)}><span>0{i + 1}</span>{item === "about" ? "About" : item === "experience" ? "Experience" : item === "volunteering" ? "Volunteering" : item === "leadership" ? "Leadership" : item === "projects" ? "Projects" : item === "achievements" ? "Awards" : item === "programs" ? "Programs" : "Skills"}</button>)}
           <button className="nav-contact" onClick={() => scrollTo("contact")}>Open a channel <ArrowUpRight size={15} /></button>
         </nav>
-        <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Ouvrir le menu">{menuOpen ? <X /> : <Menu />}</button>
+        <div className="topbar-tools"><button type="button" className="theme-toggle" onClick={() => toggleTheme?.()} aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"} title={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}>{theme === "dark" ? <Sun size={15} /> : <Moon size={15} />}<span>{theme === "dark" ? "LIGHT" : "DARK"}</span></button><button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Ouvrir le menu">{menuOpen ? <X /> : <Menu />}</button></div>
       </header>
       <aside className="system-rail" aria-hidden="true"><span>KR / SYS</span><i></i><span>08 CHAPTERS</span></aside>
 

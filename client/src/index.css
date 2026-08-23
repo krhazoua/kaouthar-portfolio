@@ -751,3 +751,135 @@
     animation: none;
   }
 }
+
+
+/* Système Signal theme switch — dark remains the default; light mode preserves the same hierarchy with calmer readable surfaces. */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+  padding: 9px 10px;
+  border: 1px solid rgba(255, 255, 255, .28);
+  background: rgba(17, 19, 24, .56);
+  color: #f4f5f8;
+  cursor: pointer;
+  font: 600 9px var(--mono);
+  letter-spacing: .08em;
+  line-height: 1;
+  transition: color .2s var(--ease-out), background .2s var(--ease-out), border-color .2s var(--ease-out), transform .16s var(--ease-out);
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus-visible {
+  border-color: var(--green);
+  background: rgba(17, 19, 24, .82);
+  color: var(--green);
+  outline: none;
+}
+
+.theme-toggle:focus-visible {
+  box-shadow: 0 0 0 3px rgba(180, 227, 74, .18);
+}
+
+.theme-toggle:active { transform: scale(.97); }
+
+:root:not(.dark) .section-dark {
+  background: #e7e7e2;
+  color: var(--foreground);
+}
+
+:root:not(.dark) .section-dark .section-label {
+  border-color: rgba(21, 23, 28, .16);
+  color: #737b83;
+}
+
+:root:not(.dark) .section-dark h2,
+:root:not(.dark) .section-dark h3 {
+  color: var(--foreground);
+}
+
+:root:not(.dark) .section-dark h2 span {
+  color: #5c6572;
+}
+
+:root:not(.dark) .section-dark .section-lede,
+:root:not(.dark) .section-dark .timeline p:not(.company),
+:root:not(.dark) .section-dark .leadership-card p:not(.company) {
+  color: #5f656c;
+}
+
+:root:not(.dark) .section-dark .timeline article,
+:root:not(.dark) .section-dark .leadership-stack,
+:root:not(.dark) .section-dark .leadership-card,
+:root:not(.dark) .section-dark footer {
+  border-color: rgba(21, 23, 28, .16);
+}
+
+:root:not(.dark) .section-dark .timeline h3,
+:root:not(.dark) .section-dark .contact-link {
+  color: var(--foreground);
+}
+
+:root:not(.dark) .section-dark .contact-link {
+  border-color: rgba(21, 23, 28, .18);
+}
+
+:root:not(.dark) .section-dark .contact-link:hover {
+  color: var(--cobalt);
+}
+
+:root:not(.dark) .section-dark .contact-orbit {
+  border-color: rgba(21, 23, 28, .18);
+}
+
+:root:not(.dark) .section-dark footer {
+  color: #69717c;
+}
+
+:root:not(.dark) .section-dark .tags span {
+  border-color: #b6bab8;
+  color: #565c63;
+}
+
+:root:not(.dark) .theme-toggle {
+  border-color: rgba(21, 23, 28, .26);
+  background: rgba(240, 240, 236, .72);
+  color: var(--foreground);
+}
+
+:root:not(.dark) .theme-toggle:hover,
+:root:not(.dark) .theme-toggle:focus-visible {
+  border-color: #4e8c15;
+  background: #f8f8f5;
+  color: #4e8c15;
+}
+
+@media (max-width: 900px) {
+  .theme-toggle { margin-left: auto; margin-right: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle { transition: none; }
+}
+
+
+/* Système Signal header tools — keep theme control and menu toggle grouped without compressing navigation labels. */
+.topbar-tools {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 0 0 auto;
+  margin-left: 18px;
+}
+
+.nav button { white-space: nowrap; }
+
+@media (min-width: 901px) and (max-width: 1180px) {
+  .nav { gap: 17px; }
+}
+
+@media (max-width: 900px) {
+  .topbar-tools { margin-left: auto; gap: 12px; }
+  .theme-toggle { margin: 0; }
+}

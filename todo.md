@@ -162,3 +162,7 @@
 - [x] Analyser le rendu actuel des filtres et des cartes projet.
 - [x] Implémenter une transition fluide lors de l’application d’un filtre.
 - [x] Vérifier l’animation, le responsive et prefers-reduced-motion.
+
+- [x] Analyser le système de thème et les tokens visuels existants.
+- [x] Implémenter une bascule sombre/clair accessible et mémorisée.
+- [x] Vérifier la persistance, le contraste et le responsive des deux thèmes.
