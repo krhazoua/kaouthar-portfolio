@@ -166,3 +166,7 @@
 - [x] Analyser le système de thème et les tokens visuels existants.
 - [x] Implémenter une bascule sombre/clair accessible et mémorisée.
 - [x] Vérifier la persistance, le contraste et le responsive des deux thèmes.
+
+- [x] Analyser les actions de contact et les zones fixes existantes.
+- [x] Implémenter un FAB email accessible et responsive.
+- [x] Vérifier l’accessibilité, les chevauchements et le rendu desktop/mobile.

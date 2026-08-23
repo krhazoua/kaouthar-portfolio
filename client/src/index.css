@@ -883,3 +883,53 @@
   .topbar-tools { margin-left: auto; gap: 12px; }
   .theme-toggle { margin: 0; }
 }
+
+
+/* Système Signal contact FAB — persistent quick channel, kept above content with a compact responsive footprint. */
+.contact-fab {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 30;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 15px;
+  border: 1px solid var(--cobalt);
+  background: var(--cobalt);
+  color: #fff;
+  box-shadow: 6px 6px 0 rgba(21, 23, 28, .2);
+  font: 600 10px var(--mono);
+  letter-spacing: .08em;
+  line-height: 1;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: transform .18s var(--ease-out), background .18s var(--ease-out), box-shadow .18s var(--ease-out);
+}
+
+.contact-fab:hover {
+  background: #1d5be0;
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 8px 8px 0 rgba(21, 23, 28, .24);
+}
+
+.contact-fab:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(180, 227, 74, .8), 7px 7px 0 rgba(21, 23, 28, .2);
+}
+
+.contact-fab:active { transform: scale(.97); }
+
+@media (max-width: 600px) {
+  .contact-fab {
+    right: 16px;
+    bottom: 16px;
+    padding: 12px 13px;
+    gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-fab { transition: none; }
+}
