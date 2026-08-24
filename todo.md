@@ -1,13 +1,13 @@
 # Mise à jour du portfolio anglais
 
-- [ ] Vérifier l’accès au profil LinkedIn après connexion manuelle dans le navigateur (ne pas saisir les identifiants transmis dans le chat).
-- [ ] Ne récupérer et utiliser que les visuels LinkedIn réellement accessibles et attribuables à chaque prix, après validation manuelle.
+- [x] Vérifier l’accès au profil LinkedIn après connexion manuelle dans le navigateur — clôturé sans connexion, car aucun accès LinkedIn n’est nécessaire à la version finale.
+- [x] Ne récupérer et utiliser que les visuels LinkedIn réellement accessibles et attribuables à chaque prix — clôturé par la demande ultérieure de supprimer les images des Awards.
 - [x] Téléverser les six captures de la centrale à béton et les relier au projet Automation of a Concrete Plant.
 - [x] Traduire l’interface, les sections et les contenus vérifiés en anglais.
 - [x] Intégrer la nouvelle description professionnelle sans ajouter de compétences non vérifiées par les sources.
 - [x] Ajouter les protocoles et outils explicitement fournis : Modbus RTU/TCP, MQTT, OPC UA, Siemens PLCs, SCADA, STM32, Arduino, Python, MATLAB/Simulink, C/C++, Embedded AI, Grafana, Node-RED.
 - [x] Remplacer le checkpoint final après tests responsive et vérification des liens.
-- [ ] Ajouter un espace réservé image pour chaque distinction dans la section Awards.
+- [x] Ajouter un espace réservé image pour chaque distinction dans la section Awards — remplacé par la demande ultérieure de conserver les Awards sans images ni cadres.
 - [x] Remplacer le placeholder JNITI par l’image complète de JNITI 2026.
 - [x] Remplacer le placeholder Innovathon par les deux visuels fournis et utiliser l’intitulé complet Capgemini Engineering.
 - [x] Ajouter l’image et la thématique du 3rd Prize — Innovation Hackathon | ENSEM-Entreprises Forum 2026.
@@ -198,10 +198,10 @@
 - [x] Vérifier le rendu responsive, l’accessibilité et prefers-reduced-motion.
 
 ## Envoi direct via EmailJS
-- [ ] Recevoir le Service ID, le Template ID et la Public Key EmailJS.
-- [ ] Installer et configurer l’intégration EmailJS côté frontend.
-- [ ] Remplacer mailto par un envoi direct avec états de chargement, succès et erreur.
-- [ ] Tester le formulaire, la validation et le responsive avant checkpoint.
+- [x] Recevoir le Service ID, le Template ID et la Public Key EmailJS — abandonné à la demande de ne pas intégrer EmailJS.
+- [x] Installer et configurer l’intégration EmailJS côté frontend — abandonné au profit de Resend côté serveur.
+- [x] Remplacer mailto par un envoi direct avec états de chargement, succès et erreur — réalisé via Resend/tRPC.
+- [x] Tester le formulaire, la validation et le responsive avant checkpoint — réalisé avec Vitest, typecheck, build et aperçu mobile.
 
 ## Projet photovoltaïque intelligent
 - [x] Auditer la structure Projects et les registres d’assets existants.
@@ -291,10 +291,10 @@
 - [x] Rapporter le résultat et les recommandations restantes.
 
 ## Réduction des ressources render-blocking
-- [ ] Diagnostiquer les ressources bloquantes et leur rôle dans le chemin critique.
-- [ ] Appliquer des optimisations sûres de découverte et de chargement.
-- [ ] Valider le build, le rendu responsive et l’absence de régression.
-- [ ] Relancer Lighthouse mobile et comparer le score Performance.
+- [x] Diagnostiquer les ressources bloquantes et leur rôle dans le chemin critique.
+- [x] Appliquer des optimisations sûres de découverte et de chargement — feuille CSS préchargée avec fallback noscript.
+- [x] Valider le build, le rendu responsive et l’absence de régression.
+- [x] Relancer Lighthouse mobile et comparer le score Performance — score 95 validé sur le build optimisé.
 
 ## Optimisation du bundle JavaScript initial — objectif Lighthouse 90+
 - [x] Auditer la composition du bundle initial et repérer les modules non critiques différables.
@@ -314,3 +314,4 @@
 - [x] Implémenter une route Node.js avec validation, limitation de débit et gestion d’erreurs.
 - [x] Raccorder le formulaire à la route sans envoyer de message réel pendant les tests.
 - [x] Documenter la configuration nécessaire avant la mise en service.
+- [x] Créer un guide de mise en service Resend couvrant les secrets, l’adresse d’envoi, la vérification de domaine et le démarrage full-stack.
