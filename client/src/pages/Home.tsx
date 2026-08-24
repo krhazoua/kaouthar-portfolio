@@ -21,7 +21,7 @@ type ResponsiveImageProps = {
 
 function ResponsiveImage({ name, alt, sizes = "100vw", priority = false, className }: ResponsiveImageProps) {
   const asset = getImageAsset(name);
-  return <picture className="responsive-picture"><source type="image/webp" srcSet={asset.srcSet} sizes={sizes} /><img className={className} src={asset.fallback} alt={alt} width={asset.width} height={asset.height} loading={priority ? "eager" : "lazy"} decoding={priority ? "sync" : "async"} fetchPriority={priority ? "high" : undefined} /></picture>;
+  return <picture key={name} className="responsive-picture"><source type="image/webp" srcSet={asset.srcSet} sizes={sizes} /><img className={`${className ?? ""} responsive-image image-loading`} src={asset.fallback} alt={alt} width={asset.width} height={asset.height} loading={priority ? "eager" : "lazy"} decoding={priority ? "sync" : "async"} fetchPriority={priority ? "high" : undefined} aria-busy="true" onLoad={(event) => { event.currentTarget.classList.remove("image-loading"); event.currentTarget.classList.add("image-ready"); event.currentTarget.setAttribute("aria-busy", "false"); }} onError={(event) => { event.currentTarget.classList.remove("image-loading"); event.currentTarget.classList.add("image-failed"); event.currentTarget.setAttribute("aria-busy", "false"); }} /></picture>;
 }
 
 type Award = readonly [year: string, title: string, event: string, href?: string];

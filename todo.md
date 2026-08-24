@@ -371,3 +371,9 @@
 - [x] Identifier les causes résiduelles : fond hero desktop PNG de 3,78 Mo, favicon PNG de 2,18 Mo, fallbacks non-WebP et priorités réseau inutiles.
 - [x] Appliquer uniquement des optimisations de livraison supplémentaires sans modifier le rendu visuel, le contenu ni la structure.
 - [x] Revalider le chargement desktop/mobile, les galeries, le build et l’absence de régression.
+
+## Skeleton de chargement des images
+- [x] Ajouter un état de chargement visuel accessible autour des images existantes.
+- [x] Faire disparaître le skeleton après décodage de l’image avec une transition légère et stable.
+- [x] Respecter les dimensions, proportions, lazy-loading, responsive et `prefers-reduced-motion` existants.
+- [x] Vérifier le typecheck, les tests, les builds et le rendu desktop/mobile.

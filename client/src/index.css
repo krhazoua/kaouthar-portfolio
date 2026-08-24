@@ -4,6 +4,11 @@
 @custom-variant dark (&:is(.dark *));
 /* Delivery-only utility: picture wrappers stay layout-transparent so existing image geometry is unchanged. */
 .responsive-picture { display: contents; }
+.responsive-image { opacity: .72; }
+.responsive-image.image-loading { background-color: #dfe2de; background-image: linear-gradient(100deg, #dfe2de 18%, #f3f4f1 42%, #dfe2de 66%); background-size: 220% 100%; animation: signal-image-skeleton 1.15s linear infinite; }
+.responsive-image.image-ready, .responsive-image.image-failed { background-color: transparent; background-image: none; opacity: 1; animation: none; transition: opacity .22s var(--ease-out); }
+@keyframes signal-image-skeleton { from { background-position: 180% 0; } to { background-position: -80% 0; } }
+@media (prefers-reduced-motion: reduce) { .responsive-image.image-loading { animation: none; } .responsive-image.image-ready, .responsive-image.image-failed { transition: none; } }
 @theme inline { --radius-sm: 0.2rem; --radius-md: 0.35rem; --radius-lg: 0.5rem; --radius-xl: 0.75rem; --color-background: var(--background); --color-foreground: var(--foreground); --color-card: var(--card); --color-card-foreground: var(--card-foreground); --color-border: var(--border); --color-ring: var(--ring); --color-primary: var(--primary); --color-primary-foreground: var(--primary-foreground); }
 :root { --background: #f0f0ec; --foreground: #15171c; --card: #f8f8f5; --card-foreground: #15171c; --border: #d4d6d2; --ring: #2f6bff; --primary: #2f6bff; --primary-foreground: #fff; --graphite: #15171c; --ink: #252932; --muted: #70757d; --paper: #f0f0ec; --cobalt: #2f6bff; --green: #b4e34a; --line: rgba(21,23,28,.16); --mono: "IBM Plex Mono", monospace; --sans: "IBM Plex Sans", sans-serif; --display: "Space Grotesk", sans-serif; --ease-out: cubic-bezier(.23,1,.32,1); }
 * { box-sizing: border-box; } html { scroll-behavior: smooth; } body { margin: 0; background: var(--paper); color: var(--foreground); font-family: var(--sans); } button, a { font: inherit; } button { border: 0; }
