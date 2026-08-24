@@ -389,3 +389,9 @@
 - [x] Ajouter des effets de survol discrets cohérents avec Système Signal sans déplacer la mise en page.
 - [x] Respecter le clavier, le tactile, `prefers-reduced-motion` et les breakpoints existants.
 - [x] Vérifier le typecheck, les tests, les builds et le rendu desktop/mobile.
+
+## Bouton retour en haut
+- [x] Auditer le défilement existant et les contrôles fixes déjà présents.
+- [x] Ajouter un bouton retour en haut accessible, visible après le scroll et cohérent avec Système Signal.
+- [x] Implémenter le défilement fluide avec prise en charge de `prefers-reduced-motion` et du clavier.
+- [x] Vérifier le responsive, le contraste, le typecheck, les tests et les builds.

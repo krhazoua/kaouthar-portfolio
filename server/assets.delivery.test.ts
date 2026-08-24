@@ -55,6 +55,20 @@ describe("external asset delivery", () => {
     expect(css).toContain("@media (prefers-reduced-motion: reduce)");
   });
 
+  it("keeps the back-to-top control accessible and motion-aware", async () => {
+    const [home, css] = await Promise.all([
+      readClientFile("src/pages/Home.tsx"),
+      readClientFile("src/index.css"),
+    ]);
+    expect(home).toContain("showBackToTop");
+    expect(home).toContain('window.scrollTo({ top: 0, behavior: reducedMotion ? "auto" : "smooth" })');
+    expect(home).toContain('aria-label="Back to top"');
+    expect(home).toContain('tabIndex={showBackToTop ? 0 : -1}');
+    expect(css).toContain(".back-to-top.is-visible");
+    expect(css).toContain("@media (max-width: 600px)");
+    expect(css).toContain("@media (prefers-reduced-motion: reduce)");
+  });
+
   it("contains no Manus storage-proxy references in client sources", async () => {
     const [html, css, registry, home] = await Promise.all([
       readClientFile("index.html"),

@@ -1,5 +1,5 @@
 // Design: Système Signal — composition éditoriale asymétrique, fond graphite, accent Signal Cobalt, métadonnées monospaces.
-import { lazy, Suspense, type FormEvent, useRef, useState } from "react";
+import { lazy, Suspense, type FormEvent, useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Check, ChevronDown, Copy, Download, ExternalLink, Github, Linkedin, Mail, Menu, Moon, Sun, X } from "lucide-react";
 import { getImageAsset } from "../imageAssets";
 import { toast } from "../lib/toast";
@@ -206,9 +206,26 @@ export default function Home() {
   const [contactEmailTouched, setContactEmailTouched] = useState(false);
   const [contactForm, setContactForm] = useState({ name: "", email: "", message: "" });
   const [emailCopied, setEmailCopied] = useState(false);
+  const [showBackToTop, setShowBackToTop] = useState(false);
   const navigationCleanup = useRef<(() => void) | null>(null);
   const copyFeedbackTimer = useRef<number | null>(null);
   const filterTransitionTimer = useRef<number | null>(null);
+  useEffect(() => {
+    let frame = 0;
+    const updateVisibility = () => {
+      if (frame) return;
+      frame = window.requestAnimationFrame(() => {
+        frame = 0;
+        setShowBackToTop(window.scrollY > 520);
+      });
+    };
+    updateVisibility();
+    window.addEventListener("scroll", updateVisibility, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", updateVisibility);
+      if (frame) window.cancelAnimationFrame(frame);
+    };
+  }, []);
   const visibleProjects = technologyFilter === "All technologies" ? projects : projects.filter((project) => project.tags.includes(technologyFilter));
   const current = visibleProjects.find((p) => p.id === activeProject) ?? visibleProjects[0] ?? projects[0];
   const pulseProjectTransition = () => {
@@ -330,6 +347,10 @@ export default function Home() {
     if (copyFeedbackTimer.current) window.clearTimeout(copyFeedbackTimer.current);
     copyFeedbackTimer.current = window.setTimeout(() => setCopiedProject(null), 2200);
   };
+  const scrollToTop = () => {
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reducedMotion ? "auto" : "smooth" });
+  };
   const scrollTo = (id: string) => {
     const target = document.getElementById(id);
     if (!target) return;
@@ -413,6 +434,7 @@ export default function Home() {
         <section className="gallery"><div className="section-label gallery-label"><span>SYS / 09.5</span><span>VISUAL ARCHIVE</span></div><div className="gallery-intro"><p className="kicker blue">FIELD NOTES / 2025—26</p><h2>From Simulation to<br /><i>Industrial Control.</i></h2><p>Simulation, PLC hardware, control logic and real-time supervision connected into one industrial automation workflow.</p></div><div className="gallery-grid"><ResponsiveImage name="tia-network_3e517c2a.png" alt="TIA Portal network configuration" sizes="(max-width: 600px) 100vw, 50vw" /><ResponsiveImage name="plc-hardware_f786d818.png" alt="Siemens S7-300 PLC hardware configuration" sizes="(max-width: 600px) 100vw, 50vw" /><ResponsiveImage name="plc-logic_a37a6dc7.png" alt="PLC control logic in TIA Portal" sizes="(max-width: 600px) 100vw, 50vw" /><ResponsiveImage name="node-red-dashboard_687309cd.png" alt="Node-RED smart concrete plant dashboard" sizes="(max-width: 600px) 100vw, 50vw" /></div></section>
 
         <section id="contact" className="contact section-dark"><div className="contact-orbit" /><div className="section-label"><span>SYS / 10</span><span>OPEN CHANNEL</span></div><div className="contact-layout"><div><p className="kicker blue">10 — CONTACT</p><h2>Activate<br /><i>what’s next.</i></h2><p className="section-lede">Looking for an engineer who understands the field, the data and the system? The channel is open.</p></div><div className="contact-actions"><a className="contact-link" href="mailto:rhazouanekaouthar@gmail.com"><Mail size={19} /><span>rhazouanekaouthar@gmail.com</span><ArrowUpRight size={17} /></a><a className="contact-link" href="https://www.linkedin.com/in/kaouthar-rhazouane/" target="_blank" rel="noreferrer"><Linkedin size={19} /><span>LinkedIn / Kaouthar Rhazouane</span><ExternalLink size={16} /></a><a className="cv-link" href="https://files.manuscdn.com/user_upload_by_module/session_file/310519663887426210/DAvUHyTIiXZlwVvb.pdf" target="_blank" rel="noreferrer"><Download size={17} /> Download Resume <span>PDF</span></a></div></div><footer><span>KAOUTHAR RHAZOUANE</span><span>INTELLIGENT ELECTRICAL SYSTEMS</span><span>© 2026 / CASABLANCA</span></footer></section>
+      <button type="button" className={`back-to-top${showBackToTop ? " is-visible" : ""}`} onClick={scrollToTop} aria-label="Back to top" title="Back to top" aria-hidden={!showBackToTop} tabIndex={showBackToTop ? 0 : -1}><ChevronDown size={17} aria-hidden="true" /></button>
       <button type="button" className="contact-fab" onClick={() => setContactOpen(true)} aria-label="EMAIL ME — open contact form for Kaouthar Rhazouane" aria-haspopup="dialog" title="Contact Kaouthar"><Mail size={17} aria-hidden="true" /><span>EMAIL ME</span><ArrowUpRight size={14} aria-hidden="true" /><span className="contact-fab-tooltip" role="tooltip" aria-hidden="true">Contact Kaouthar</span></button>
       <Suspense fallback={<div className="contact-dialog-loading" role="status" aria-live="polite" aria-label="Opening contact form"><span className="contact-dialog-loading-mark" aria-hidden="true" /> <span>OPENING CHANNEL</span></div>}>
         {contactOpen ? <LazyContactDialog
