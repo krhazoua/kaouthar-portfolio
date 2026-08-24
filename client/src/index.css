@@ -1614,9 +1614,9 @@
   pointer-events: none;
   opacity: 0;
   visibility: hidden;
-  transform: translateY(-4px) scale(.97);
+  transform: translateY(6px) scale(.97);
   transform-origin: top right;
-  transition: opacity .18s var(--ease-out), transform .18s var(--ease-out), visibility 0s linear .18s;
+  transition: opacity .2s var(--ease-out), transform .2s var(--ease-out), visibility 0s linear .2s;
 }
 
 .organization-logo-tooltip::before {

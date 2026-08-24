@@ -419,3 +419,9 @@
 - [x] Ajouter une infobulle concise pour chaque organisation des sections 03 et 04.
 - [x] Rendre les infobulles accessibles au survol et au focus clavier, sans gêner le tactile.
 - [x] Vérifier la lisibilité, le responsive, le reduced-motion, le typecheck, les tests et les builds.
+
+## Animation des infobulles organisationnelles
+- [x] Auditer la transition existante des infobulles.
+- [x] Ajouter un fondu et un déplacement subtil vers le haut à l’apparition.
+- [x] Préserver le layout, le focus clavier, le tactile et `prefers-reduced-motion`.
+- [x] Vérifier le typecheck, les tests, les builds et le rendu desktop/mobile.

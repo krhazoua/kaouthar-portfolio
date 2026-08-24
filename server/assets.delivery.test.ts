@@ -99,6 +99,9 @@ describe("external asset delivery", () => {
     expect(css).toContain(".organization-logo-tooltip");
     expect(css).toContain("pointer-events: none");
     expect(css).toContain("visibility: hidden");
+    expect(css).toContain("opacity: 0");
+    expect(css).toContain("transform: translateY(6px) scale(.97)");
+    expect(css).toContain("transition: opacity .2s var(--ease-out), transform .2s var(--ease-out)");
     expect(css).toContain("transform: translateY(0) scale(1)");
   });
 
