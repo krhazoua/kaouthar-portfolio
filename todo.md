@@ -455,3 +455,9 @@
 - [x] Rendre le client de contact compatible avec le backend tRPC de l’aperçu et la Function Netlify de production.
 - [x] Afficher une confirmation de succès uniquement après une réponse valide, et une erreur utile lorsque l’envoi est réellement indisponible.
 - [x] Ajouter les tests de routage et d’états, puis valider typecheck, builds et aperçu.
+
+## Audit — message d’échec toujours visible sur le site testé
+- [x] Vérifier la version réellement servie et la réponse HTTP du endpoint contact.
+- [x] Identifier si l’échec vient d’un déploiement non mis à jour, d’une variable Netlify absente ou d’un contrat frontend/backend incorrect.
+- [x] Corriger la cause restante sans transformer un échec réel en faux succès.
+- [x] Valider la Function, les états du formulaire, les tests, le build et documenter l’action Netlify restante si nécessaire.
