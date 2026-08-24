@@ -443,3 +443,9 @@
 - [x] Conserver l’identité visuelle, la navigation, la structure et le responsive actuels dans les deux thèmes.
 - [x] Mémoriser le choix du thème et respecter `prefers-color-scheme` ainsi que `prefers-reduced-motion`.
 - [x] Vérifier la navigation clavier, les contrastes, le rendu desktop/mobile, les tests et le build.
+
+## Correction — message d’échec du formulaire de contact
+- [x] Reproduire et diagnostiquer l’erreur « Message not sent » dans le submit handler, le client API et le backend.
+- [x] Corriger la cause sans modifier le design, la structure ni les secrets du formulaire.
+- [x] Préserver des états loading, succès et erreur clairs, avec une erreur exploitable lorsque la configuration externe manque.
+- [x] Ajouter ou mettre à jour les tests Vitest, puis valider le typecheck, le build et le rendu du formulaire.

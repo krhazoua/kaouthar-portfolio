@@ -13,9 +13,7 @@ The `netlify.toml` file configures the following safe static build:
 | Node.js | 22 |
 | pnpm | 10.4.1 |
 
-The Netlify build publishes the Vite frontend only. The current Manus full-stack runtime contains Express/tRPC, OAuth, database helpers and the server-side Resend integration; those capabilities are built by `pnpm run build` and started with `pnpm start`. They are not automatically converted into Netlify Functions by this configuration. Netlify supports Express through serverless functions, but migrating the current full-stack runtime would be a separate deployment adaptation rather than a static configuration change [1].
-
-For the current portfolio, the safest options are to use Netlify for the public static frontend while keeping server-side contact delivery on the supported Manus host, or to explicitly migrate the backend routes to Netlify Functions before expecting direct Resend delivery on Netlify.
+The Netlify build publishes the Vite frontend and the dedicated contact Function from `netlify/functions/contact.ts`. The current Manus full-stack runtime still contains Express/tRPC, OAuth and database helpers; those capabilities are built by `pnpm run build` and started with `pnpm start` for Manus hosting. The Netlify deployment intentionally exposes only the contact Function in addition to the static frontend.
 
 ## Secrets
 
@@ -24,7 +22,7 @@ Never commit `.env` files, API keys, access tokens or private certificates. Conf
 | Variable | Required for static frontend | Required for full-stack / contact delivery | Scope |
 |---|---:|---:|---|
 | `RESEND_API_KEY` | No | Yes, when sending is enabled | Server or Function only |
-| `RESEND_FROM_EMAIL` | No | Yes, after a real sender/domain is verified | Server or Function only |
+| `RESEND_FROM_EMAIL` | No | Yes, for a verified sender or an authorized Resend test sender | Function or server only |
 | `JWT_SECRET` | No | Yes for Manus authentication | Server only |
 | `DATABASE_URL` | No | Yes for database features | Server only |
 | `OAUTH_SERVER_URL` | No | Yes for Manus OAuth | Server only |
@@ -34,7 +32,7 @@ Never commit `.env` files, API keys, access tokens or private certificates. Conf
 
 A `VITE_` prefix means that a value can be included in browser code. Do not place `RESEND_API_KEY`, `JWT_SECRET`, `DATABASE_URL` or other server secrets behind a `VITE_` prefix.
 
-Until a real Resend sender is verified, leave `RESEND_FROM_EMAIL` unset. The contact route then returns a controlled unavailable state and does not attempt an email delivery. After deployment, verify a real domain in Resend and set a sender such as `Kaouthar Rhazouane <contact@your-real-domain.com>` in the host’s encrypted environment settings; do not replace this with an invented domain.
+For a domainless Resend test, set `RESEND_FROM_EMAIL=onboarding@resend.dev` in Netlify only when the fixed recipient is the e-mail address associated with the Resend account. For production delivery, verify a real domain in Resend and replace it with a sender such as `Kaouthar Rhazouane <contact@your-real-domain.com>` in Netlify’s encrypted environment settings; do not replace this with an invented domain.
 
 ## Local checks
 
