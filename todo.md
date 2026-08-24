@@ -284,3 +284,14 @@
 - [x] Convertir et téléverser les variantes WebP haute qualité.
 - [x] Mettre à jour le registre sans changer les images affichées.
 - [x] Mesurer le gain et vérifier le rendu responsive.
+
+## Nouvelle relance Lighthouse mobile
+- [x] Exécuter Lighthouse sur le build actuel.
+- [x] Extraire le score Performance et les métriques LCP/FCP/TTI.
+- [x] Rapporter le résultat et les recommandations restantes.
+
+## Réduction des ressources render-blocking
+- [ ] Diagnostiquer les ressources bloquantes et leur rôle dans le chemin critique.
+- [ ] Appliquer des optimisations sûres de découverte et de chargement.
+- [ ] Valider le build, le rendu responsive et l’absence de régression.
+- [ ] Relancer Lighthouse mobile et comparer le score Performance.

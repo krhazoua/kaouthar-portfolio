@@ -719,7 +719,7 @@
 .project-filter-label {
   flex: 0 0 auto;
   margin-right: 5px;
-  color: #747a82;
+  color: #626a73;
   font: 500 9px var(--mono);
   letter-spacing: .11em;
   text-transform: uppercase;
@@ -730,7 +730,7 @@
   padding: 8px 10px;
   border: 1px solid #c8cbc8;
   background: transparent;
-  color: #747a82;
+  color: #626a73;
   cursor: pointer;
   font: 500 9px var(--mono);
   letter-spacing: .04em;
@@ -932,8 +932,8 @@
   align-items: center;
   gap: 9px;
   padding: 13px 15px;
-  border: 1px solid var(--cobalt);
-  background: var(--cobalt);
+  border: 1px solid #2f69f5;
+  background: #2f69f5;
   color: #fff;
   box-shadow: 6px 6px 0 rgba(21, 23, 28, .2);
   font: 600 10px var(--mono);

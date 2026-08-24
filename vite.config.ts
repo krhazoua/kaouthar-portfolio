@@ -150,6 +150,24 @@ function vitePluginManusDebugCollector(): Plugin {
   };
 }
 
+function vitePluginNonBlockingCss(isBuild: boolean): Plugin {
+  return {
+    name: "non-blocking-css",
+    transformIndexHtml: {
+      order: "post",
+      handler(html) {
+        if (!isBuild) return html;
+
+        return html.replace(
+          /<link rel="stylesheet"([^>]*href="[^"]+\.css"[^>]*)>/g,
+          (_match, attrs: string) =>
+            `<link rel="preload" as="style"${attrs} onload="this.onload=null;this.rel='stylesheet'">\n<noscript><link rel="stylesheet"${attrs}></noscript>`,
+        );
+      },
+    },
+  };
+}
+
 function vitePluginStorageProxy(): Plugin {
   return {
     name: "manus-storage-proxy",
@@ -210,6 +228,7 @@ export default defineConfig(({ command }) => ({
     jsxLocPlugin(),
     ...(command === "build" ? [] : [vitePluginManusRuntime(), vitePluginManusDebugCollector()]),
     vitePluginStorageProxy(),
+    vitePluginNonBlockingCss(command === "build"),
   ],
   resolve: {
     alias: {
