@@ -892,6 +892,13 @@
   color: #4e8c15;
 }
 
+:root:not(.dark) .contact-copy-tooltip {
+  border-color: rgba(78, 140, 21, .44);
+  background: #f8f8f5;
+  color: #35670d;
+  box-shadow: 0 8px 24px rgba(21, 23, 28, .12);
+}
+
 @media (max-width: 900px) {
   .theme-toggle { margin-left: auto; margin-right: 12px; }
 }
@@ -1159,7 +1166,8 @@
   padding: 6px 8px;
   border: 1px solid rgba(180, 227, 74, .46);
   background: #15171c;
-  color: var(--green);
+  color: #bfe671;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .24);
   font: 500 9px var(--mono);
   letter-spacing: .06em;
   line-height: 1;

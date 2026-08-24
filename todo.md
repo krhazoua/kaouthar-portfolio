@@ -347,3 +347,8 @@
 - [x] Ajouter l’infobulle « Copier » au repos et « Copié ! » après une copie réussie.
 - [x] Vérifier l’affichage au survol et au focus clavier avec la coche verte existante.
 - [x] Valider le typecheck, les tests, le build et le responsive.
+
+## Infobulle — adaptation aux thèmes sombre et clair
+- [x] Inspecter les tokens de couleur et les états de thème existants.
+- [x] Adapter la surface, la bordure et le texte de l’infobulle à chaque thème.
+- [x] Vérifier le contraste, l’animation, le focus et le responsive.
