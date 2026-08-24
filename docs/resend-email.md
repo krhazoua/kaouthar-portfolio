@@ -11,15 +11,15 @@ Le flux ne passe plus par `mailto` et n’ouvre donc pas le client de messagerie
 | Variable | Obligatoire | Utilisation |
 |---|---:|---|
 | `RESEND_API_KEY` | Oui | Autorise l’appel serveur à l’API Resend. Elle ne doit jamais être préfixée par `VITE_` ni exposée au code client. |
-| `RESEND_FROM_EMAIL` | Non avant déploiement, obligatoire pour envoyer | Adresse ou expéditeur utilisé dans le champ `from`, par exemple `Kaouthar Rhazouane <contact@mydomain.com>` après vérification d’un domaine réel. En l’absence de valeur, l’envoi est bloqué proprement et aucune requête d’e-mail n’est envoyée. |
+| `RESEND_FROM_EMAIL` | Oui pour chaque envoi | Pour un test sans domaine, utiliser `onboarding@resend.dev` uniquement si le destinataire est l’adresse e-mail associée au compte Resend. Pour la production, utiliser un sender appartenant à un domaine vérifié. En l’absence de valeur, l’envoi est bloqué proprement et aucune requête d’e-mail n’est envoyée. |
 
 La clé doit être ajoutée dans les variables d’environnement chiffrées de Netlify, jamais dans un fichier `.env` versionné, le HTML ou le bundle JavaScript. Les tests de la Function utilisent un `fetch` simulé et n’envoient aucun message réel.
 
 ## Expéditeur et domaine
 
-Avant la mise en production, configurer dans Resend un domaine d’envoi autorisé et utiliser une adresse de ce domaine dans `RESEND_FROM_EMAIL`, par exemple `Kaouthar Rhazouane <contact@mydomain.com>` une fois le domaine réel choisi et vérifié. Cette valeur d’exemple n’est pas enregistrée dans le projet. Les enregistrements DNS demandés par Resend doivent être publiés et vérifiés avant tout envoi réel. L’adresse destinataire reste fixée côté serveur à `rhazouanekaouthar@gmail.com`.
+Pour un test immédiat sans domaine, Resend permet d’utiliser `onboarding@resend.dev`, mais uniquement pour envoyer à l’adresse e-mail associée au compte Resend [3]. Dans Netlify, définir `RESEND_FROM_EMAIL` sur `onboarding@resend.dev` sans modifier le code. Pour la mise en production, configurer dans Resend un domaine d’envoi autorisé et utiliser un sender appartenant à ce domaine vérifié, par exemple `Kaouthar Rhazouane <contact@mydomain.com>` une fois le domaine réel choisi. Les enregistrements DNS demandés par Resend doivent être publiés et vérifiés avant tout envoi général. L’adresse destinataire reste fixée côté serveur à `rhazouanekaouthar@gmail.com`.
 
-Tant qu’aucun domaine ni sender vérifié n’existe, ne pas renseigner de valeur inventée : le backend renvoie un état d’indisponibilité contrôlé et n’appelle pas l’API d’envoi. Après déploiement et vérification DNS, il suffira d’ajouter l’adresse `from` réelle dans `RESEND_FROM_EMAIL` ; le formulaire et la route ne devront pas être réécrits.
+Sans domaine vérifié, vous pouvez renseigner `RESEND_FROM_EMAIL=onboarding@resend.dev` pour un test ciblé vers l’adresse associée au compte Resend. Si `rhazouanekaouthar@gmail.com` n’est pas cette adresse de compte, Resend refusera l’envoi vers cette boîte avec une restriction 403 ; aucun changement de code ne corrigera cette limitation. Après vérification DNS, remplacez simplement cette variable par le sender réel ; le formulaire et la Function ne devront pas être réécrits.
 
 ## Protections incluses
 
@@ -55,7 +55,7 @@ La vérification fonctionnelle doit utiliser une adresse de test et être réali
 
 ## Mise en service
 
-Après le checkpoint validé, connecter le dépôt à Netlify et vérifier que le répertoire de Functions est `netlify/functions`. Ajouter `RESEND_API_KEY` et `RESEND_FROM_EMAIL` dans les variables d’environnement Netlify, sélectionner les contextes de déploiement nécessaires, puis redéployer. Tester ensuite un seul message depuis le formulaire, confirmer sa réception dans `rhazouanekaouthar@gmail.com`, puis vérifier que la réponse vers l’adresse du visiteur fonctionne.
+Après le checkpoint validé, connecter le dépôt à Netlify et vérifier que le répertoire de Functions est `netlify/functions`. Dans l’environnement **Production**, conserver votre `RESEND_API_KEY` et ajouter `RESEND_FROM_EMAIL` avec la valeur `onboarding@resend.dev` pour le test, uniquement si `rhazouanekaouthar@gmail.com` est l’adresse associée au compte Resend. Redéployer, tester un seul message depuis le formulaire et confirmer sa réception. Pour répondre au visiteur, utiliser l’adresse indiquée dans le champ `reply_to`.
 
 Ne jamais afficher, journaliser ou copier la valeur de `RESEND_API_KEY` dans le frontend, les captures d’écran, les messages de support ou le dépôt Git.
 
@@ -63,3 +63,4 @@ Ne jamais afficher, journaliser ou copier la valeur de `RESEND_API_KEY` dans le 
 
 - [1] [Resend — Send Email API](https://resend.com/docs/api-reference/emails/send-email)
 - [2] [Resend — Domains](https://resend.com/docs/dashboard/domains/introduction)
+- [3] [Resend — 403 Error Using resend.dev Domain](https://resend.com/docs/knowledge-base/403-error-resend-dev-domain)

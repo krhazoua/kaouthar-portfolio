@@ -445,3 +445,9 @@
 - [x] Vérifier la sécurité des secrets, la validation, le honeypot, le rate limiting et les erreurs.
 - [x] Configurer le dossier Functions, les redirections et les variables nécessaires au déploiement Netlify.
 - [x] Ajouter ou mettre à jour les tests Vitest et vérifier les builds sans toucher au reste du portfolio.
+
+## Test Resend sans domaine personnalisé
+- [x] Vérifier dans la documentation actuelle de Resend les conditions d’utilisation de `onboarding@resend.dev`.
+- [x] Confirmer que la Function lit toujours `RESEND_FROM_EMAIL` côté serveur et garde le destinataire Kaouthar.
+- [x] Appliquer uniquement la configuration ou la documentation nécessaire sans exposer la clé ni modifier l’UI.
+- [x] Valider le flux Netlify Function → Resend, l’isolation du secret et le build de production.
