@@ -359,3 +359,9 @@
 - [x] Scanner les fichiers suivis et l’historique Git à la recherche de clés ou données sensibles.
 - [x] Valider build, tests et compatibilité avec les contraintes Netlify.
 - [x] Préparer un checkpoint synchronisable sans publier ni pousser automatiquement.
+
+## Correction des images sur Netlify
+- [x] Auditer les URLs d’images et confirmer la cause du non-chargement sur Netlify : les références `/manus-storage/` dépendaient du proxy Manus et n’étaient pas autonomes sur Netlify.
+- [x] Préparer une copie autonome des assets optimisés compatible avec Netlify.
+- [x] Remplacer les références Manus par des URLs CDN publiques sans modifier le rendu.
+- [x] Tester les images, les srcset, le lazy-loading, le responsive et les deux builds.
