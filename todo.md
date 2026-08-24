@@ -342,3 +342,8 @@
 - [x] Ajouter un fondu/zoom léger entre l’icône Copy et la coche verte.
 - [x] Respecter prefers-reduced-motion et conserver la durée d’affichage de deux secondes.
 - [x] Valider le typecheck, les tests, le build et le rendu responsive.
+
+## Infobulle du bouton de copie
+- [x] Ajouter l’infobulle « Copier » au repos et « Copié ! » après une copie réussie.
+- [x] Vérifier l’affichage au survol et au focus clavier avec la coche verte existante.
+- [x] Valider le typecheck, les tests, le build et le responsive.

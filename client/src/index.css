@@ -1111,7 +1111,14 @@
   width: 100%;
 }
 
+.contact-copy-wrap {
+  position: relative;
+  display: flex;
+  width: 100%;
+}
+
 .contact-copy-email {
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1143,6 +1150,31 @@
 }
 
 .contact-copy-email:active { transform: scale(.97); }
+
+.contact-copy-tooltip {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 8px);
+  z-index: 2;
+  padding: 6px 8px;
+  border: 1px solid rgba(180, 227, 74, .46);
+  background: #15171c;
+  color: var(--green);
+  font: 500 9px var(--mono);
+  letter-spacing: .06em;
+  line-height: 1;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, 4px) scale(.96);
+  white-space: nowrap;
+  transition: opacity .18s var(--ease-out), transform .18s var(--ease-out);
+}
+
+.contact-copy-wrap:hover .contact-copy-tooltip,
+.contact-copy-email:focus-visible + .contact-copy-tooltip {
+  opacity: 1;
+  transform: translate(-50%, 0) scale(1);
+}
 
 .contact-copy-email.is-copied {
   border-color: var(--green);
@@ -1230,6 +1262,7 @@
   .contact-form-field textarea,
   .contact-copy-email,
   .contact-copy-icon svg,
+  .contact-copy-tooltip,
   .contact-submit { transition: none; }
 }
 
