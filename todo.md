@@ -352,3 +352,10 @@
 - [x] Inspecter les tokens de couleur et les états de thème existants.
 - [x] Adapter la surface, la bordure et le texte de l’infobulle à chaque thème.
 - [x] Vérifier le contraste, l’animation, le focus et le responsive.
+
+## Préparation GitHub et Netlify
+- [x] Auditer les scripts, l’arborescence, les fichiers ignorés et les variables d’environnement.
+- [x] Ajouter les fichiers de configuration Netlify et la documentation de déploiement sans secrets.
+- [x] Scanner les fichiers suivis et l’historique Git à la recherche de clés ou données sensibles.
+- [x] Valider build, tests et compatibilité avec les contraintes Netlify.
+- [x] Préparer un checkpoint synchronisable sans publier ni pousser automatiquement.
