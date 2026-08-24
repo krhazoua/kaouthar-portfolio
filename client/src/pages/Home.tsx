@@ -2,7 +2,7 @@
 import { lazy, Suspense, type FormEvent, useRef, useState } from "react";
 import { ArrowUpRight, Check, ChevronDown, Copy, Download, ExternalLink, Github, Linkedin, Mail, Menu, Moon, Sun, X } from "lucide-react";
 import { getImageAsset } from "../imageAssets";
-import { toast } from "sonner";
+import { toast } from "../lib/toast";
 import type { ContactFormState } from "../components/ContactDialog";
 import { useTheme } from "../contexts/ThemeContext";
 

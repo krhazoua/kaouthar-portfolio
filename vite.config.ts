@@ -225,7 +225,7 @@ export default defineConfig(({ command }) => ({
   plugins: [
     react(),
     tailwindcss(),
-    jsxLocPlugin(),
+    ...(command === "build" ? [] : [jsxLocPlugin()]),
     ...(command === "build" ? [] : [vitePluginManusRuntime(), vitePluginManusDebugCollector()]),
     vitePluginStorageProxy(),
     vitePluginNonBlockingCss(command === "build"),

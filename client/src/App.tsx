@@ -1,4 +1,4 @@
-import { Toaster } from "@/components/ui/sonner";
+import DeferredToaster from "./components/DeferredToaster";
 import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
@@ -29,7 +29,7 @@ function App() {
         defaultTheme="dark"
         switchable
       >
-        <Toaster position="bottom-right" visibleToasts={2} toastOptions={{ duration: 2200, classNames: { toast: "signal-toast", title: "signal-toast-title", description: "signal-toast-description" } }} />
+        <DeferredToaster position="bottom-right" visibleToasts={2} toastOptions={{ duration: 2200, classNames: { toast: "signal-toast", title: "signal-toast-title", description: "signal-toast-description" } }} />
         <Router />
       </ThemeProvider>
     </ErrorBoundary>

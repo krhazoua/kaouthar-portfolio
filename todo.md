@@ -295,3 +295,10 @@
 - [ ] Appliquer des optimisations sûres de découverte et de chargement.
 - [ ] Valider le build, le rendu responsive et l’absence de régression.
 - [ ] Relancer Lighthouse mobile et comparer le score Performance.
+
+## Optimisation du bundle JavaScript initial — objectif Lighthouse 90+
+- [x] Auditer la composition du bundle initial et repérer les modules non critiques différables.
+- [x] Scinder le chargement des notifications et des interactions secondaires sans modifier l’interface.
+- [x] Vérifier le build, les flux de contact, filtres, thème et navigation clavier.
+- [x] Relancer Lighthouse mobile et comparer Performance, FCP, LCP, TBT et poids transféré.
+- [x] Sauvegarder la version validée après contrôle responsive et fonctionnel.
