@@ -114,6 +114,16 @@ describe("external asset delivery", () => {
     expect(css).toContain("@media (prefers-reduced-motion: reduce)");
   });
 
+  it("preloads the active project image without loading every project", async () => {
+    const home = await readClientFile("src/pages/Home.tsx");
+    expect(home).toContain("const projectPreloadCache = useRef(new Set<string>());");
+    expect(home).toContain("image.fetchPriority = \"high\";");
+    expect(home).toContain("image.loading = \"eager\";");
+    expect(home).toContain("onPointerEnter={() => preloadProjectImage(project.id)}");
+    expect(home).toContain("onFocus={() => preloadProjectImage(project.id)}");
+    expect(home).toContain('sizes="(max-width: 900px) 100vw, 50vw" priority');
+  });
+
   it("contains no Manus storage-proxy references in client sources", async () => {
     const [html, css, registry, home] = await Promise.all([
       readClientFile("index.html"),

@@ -425,3 +425,9 @@
 - [x] Ajouter un fondu et un déplacement subtil vers le haut à l’apparition.
 - [x] Préserver le layout, le focus clavier, le tactile et `prefers-reduced-motion`.
 - [x] Vérifier le typecheck, les tests, les builds et le rendu desktop/mobile.
+
+## Chargement lent des images des projets
+- [x] Mesurer les requêtes, tailles, formats et variantes réellement demandées pour les images des projets.
+- [x] Identifier les causes résiduelles de lenteur dans le registre, le `srcset`, le lazy-loading ou la livraison CDN.
+- [x] Appliquer uniquement des optimisations de livraison sans modifier la qualité perçue, les dimensions ou la mise en page.
+- [x] Vérifier le chargement desktop/mobile, les galeries, l’absence de régression, le typecheck, les tests et les builds.
