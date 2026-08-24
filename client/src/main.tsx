@@ -14,7 +14,9 @@ const loaderStartedAt = performance.now();
 function dismissInitialLoader() {
   if (!initialLoader) return;
   initialLoader.classList.add("is-ready");
-  window.setTimeout(() => initialLoader.remove(), 320);
+  initialLoader.setAttribute("aria-busy", "false");
+  initialLoader.setAttribute("aria-hidden", "true");
+  window.setTimeout(() => initialLoader.remove(), 240);
 }
 
 async function waitForInitialVisuals() {
@@ -26,8 +28,9 @@ async function waitForInitialVisuals() {
     document.fonts.load('500 10px "IBM Plex Mono"'),
   ]);
   const readiness = Promise.all([criticalImage, criticalFonts]).catch(() => undefined);
-  await Promise.race([readiness, new Promise<void>((resolve) => window.setTimeout(resolve, 900))]);
-  const remaining = Math.max(0, 320 - (performance.now() - loaderStartedAt));
+  await Promise.race([readiness, new Promise<void>((resolve) => window.setTimeout(resolve, 650))]);
+  const minimumDisplay = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 120 : 220;
+  const remaining = Math.max(0, minimumDisplay - (performance.now() - loaderStartedAt));
   window.setTimeout(dismissInitialLoader, remaining);
 }
 

@@ -32,6 +32,20 @@ describe("external asset delivery", () => {
     expect(css).toContain("@media (prefers-reduced-motion: reduce)");
   });
 
+  it("keeps the initial loader accessible and readiness-driven", async () => {
+    const [html, main, css] = await Promise.all([
+      readClientFile("index.html"),
+      readClientFile("src/main.tsx"),
+      readClientFile("src/index.css"),
+    ]);
+    expect(html).toContain('aria-busy="true"');
+    expect(main).toContain('initialLoader.setAttribute("aria-busy", "false")');
+    expect(main).toContain('window.setTimeout(resolve, 650)');
+    expect(css).toContain("initial-loader-progress-complete");
+    expect(css).toContain("initial-loader-frame-out");
+    expect(css).toContain("prefers-reduced-motion: reduce");
+  });
+
   it("contains no Manus storage-proxy references in client sources", async () => {
     const [html, css, registry, home] = await Promise.all([
       readClientFile("index.html"),
