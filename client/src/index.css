@@ -1560,3 +1560,18 @@
   object-position: center;
   overflow: hidden;
 }
+
+
+/* Circular logo hover — desktop pointer only, with a restrained scale that never changes layout. */
+@media (hover: hover) and (pointer: fine) {
+  .leadership .leadership-top .responsive-image {
+    transition: transform .2s var(--ease-out), box-shadow .2s var(--ease-out), border-color .2s var(--ease-out);
+  }
+
+  .leadership .leadership-top .responsive-image.image-ready:hover,
+  .leadership .leadership-top .responsive-image.image-failed:hover {
+    border-color: var(--cobalt);
+    box-shadow: 5px 5px 0 rgba(47, 107, 255, .16), 0 0 0 3px rgba(47, 107, 255, .12);
+    transform: scale(1.07);
+  }
+}

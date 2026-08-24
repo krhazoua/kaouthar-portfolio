@@ -407,3 +407,9 @@
 - [x] Appliquer un cadre circulaire aux logos existants sans modifier leurs fichiers ni leur identité visuelle.
 - [x] Préserver la lisibilité, le cadrage, l’accessibilité et la responsivité des cartes.
 - [x] Vérifier le typecheck, les tests, les builds et le rendu desktop/mobile.
+
+## Hover des logos circulaires
+- [x] Auditer les règles circulaires et les états de pointeur existants.
+- [x] Ajouter un agrandissement léger au survol des logos des sections 03 et 04.
+- [x] Limiter l’effet aux pointeurs adaptés et respecter le tactile, le clavier et `prefers-reduced-motion`.
+- [x] Vérifier le typecheck, les tests, les builds et le rendu desktop/mobile.
