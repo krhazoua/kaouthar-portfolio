@@ -1550,3 +1550,13 @@
   .back-to-top,
   .back-to-top svg { transition: none; }
 }
+
+
+/* Circular institutional marks — keeps original logo artwork, proportions and existing card geometry. */
+.leadership .leadership-top .responsive-image {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: contain;
+  object-position: center;
+  overflow: hidden;
+}

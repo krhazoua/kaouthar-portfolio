@@ -78,6 +78,14 @@ describe("external asset delivery", () => {
     expect(css).toContain("@media (prefers-reduced-motion: reduce)");
   });
 
+  it("keeps volunteering and leadership logos circular without changing their artwork", async () => {
+    const css = await readClientFile("src/index.css");
+    expect(css).toContain(".leadership .leadership-top .responsive-image");
+    expect(css).toContain("border-radius: 50%");
+    expect(css).toContain("object-fit: contain");
+    expect(css).toContain("object-position: center");
+  });
+
   it("contains no Manus storage-proxy references in client sources", async () => {
     const [html, css, registry, home] = await Promise.all([
       readClientFile("index.html"),

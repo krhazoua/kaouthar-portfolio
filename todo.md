@@ -401,3 +401,9 @@
 - [x] Empêcher l’affichage de texte brut ou non stylé avant le chargement du CSS.
 - [x] Conserver un affichage initial propre, accessible et retirer l’overlay dès que le portfolio est prêt.
 - [x] Vérifier le premier rendu, le responsive, le reduced-motion, le typecheck, les tests et les builds.
+
+## Logos circulaires — volunteering et leadership
+- [x] Auditer les images de logos des sections 03 — Volunteering et 04 — Leadership.
+- [x] Appliquer un cadre circulaire aux logos existants sans modifier leurs fichiers ni leur identité visuelle.
+- [x] Préserver la lisibilité, le cadrage, l’accessibilité et la responsivité des cartes.
+- [x] Vérifier le typecheck, les tests, les builds et le rendu desktop/mobile.
