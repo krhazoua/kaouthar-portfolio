@@ -395,3 +395,9 @@
 - [x] Ajouter un bouton retour en haut accessible, visible après le scroll et cohérent avec Système Signal.
 - [x] Implémenter le défilement fluide avec prise en charge de `prefers-reduced-motion` et du clavier.
 - [x] Vérifier le responsive, le contraste, le typecheck, les tests et les builds.
+
+## Correction du boot screen initial
+- [x] Auditer le markup, les styles inline et la séquence de retrait du boot screen.
+- [x] Empêcher l’affichage de texte brut ou non stylé avant le chargement du CSS.
+- [x] Conserver un affichage initial propre, accessible et retirer l’overlay dès que le portfolio est prêt.
+- [x] Vérifier le premier rendu, le responsive, le reduced-motion, le typecheck, les tests et les builds.

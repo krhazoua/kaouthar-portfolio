@@ -32,6 +32,15 @@ describe("external asset delivery", () => {
     expect(css).toContain("@media (prefers-reduced-motion: reduce)");
   });
 
+  it("styles the initial loader before the application CSS arrives", async () => {
+    const html = await readClientFile("index.html");
+    expect(html).toContain("<style>");
+    expect(html).toContain(".initial-loader { position: fixed;");
+    expect(html).toContain(".initial-loader__title");
+    expect(html).toContain(".initial-loader__progress");
+    expect(html).toContain("@media (max-width: 600px)");
+  });
+
   it("keeps the initial loader accessible and readiness-driven", async () => {
     const [html, main, css] = await Promise.all([
       readClientFile("index.html"),
