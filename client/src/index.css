@@ -1150,7 +1150,40 @@
   background: rgba(180, 227, 74, .08);
 }
 
-.contact-copy-email.is-copied svg { color: var(--green); }
+.contact-copy-icon {
+  position: relative;
+  display: inline-grid;
+  width: 14px;
+  height: 14px;
+  flex: none;
+  place-items: center;
+}
+
+.contact-copy-icon svg {
+  grid-area: 1 / 1;
+  transition: opacity .18s var(--ease-out), transform .18s var(--ease-out);
+}
+
+.contact-copy-icon .copy-email-icon {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.contact-copy-icon .check-email-icon {
+  opacity: 0;
+  transform: scale(.78);
+}
+
+.contact-copy-email.is-copied .copy-email-icon {
+  opacity: 0;
+  transform: scale(1.12);
+}
+
+.contact-copy-email.is-copied .check-email-icon {
+  opacity: 1;
+  transform: scale(1);
+  color: var(--green);
+}
 
 .contact-submit {
   display: inline-flex;
@@ -1196,6 +1229,7 @@
   .contact-form-field input,
   .contact-form-field textarea,
   .contact-copy-email,
+  .contact-copy-icon svg,
   .contact-submit { transition: none; }
 }
 

@@ -337,3 +337,8 @@
 - [x] Ajouter une coche verte temporaire pendant deux secondes après une copie réussie.
 - [x] Vérifier le retour automatique à l’icône Copy et le respect du mode réduit en mouvement.
 - [x] Valider le typecheck, les tests, le build et le rendu responsive.
+
+## Transition de l’icône de copie
+- [x] Ajouter un fondu/zoom léger entre l’icône Copy et la coche verte.
+- [x] Respecter prefers-reduced-motion et conserver la durée d’affichage de deux secondes.
+- [x] Valider le typecheck, les tests, le build et le rendu responsive.

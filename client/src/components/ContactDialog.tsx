@@ -67,7 +67,7 @@ export default function ContactDialog({ open, onOpenChange, contactForm, onField
             <label htmlFor="contact-message">Message</label>
             <textarea id="contact-message" name="message" value={contactForm.message} onChange={(event) => onFieldChange("message", event.target.value)} rows={5} required />
           </div>
-          <DialogFooter className="contact-dialog-footer"><div className="contact-dialog-actions"><button type="button" className={`contact-copy-email${emailCopied ? " is-copied" : ""}`} onClick={onCopyEmail} aria-label={emailCopied ? "Email address copied" : "Copy email address"}>{emailCopied ? <Check size={14} aria-hidden="true" /> : <Copy size={14} aria-hidden="true" />} Copy email address</button><button type="submit" className="contact-submit" disabled={isSubmitting}>{isSubmitting ? "Sending…" : "Send message"} <ArrowUpRight size={15} aria-hidden="true" /></button></div></DialogFooter>
+          <DialogFooter className="contact-dialog-footer"><div className="contact-dialog-actions"><button type="button" className={`contact-copy-email${emailCopied ? " is-copied" : ""}`} onClick={onCopyEmail} aria-label={emailCopied ? "Email address copied" : "Copy email address"}><span className="contact-copy-icon" aria-hidden="true"><Copy className="copy-email-icon" size={14} /><Check className="check-email-icon" size={14} /></span> Copy email address</button><button type="submit" className="contact-submit" disabled={isSubmitting}>{isSubmitting ? "Sending…" : "Send message"} <ArrowUpRight size={15} aria-hidden="true" /></button></div></DialogFooter>
         </form>
       </DialogContent>
     </Dialog>
