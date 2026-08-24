@@ -302,3 +302,15 @@
 - [x] Vérifier le build, les flux de contact, filtres, thème et navigation clavier.
 - [x] Relancer Lighthouse mobile et comparer Performance, FCP, LCP, TBT et poids transféré.
 - [x] Sauvegarder la version validée après contrôle responsive et fonctionnel.
+
+## Vérification du formulaire de contact
+- [x] Inspecter la destination et le mécanisme d’envoi du formulaire.
+- [x] Vérifier le comportement de soumission sans envoyer de message réel.
+- [x] Confirmer si l’envoi direct nécessite une intégration backend ou un service email configuré.
+
+## Envoi direct sécurisé du formulaire
+- [x] Choisir le fournisseur d’envoi et l’architecture backend compatibles avec le projet : Resend via API HTTPS.
+- [x] Ajouter les variables secrètes côté serveur sans les exposer au frontend.
+- [x] Implémenter une route Node.js avec validation, limitation de débit et gestion d’erreurs.
+- [x] Raccorder le formulaire à la route sans envoyer de message réel pendant les tests.
+- [x] Documenter la configuration nécessaire avant la mise en service.

@@ -5,6 +5,7 @@ import { getImageAsset } from "../imageAssets";
 import { toast } from "../lib/toast";
 import type { ContactFormState } from "../components/ContactDialog";
 import { useTheme } from "../contexts/ThemeContext";
+import { trpc } from "../lib/trpc";
 
 const A = "/manus-storage/";
 const LazyContactDialog = lazy(() => import("../components/ContactDialog"));
@@ -192,6 +193,7 @@ function ProjectGallery({ images, title, eyebrow = "PROJECT EVIDENCE / 04", hint
 
 export default function Home() {
   const { theme, toggleTheme } = useTheme();
+  const sendContact = trpc.contact.send.useMutation();
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeProject, setActiveProject] = useState(() => {
     const projectFromUrl = new URLSearchParams(window.location.search).get("project");
@@ -230,7 +232,7 @@ export default function Home() {
     setCopiedProject(null);
     pulseProjectTransition();
   };
-  const handleContactSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const handleContactSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const email = contactForm.email.trim();
     const isEmailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
@@ -239,19 +241,22 @@ export default function Home() {
       toast.error("Check your email", { description: "Enter a valid email address before sending.", duration: 2800 });
       return;
     }
-    const subject = `Portfolio enquiry from ${contactForm.name}`;
-    const body = [`Name: ${contactForm.name}`, `Email: ${email}`, "", contactForm.message].join("\n");
-    const mailtoUrl = `mailto:rhazouanekaouthar@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    setContactOpen(false);
-    setContactForm({ name: "", email: "", message: "" });
-    setContactEmailTouched(false);
-    toast.success("Message ready to send", { description: "Your email client is opening now.", duration: 3200 });
-    window.setTimeout(() => {
-      window.location.href = mailtoUrl;
-      window.setTimeout(() => {
-        toast.success("Email client opened", { description: "Your message is ready to review and send.", duration: 3200 });
-      }, 500);
-    }, 160);
+
+    const website = new FormData(event.currentTarget).get("website")?.toString() ?? "";
+    try {
+      await sendContact.mutateAsync({
+        name: contactForm.name.trim(),
+        email,
+        message: contactForm.message.trim(),
+        website,
+      });
+      setContactOpen(false);
+      setContactForm({ name: "", email: "", message: "" });
+      setContactEmailTouched(false);
+      toast.success("Message sent", { description: "Your message was delivered securely.", duration: 3200 });
+    } catch {
+      toast.error("Message not sent", { description: "Please try again in a moment.", duration: 3200 });
+    }
   };
   const copyProjectLink = async () => {
     const projectUrl = new URL(window.location.href);
@@ -380,6 +385,7 @@ export default function Home() {
           contactEmailTouched={contactEmailTouched}
           onEmailTouch={() => setContactEmailTouched(true)}
           onSubmit={handleContactSubmit}
+          isSubmitting={sendContact.isPending}
         /> : null}
       </Suspense>
       </main>

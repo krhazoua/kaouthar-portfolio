@@ -17,11 +17,12 @@ type ContactDialogProps = {
   contactEmailTouched: boolean;
   onEmailTouch: () => void;
   onSubmit: (event: FormEvent<HTMLFormElement>) => void;
+  isSubmitting: boolean;
 };
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-export default function ContactDialog({ open, onOpenChange, contactForm, onFieldChange, contactEmailTouched, onEmailTouch, onSubmit }: ContactDialogProps) {
+export default function ContactDialog({ open, onOpenChange, contactForm, onFieldChange, contactEmailTouched, onEmailTouch, onSubmit, isSubmitting }: ContactDialogProps) {
   const emailHasValue = contactForm.email.length > 0;
   const emailIsValid = emailPattern.test(contactForm.email.trim());
   const showEmailFeedback = contactEmailTouched && emailHasValue;
@@ -32,7 +33,7 @@ export default function ContactDialog({ open, onOpenChange, contactForm, onField
         <DialogHeader className="contact-dialog-header">
           <p className="contact-dialog-kicker">OPEN CHANNEL / 10</p>
           <DialogTitle>Send a signal.</DialogTitle>
-          <DialogDescription>Share a few details and your email client will open a ready-to-send message.</DialogDescription>
+          <DialogDescription>Share a few details and your message will be sent securely.</DialogDescription>
         </DialogHeader>
         <form className="contact-form" onSubmit={onSubmit}>
           <div className="contact-form-field">
@@ -56,11 +57,15 @@ export default function ContactDialog({ open, onOpenChange, contactForm, onField
             />
             {showEmailFeedback ? <p id="contact-email-feedback" className={`contact-field-feedback ${emailIsValid ? "valid" : "invalid"}`} aria-live="polite">{emailIsValid ? <><Check size={12} aria-hidden="true" /> Email format looks good.</> : "Enter a valid email address."}</p> : null}
           </div>
+          <div className="contact-form-field contact-honeypot" aria-hidden="true">
+            <label htmlFor="contact-website">Website</label>
+            <input id="contact-website" name="website" type="text" tabIndex={-1} autoComplete="off" />
+          </div>
           <div className="contact-form-field">
             <label htmlFor="contact-message">Message</label>
             <textarea id="contact-message" name="message" value={contactForm.message} onChange={(event) => onFieldChange("message", event.target.value)} rows={5} required />
           </div>
-          <DialogFooter className="contact-dialog-footer"><button type="submit" className="contact-submit">Prepare email <ArrowUpRight size={15} aria-hidden="true" /></button></DialogFooter>
+          <DialogFooter className="contact-dialog-footer"><button type="submit" className="contact-submit" disabled={isSubmitting}>{isSubmitting ? "Sending…" : "Send message"} <ArrowUpRight size={15} aria-hidden="true" /></button></DialogFooter>
         </form>
       </DialogContent>
     </Dialog>
