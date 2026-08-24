@@ -124,6 +124,15 @@ describe("external asset delivery", () => {
     expect(home).toContain('sizes="(max-width: 900px) 100vw, 50vw" priority');
   });
 
+  it("fades project images in after they are ready and respects reduced motion", async () => {
+    const css = await readClientFile("src/index.css");
+    expect(css).toContain(".project-image img.responsive-image.image-loading { opacity: .72; }");
+    expect(css).toContain(".project-image img.responsive-image.image-ready, .project-image img.responsive-image.image-failed { opacity: 1; }");
+    expect(css).toContain("transition: opacity .28s var(--ease-out), transform .4s var(--ease-out)");
+    expect(css).toContain(".gallery-grid img.responsive-image.image-loading { opacity: .72; }");
+    expect(css).toContain(".project-image img.responsive-image, .gallery-grid img.responsive-image { transition: none !important; }");
+  });
+
   it("contains no Manus storage-proxy references in client sources", async () => {
     const [html, css, registry, home] = await Promise.all([
       readClientFile("index.html"),

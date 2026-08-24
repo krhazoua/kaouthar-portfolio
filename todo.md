@@ -431,3 +431,9 @@
 - [x] Identifier les causes résiduelles de lenteur dans le registre, le `srcset`, le lazy-loading ou la livraison CDN.
 - [x] Appliquer uniquement des optimisations de livraison sans modifier la qualité perçue, les dimensions ou la mise en page.
 - [x] Vérifier le chargement desktop/mobile, les galeries, l’absence de régression, le typecheck, les tests et les builds.
+
+## Fondu des images projets après chargement
+- [x] Auditer les classes de chargement et la transition existante des images projets.
+- [x] Ajouter un fondu doux lors du passage à l’état prêt.
+- [x] Préserver dimensions, cadrage, lazy-loading, responsive et `prefers-reduced-motion`.
+- [x] Vérifier le typecheck, les tests, les builds et le rendu desktop/mobile.
