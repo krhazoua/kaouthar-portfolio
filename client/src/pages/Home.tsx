@@ -5,9 +5,25 @@ import { getImageAsset } from "../imageAssets";
 import { toast } from "../lib/toast";
 import type { ContactFormState } from "../components/ContactDialog";
 import { useTheme } from "../contexts/ThemeContext";
-import { trpc } from "../lib/trpc";
 
 const LazyContactDialog = lazy(() => import("../components/ContactDialog"));
+
+const CONTACT_FUNCTION_PATH = "/.netlify/functions/contact";
+
+type ContactPayload = { name: string; email: string; message: string; website: string };
+
+type ContactResponse = { success?: boolean; message?: string };
+
+async function submitContactViaNetlify(payload: ContactPayload) {
+  const response = await fetch(CONTACT_FUNCTION_PATH, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+  const data = (await response.json().catch(() => ({}))) as ContactResponse;
+  if (!response.ok || data.success !== true) throw new Error(data.message || "Email delivery failed. Please try again later.");
+  return data;
+}
 
 type GalleryImage = { name: string; alt: string };
 
@@ -198,7 +214,7 @@ function ProjectGallery({ images, title, eyebrow = "PROJECT EVIDENCE / 04", hint
 
 export default function Home() {
   const { theme, toggleTheme } = useTheme();
-  const sendContact = trpc.contact.send.useMutation();
+  const [isContactSubmitting, setIsContactSubmitting] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeProject, setActiveProject] = useState(() => {
     const projectFromUrl = new URLSearchParams(window.location.search).get("project");
@@ -284,8 +300,9 @@ export default function Home() {
     }
 
     const website = new FormData(event.currentTarget).get("website")?.toString() ?? "";
+    setIsContactSubmitting(true);
     try {
-      await sendContact.mutateAsync({
+      await submitContactViaNetlify({
         name: contactForm.name.trim(),
         email,
         message: contactForm.message.trim(),
@@ -301,9 +318,11 @@ export default function Home() {
       toast.error(senderNotConfigured ? "Email sending is not configured" : "Message not sent", {
         description: senderNotConfigured
           ? "No email was sent. A verified Resend sender will be added after deployment."
-          : "Please try again in a moment.",
+          : errorMessage || "Please try again in a moment.",
         duration: 3600,
       });
+    } finally {
+      setIsContactSubmitting(false);
     }
   };
   const copyEmailAddress = async () => {
@@ -471,7 +490,7 @@ export default function Home() {
           onSubmit={handleContactSubmit}
           onCopyEmail={copyEmailAddress}
           emailCopied={emailCopied}
-          isSubmitting={sendContact.isPending}
+          isSubmitting={isContactSubmitting}
         /> : null}
       </Suspense>
       </main>

@@ -437,3 +437,11 @@
 - [x] Ajouter un fondu doux lors du passage à l’état prêt.
 - [x] Préserver dimensions, cadrage, lazy-loading, responsive et `prefers-reduced-motion`.
 - [x] Vérifier le typecheck, les tests, les builds et le rendu desktop/mobile.
+
+## Audit et migration du formulaire Resend + Netlify
+- [x] Comparer pasted_content_2.txt au formulaire, au backend actuel et à la configuration Netlify.
+- [x] Ajouter une Netlify Function sécurisée pour recevoir, valider et transmettre les messages à Resend.
+- [x] Pointer le submit handler existant vers la Function sans changer le design ni les états UX.
+- [x] Vérifier la sécurité des secrets, la validation, le honeypot, le rate limiting et les erreurs.
+- [x] Configurer le dossier Functions, les redirections et les variables nécessaires au déploiement Netlify.
+- [x] Ajouter ou mettre à jour les tests Vitest et vérifier les builds sans toucher au reste du portfolio.
