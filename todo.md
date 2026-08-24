@@ -383,3 +383,9 @@
 - [x] Améliorer le feedback visuel et la transition de sortie sans bloquer inutilement le premier rendu.
 - [x] Renforcer l’accessibilité, le responsive et `prefers-reduced-motion` du loader.
 - [x] Vérifier le typecheck, les tests, les builds et le rendu initial desktop/mobile.
+
+## Effets de survol subtils
+- [x] Auditer les éléments interactifs existants et leurs états hover/focus.
+- [x] Ajouter des effets de survol discrets cohérents avec Système Signal sans déplacer la mise en page.
+- [x] Respecter le clavier, le tactile, `prefers-reduced-motion` et les breakpoints existants.
+- [x] Vérifier le typecheck, les tests, les builds et le rendu desktop/mobile.

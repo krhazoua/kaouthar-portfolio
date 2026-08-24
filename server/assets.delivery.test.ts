@@ -46,6 +46,15 @@ describe("external asset delivery", () => {
     expect(css).toContain("prefers-reduced-motion: reduce");
   });
 
+  it("keeps hover feedback subtle, pointer-aware and motion-safe", async () => {
+    const css = await readClientFile("src/index.css");
+    expect(css).toContain("@media (hover: hover) and (pointer: fine)");
+    expect(css).toContain(".skill-row:hover");
+    expect(css).toContain(".program-card:hover");
+    expect(css).toContain(".project-feature:hover .project-info");
+    expect(css).toContain("@media (prefers-reduced-motion: reduce)");
+  });
+
   it("contains no Manus storage-proxy references in client sources", async () => {
     const [html, css, registry, home] = await Promise.all([
       readClientFile("index.html"),

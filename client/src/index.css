@@ -1420,3 +1420,58 @@
   object-fit: contain;
   background: #e7e8e3;
 }
+
+
+/* Système Signal hover refinement — restrained post-load feedback for desktop pointers; no layout geometry changes. */
+@media (hover: hover) and (pointer: fine) {
+  .timeline article,
+  .skill-row,
+  .about-facts > div,
+  .program-card,
+  .project-info {
+    transition: background-color .2s var(--ease-out), border-color .2s var(--ease-out), box-shadow .2s var(--ease-out), transform .2s var(--ease-out);
+  }
+
+  .timeline article:hover {
+    border-color: rgba(47, 107, 255, .52);
+    background-color: rgba(47, 107, 255, .025);
+  }
+
+  .skill-row:hover {
+    border-color: rgba(47, 107, 255, .42);
+    background-color: rgba(47, 107, 255, .045);
+    transform: translateX(4px);
+  }
+
+  .about-facts > div strong {
+    transition: color .2s var(--ease-out), text-shadow .2s var(--ease-out), transform .2s var(--ease-out);
+  }
+
+  .about-facts > div:hover strong {
+    color: #1f53c5;
+    text-shadow: 0 0 12px rgba(47, 107, 255, .16);
+    transform: translateX(2px);
+  }
+
+  .program-card:hover {
+    border-color: rgba(47, 107, 255, .56);
+    box-shadow: 12px 12px 0 rgba(47, 107, 255, .1);
+    transform: translateY(-3px);
+  }
+
+  .project-feature:hover .project-info {
+    background-color: #e8e8e4;
+    box-shadow: inset 3px 0 0 var(--cobalt);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline article,
+  .skill-row,
+  .about-facts > div,
+  .about-facts > div strong,
+  .program-card,
+  .project-info {
+    transition: none;
+  }
+}
