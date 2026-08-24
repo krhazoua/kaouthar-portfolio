@@ -142,4 +142,24 @@ describe("external asset delivery", () => {
     ]);
     expect(`${html}\n${css}\n${registry}\n${home}`).not.toContain("/manus-storage/");
   });
+
+  it("provides an accessible persistent light/dark theme toggle", async () => {
+    const [app, context, home, css] = await Promise.all([
+      readClientFile("src/App.tsx"),
+      readClientFile("src/contexts/ThemeContext.tsx"),
+      readClientFile("src/pages/Home.tsx"),
+      readClientFile("src/index.css"),
+    ]);
+    expect(app).toContain('defaultTheme="dark"');
+    expect(app).toContain("switchable");
+    expect(context).toContain('localStorage.getItem("theme")');
+    expect(context).toContain('localStorage.setItem("theme", theme)');
+    expect(home).toContain('aria-pressed={theme === "dark"}');
+    expect(home).toContain('aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}');
+    expect(home).toContain('theme === "dark" ? <Sun size={15} /> : <Moon size={15} />');
+    expect(css).toContain(".theme-toggle");
+    expect(css).toContain(":root:not(.dark) .theme-toggle");
+    expect(css).toContain("@media (max-width: 900px)");
+    expect(css).toContain("@media (prefers-reduced-motion: reduce)");
+  });
 });

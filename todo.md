@@ -437,3 +437,9 @@
 - [x] Ajouter un fondu doux lors du passage à l’état prêt.
 - [x] Préserver dimensions, cadrage, lazy-loading, responsive et `prefers-reduced-motion`.
 - [x] Vérifier le typecheck, les tests, les builds et le rendu desktop/mobile.
+
+## Bascule clair / sombre — demande actuelle
+- [x] Ajouter ou finaliser un bouton accessible pour basculer entre les modes clair et sombre dans l’interface existante.
+- [x] Conserver l’identité visuelle, la navigation, la structure et le responsive actuels dans les deux thèmes.
+- [x] Mémoriser le choix du thème et respecter `prefers-color-scheme` ainsi que `prefers-reduced-motion`.
+- [x] Vérifier la navigation clavier, les contrastes, le rendu desktop/mobile, les tests et le build.
