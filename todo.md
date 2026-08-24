@@ -413,3 +413,9 @@
 - [x] Ajouter un agrandissement léger au survol des logos des sections 03 et 04.
 - [x] Limiter l’effet aux pointeurs adaptés et respecter le tactile, le clavier et `prefers-reduced-motion`.
 - [x] Vérifier le typecheck, les tests, les builds et le rendu desktop/mobile.
+
+## Infobulles des organisations
+- [x] Auditer le markup des logos et les conventions d’infobulles existantes.
+- [x] Ajouter une infobulle concise pour chaque organisation des sections 03 et 04.
+- [x] Rendre les infobulles accessibles au survol et au focus clavier, sans gêner le tactile.
+- [x] Vérifier la lisibilité, le responsive, le reduced-motion, le typecheck, les tests et les builds.

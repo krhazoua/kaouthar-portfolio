@@ -1575,3 +1575,110 @@
     transform: scale(1.07);
   }
 }
+
+
+/* Organization detail tooltip — anchored to the circular mark without changing card flow. */
+.organization-logo {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  cursor: help;
+}
+
+.organization-logo:focus-visible {
+  outline: 2px solid var(--cobalt);
+  outline-offset: 4px;
+  border-radius: 50%;
+}
+
+.organization-logo-tooltip {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 20;
+  width: max-content;
+  max-width: min(260px, calc(100vw - 40px));
+  padding: 9px 11px;
+  border: 1px solid rgba(47, 107, 255, .48);
+  background: #11151d;
+  color: #d8e2ff;
+  box-shadow: 5px 5px 0 rgba(47, 107, 255, .14);
+  font: 500 10px/1.45 var(--mono);
+  letter-spacing: .025em;
+  text-align: left;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px) scale(.97);
+  transform-origin: top right;
+  transition: opacity .18s var(--ease-out), transform .18s var(--ease-out), visibility 0s linear .18s;
+}
+
+.organization-logo-tooltip::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  right: 17px;
+  width: 9px;
+  height: 9px;
+  border-left: 1px solid rgba(47, 107, 255, .48);
+  border-top: 1px solid rgba(47, 107, 255, .48);
+  background: #11151d;
+  transform: rotate(45deg);
+}
+
+.organization-logo:hover,
+.organization-logo:focus-visible {
+  z-index: 10;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .organization-logo:hover .organization-logo-tooltip,
+  .organization-logo:focus-visible .organization-logo-tooltip {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+    transition-delay: 0s;
+  }
+}
+
+.organization-logo:focus-visible .organization-logo-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+  transition-delay: 0s;
+}
+
+:root:not(.dark) .organization-logo-tooltip {
+  border-color: rgba(31, 83, 197, .38);
+  background: #ffffff;
+  color: #20345f;
+  box-shadow: 5px 5px 0 rgba(47, 107, 255, .12);
+}
+
+:root:not(.dark) .organization-logo-tooltip::before {
+  border-color: rgba(31, 83, 197, .38);
+  background: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .organization-logo {
+    width: 50px;
+    height: 50px;
+  }
+
+  .organization-logo-tooltip {
+    max-width: min(235px, calc(100vw - 42px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .organization-logo-tooltip {
+    transition: none;
+  }
+}

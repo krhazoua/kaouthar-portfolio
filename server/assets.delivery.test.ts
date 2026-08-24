@@ -86,6 +86,22 @@ describe("external asset delivery", () => {
     expect(css).toContain("object-position: center");
   });
 
+  it("keeps organization logo tooltips accessible and layout-safe", async () => {
+    const home = await readClientFile("src/pages/Home.tsx");
+    const css = await readClientFile("src/index.css");
+    expect(home).toContain("function OrganizationLogo");
+    expect(home).toContain('role="tooltip"');
+    expect(home).toContain('aria-describedby={tooltipId}');
+    expect(home).toContain("org-tooltip-am-mechatronics");
+    expect(home).toContain("org-tooltip-jlm-ensam");
+    expect(home).toContain("org-tooltip-destination-succes");
+    expect(home).toContain("org-tooltip-ciec-ensam");
+    expect(css).toContain(".organization-logo-tooltip");
+    expect(css).toContain("pointer-events: none");
+    expect(css).toContain("visibility: hidden");
+    expect(css).toContain("transform: translateY(0) scale(1)");
+  });
+
   it("keeps circular logo hover desktop-only and motion-safe", async () => {
     const css = await readClientFile("src/index.css");
     expect(css).toContain(".leadership .leadership-top .responsive-image.image-ready:hover");
