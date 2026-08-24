@@ -2,7 +2,7 @@
 
 ## Architecture
 
-Le formulaire de contact appelle la procédure publique tRPC `contact.send`. Le navigateur transmet uniquement le nom, l’adresse de réponse et le message ; la clé Resend reste exclusivement dans l’environnement serveur. Le serveur appelle l’API HTTPS `https://api.resend.com/emails` et adresse chaque message à `rhazouanekaouthar@gmail.com`.
+Le formulaire de contact appelle la procédure publique tRPC `contact.send`. Le navigateur transmet uniquement le nom, l’adresse de réponse et le message ; la clé Resend reste exclusivement dans l’environnement serveur. Le serveur appellera l’API HTTPS `https://api.resend.com/emails` et adressera chaque message à `rhazouanekaouthar@gmail.com` uniquement lorsqu’un expéditeur vérifié sera configuré.
 
 Le flux ne passe plus par `mailto` et n’ouvre donc pas le client de messagerie du visiteur. La réponse à l’adresse saisie par le visiteur est conservée via le champ `reply_to` de Resend.
 
@@ -11,15 +11,15 @@ Le flux ne passe plus par `mailto` et n’ouvre donc pas le client de messagerie
 | Variable | Obligatoire | Utilisation |
 |---|---:|---|
 | `RESEND_API_KEY` | Oui | Autorise l’appel serveur à l’API Resend. Elle ne doit jamais être préfixée par `VITE_` ni exposée au code client. |
-| `RESEND_FROM_EMAIL` | Non | Adresse ou expéditeur utilisé dans le champ `from`. En l’absence de valeur, le code utilise `Portfolio Contact <onboarding@resend.dev>` pour les essais compatibles avec le compte Resend. |
+| `RESEND_FROM_EMAIL` | Non avant déploiement, obligatoire pour envoyer | Adresse ou expéditeur utilisé dans le champ `from`, par exemple `Kaouthar Rhazouane <contact@mydomain.com>` après vérification d’un domaine réel. En l’absence de valeur, l’envoi est bloqué proprement et aucune requête d’e-mail n’est envoyée. |
 
 La clé doit être ajoutée dans les secrets du projet, jamais dans un fichier `.env` versionné, le HTML ou le bundle JavaScript. Le test `server/resend.config.test.ts` vérifie l’accès avec une requête GET légère vers `/domains` et n’envoie aucun message.
 
 ## Expéditeur et domaine
 
-Avant la mise en production, configurer dans Resend un domaine d’envoi autorisé et utiliser une adresse de ce domaine dans `RESEND_FROM_EMAIL`, par exemple `Portfolio Contact <contact@example.com>`. Les enregistrements DNS demandés par Resend doivent être publiés et vérifiés avant de dépendre de cette adresse pour les messages réels. L’adresse destinataire reste fixée côté serveur à `rhazouanekaouthar@gmail.com`.
+Avant la mise en production, configurer dans Resend un domaine d’envoi autorisé et utiliser une adresse de ce domaine dans `RESEND_FROM_EMAIL`, par exemple `Kaouthar Rhazouane <contact@mydomain.com>` une fois le domaine réel choisi et vérifié. Cette valeur d’exemple n’est pas enregistrée dans le projet. Les enregistrements DNS demandés par Resend doivent être publiés et vérifiés avant tout envoi réel. L’adresse destinataire reste fixée côté serveur à `rhazouanekaouthar@gmail.com`.
 
-Pour un essai initial, la valeur par défaut `onboarding@resend.dev` peut être conservée si elle est acceptée par les restrictions du compte Resend. Une adresse de domaine vérifié est recommandée pour la mise en service durable.
+Tant qu’aucun domaine ni sender vérifié n’existe, ne pas renseigner de valeur inventée : le backend renvoie un état d’indisponibilité contrôlé et n’appelle pas l’API d’envoi. Après déploiement et vérification DNS, il suffira d’ajouter l’adresse `from` réelle dans `RESEND_FROM_EMAIL` ; le formulaire et la route ne devront pas être réécrits.
 
 ## Protections incluses
 

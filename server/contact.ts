@@ -43,6 +43,20 @@ export const contactRouter = {
       throw new TRPCError({ code: "INTERNAL_SERVER_ERROR", message: "Email service is not configured." });
     }
 
+    const fromEmail = process.env.RESEND_FROM_EMAIL?.trim();
+    if (!fromEmail) {
+      throw new TRPCError({
+        code: "PRECONDITION_FAILED",
+        message: "Email sending is unavailable until a verified Resend sender is configured.",
+      });
+    }
+    if (/[\r\n]/.test(fromEmail)) {
+      throw new TRPCError({
+        code: "PRECONDITION_FAILED",
+        message: "The configured Resend sender is invalid.",
+      });
+    }
+
     enforceRateLimit(getClientKey(ctx.req));
 
     const controller = new AbortController();
@@ -56,7 +70,7 @@ export const contactRouter = {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          from: process.env.RESEND_FROM_EMAIL ?? "Portfolio Contact <onboarding@resend.dev>",
+          from: fromEmail,
           to: [CONTACT_RECIPIENT],
           reply_to: input.email,
           subject: `Portfolio enquiry from ${input.name}`,

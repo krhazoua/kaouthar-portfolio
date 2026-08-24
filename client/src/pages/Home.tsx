@@ -254,8 +254,15 @@ export default function Home() {
       setContactForm({ name: "", email: "", message: "" });
       setContactEmailTouched(false);
       toast.success("Message sent", { description: "Your message was delivered securely.", duration: 3200 });
-    } catch {
-      toast.error("Message not sent", { description: "Please try again in a moment.", duration: 3200 });
+    } catch (error) {
+      const errorMessage = error instanceof Error ? error.message : "";
+      const senderNotConfigured = errorMessage.includes("verified Resend sender");
+      toast.error(senderNotConfigured ? "Email sending is not configured" : "Message not sent", {
+        description: senderNotConfigured
+          ? "No email was sent. A verified Resend sender will be added after deployment."
+          : "Please try again in a moment.",
+        duration: 3600,
+      });
     }
   };
   const copyProjectLink = async () => {

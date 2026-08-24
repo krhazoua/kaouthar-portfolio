@@ -315,3 +315,15 @@
 - [x] Raccorder le formulaire à la route sans envoyer de message réel pendant les tests.
 - [x] Documenter la configuration nécessaire avant la mise en service.
 - [x] Créer un guide de mise en service Resend couvrant les secrets, l’adresse d’envoi, la vérification de domaine et le démarrage full-stack.
+
+## Diagnostic — messages Resend non reçus
+- [x] Tracer la réponse réelle de la procédure de contact et les erreurs Resend disponibles — aucun appel de soumission réel n’était présent dans les journaux ; les tests locaux couvrent les erreurs contrôlées.
+- [x] Vérifier l’expéditeur configuré et l’état de vérification du domaine Resend — `RESEND_FROM_EMAIL` absent et aucun domaine Resend vérifié détecté.
+- [x] Corriger le flux de délivrabilité sans envoyer de message réel sans accord explicite.
+- [x] Tester la validation et les erreurs sans déclencher de nouvelle livraison.
+
+## Mode Resend pré-déploiement sans expéditeur vérifié
+- [x] Supprimer tout fallback d’adresse d’expédition fictive et bloquer l’appel Resend si aucun sender n’est configuré.
+- [x] Afficher un état clair et non trompeur du formulaire lorsque l’envoi est indisponible.
+- [x] Tester la configuration et la clé API avec des appels légers uniquement, sans envoi de message.
+- [x] Mettre à jour la documentation pour la configuration future d’un sender vérifié après déploiement.
