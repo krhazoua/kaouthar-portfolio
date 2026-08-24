@@ -327,3 +327,8 @@
 - [x] Afficher un état clair et non trompeur du formulaire lorsque l’envoi est indisponible.
 - [x] Tester la configuration et la clé API avec des appels légers uniquement, sans envoi de message.
 - [x] Mettre à jour la documentation pour la configuration future d’un sender vérifié après déploiement.
+
+## Bouton de copie de l’adresse e-mail
+- [x] Inspecter le feedback clipboard et la composition de la modale de contact.
+- [x] Ajouter un bouton accessible « Copier l’adresse e-mail » à côté du formulaire.
+- [x] Vérifier copie, fallback, notification, clavier et responsive.

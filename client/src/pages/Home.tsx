@@ -265,6 +265,34 @@ export default function Home() {
       });
     }
   };
+  const copyEmailAddress = async () => {
+    const address = "rhazouanekaouthar@gmail.com";
+    let copied = false;
+    try {
+      if (!navigator.clipboard?.writeText) throw new Error("Clipboard API unavailable");
+      await navigator.clipboard.writeText(address);
+      copied = true;
+    } catch {
+      try {
+        const textarea = document.createElement("textarea");
+        textarea.value = address;
+        textarea.setAttribute("readonly", "true");
+        textarea.style.position = "fixed";
+        textarea.style.opacity = "0";
+        document.body.appendChild(textarea);
+        textarea.select();
+        copied = document.execCommand("copy");
+        textarea.remove();
+      } catch {
+        copied = false;
+      }
+    }
+    if (copied) {
+      toast.success("Email address copied", { description: address, duration: 2800 });
+    } else {
+      toast.error("Copy failed", { description: `Copy ${address} manually.`, duration: 3200 });
+    }
+  };
   const copyProjectLink = async () => {
     const projectUrl = new URL(window.location.href);
     projectUrl.hash = "projects";
@@ -392,6 +420,7 @@ export default function Home() {
           contactEmailTouched={contactEmailTouched}
           onEmailTouch={() => setContactEmailTouched(true)}
           onSubmit={handleContactSubmit}
+          onCopyEmail={copyEmailAddress}
           isSubmitting={sendContact.isPending}
         /> : null}
       </Suspense>

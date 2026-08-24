@@ -1,6 +1,6 @@
 /* Design reminder — Système Signal: preserve the existing technical contact modal, compact field rhythm, dark surfaces, cobalt action and accessible focus behavior. This component is lazy-loaded because it is needed only after a contact action. */
 import { type FormEvent } from "react";
-import { ArrowUpRight, Check } from "lucide-react";
+import { ArrowUpRight, Check, Copy } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "./ui/dialog";
 
 export type ContactFormState = {
@@ -17,12 +17,13 @@ type ContactDialogProps = {
   contactEmailTouched: boolean;
   onEmailTouch: () => void;
   onSubmit: (event: FormEvent<HTMLFormElement>) => void;
+  onCopyEmail: () => void;
   isSubmitting: boolean;
 };
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-export default function ContactDialog({ open, onOpenChange, contactForm, onFieldChange, contactEmailTouched, onEmailTouch, onSubmit, isSubmitting }: ContactDialogProps) {
+export default function ContactDialog({ open, onOpenChange, contactForm, onFieldChange, contactEmailTouched, onEmailTouch, onSubmit, onCopyEmail, isSubmitting }: ContactDialogProps) {
   const emailHasValue = contactForm.email.length > 0;
   const emailIsValid = emailPattern.test(contactForm.email.trim());
   const showEmailFeedback = contactEmailTouched && emailHasValue;
@@ -65,7 +66,7 @@ export default function ContactDialog({ open, onOpenChange, contactForm, onField
             <label htmlFor="contact-message">Message</label>
             <textarea id="contact-message" name="message" value={contactForm.message} onChange={(event) => onFieldChange("message", event.target.value)} rows={5} required />
           </div>
-          <DialogFooter className="contact-dialog-footer"><button type="submit" className="contact-submit" disabled={isSubmitting}>{isSubmitting ? "Sending…" : "Send message"} <ArrowUpRight size={15} aria-hidden="true" /></button></DialogFooter>
+          <DialogFooter className="contact-dialog-footer"><div className="contact-dialog-actions"><button type="button" className="contact-copy-email" onClick={onCopyEmail}><Copy size={14} aria-hidden="true" /> Copy email address</button><button type="submit" className="contact-submit" disabled={isSubmitting}>{isSubmitting ? "Sending…" : "Send message"} <ArrowUpRight size={15} aria-hidden="true" /></button></div></DialogFooter>
         </form>
       </DialogContent>
     </Dialog>
