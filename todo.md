@@ -332,3 +332,8 @@
 - [x] Inspecter le feedback clipboard et la composition de la modale de contact.
 - [x] Ajouter un bouton accessible « Copier l’adresse e-mail » à côté du formulaire.
 - [x] Vérifier copie, fallback, notification, clavier et responsive.
+
+## Feedback visuel de copie réussie
+- [x] Ajouter une coche verte temporaire pendant deux secondes après une copie réussie.
+- [x] Vérifier le retour automatique à l’icône Copy et le respect du mode réduit en mouvement.
+- [x] Valider le typecheck, les tests, le build et le rendu responsive.

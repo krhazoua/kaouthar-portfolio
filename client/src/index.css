@@ -1144,6 +1144,14 @@
 
 .contact-copy-email:active { transform: scale(.97); }
 
+.contact-copy-email.is-copied {
+  border-color: var(--green);
+  color: var(--green);
+  background: rgba(180, 227, 74, .08);
+}
+
+.contact-copy-email.is-copied svg { color: var(--green); }
+
 .contact-submit {
   display: inline-flex;
   align-items: center;

@@ -206,6 +206,7 @@ export default function Home() {
   const [contactOpen, setContactOpen] = useState(false);
   const [contactEmailTouched, setContactEmailTouched] = useState(false);
   const [contactForm, setContactForm] = useState({ name: "", email: "", message: "" });
+  const [emailCopied, setEmailCopied] = useState(false);
   const navigationCleanup = useRef<(() => void) | null>(null);
   const copyFeedbackTimer = useRef<number | null>(null);
   const filterTransitionTimer = useRef<number | null>(null);
@@ -288,8 +289,11 @@ export default function Home() {
       }
     }
     if (copied) {
+      setEmailCopied(true);
+      window.setTimeout(() => setEmailCopied(false), 2000);
       toast.success("Email address copied", { description: address, duration: 2800 });
     } else {
+      setEmailCopied(false);
       toast.error("Copy failed", { description: `Copy ${address} manually.`, duration: 3200 });
     }
   };
@@ -421,6 +425,7 @@ export default function Home() {
           onEmailTouch={() => setContactEmailTouched(true)}
           onSubmit={handleContactSubmit}
           onCopyEmail={copyEmailAddress}
+          emailCopied={emailCopied}
           isSubmitting={sendContact.isPending}
         /> : null}
       </Suspense>
