@@ -365,3 +365,9 @@
 - [x] Préparer une copie autonome des assets optimisés compatible avec Netlify.
 - [x] Remplacer les références Manus par des URLs CDN publiques sans modifier le rendu.
 - [x] Tester les images, les srcset, le lazy-loading, le responsive et les deux builds.
+
+## Diagnostic — images encore lentes après migration CDN
+- [x] Mesurer les temps de réponse, tailles transférées et formats réellement servis par chaque URL d’image CDN.
+- [x] Identifier les causes résiduelles : fond hero desktop PNG de 3,78 Mo, favicon PNG de 2,18 Mo, fallbacks non-WebP et priorités réseau inutiles.
+- [x] Appliquer uniquement des optimisations de livraison supplémentaires sans modifier le rendu visuel, le contenu ni la structure.
+- [x] Revalider le chargement desktop/mobile, les galeries, le build et l’absence de régression.

@@ -21,7 +21,7 @@ type ResponsiveImageProps = {
 
 function ResponsiveImage({ name, alt, sizes = "100vw", priority = false, className }: ResponsiveImageProps) {
   const asset = getImageAsset(name);
-  return <picture className="responsive-picture"><source type="image/webp" srcSet={asset.srcSet} sizes={sizes} /><img className={className} src={asset.fallback} alt={alt} width={asset.width} height={asset.height} loading={priority ? "eager" : "lazy"} decoding={priority ? "sync" : "async"} fetchPriority={priority ? "high" : "low"} /></picture>;
+  return <picture className="responsive-picture"><source type="image/webp" srcSet={asset.srcSet} sizes={sizes} /><img className={className} src={asset.fallback} alt={alt} width={asset.width} height={asset.height} loading={priority ? "eager" : "lazy"} decoding={priority ? "sync" : "async"} fetchPriority={priority ? "high" : undefined} /></picture>;
 }
 
 type Award = readonly [year: string, title: string, event: string, href?: string];
