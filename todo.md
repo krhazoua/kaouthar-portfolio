@@ -449,3 +449,9 @@
 - [x] Corriger la cause sans modifier le design, la structure ni les secrets du formulaire.
 - [x] Préserver des états loading, succès et erreur clairs, avec une erreur exploitable lorsque la configuration externe manque.
 - [x] Ajouter ou mettre à jour les tests Vitest, puis valider le typecheck, le build et le rendu du formulaire.
+
+## Correction — échec persistant du formulaire après déploiement
+- [x] Reproduire la différence entre l’aperçu Manus et le déploiement Netlify lors de la soumission.
+- [x] Rendre le client de contact compatible avec le backend tRPC de l’aperçu et la Function Netlify de production.
+- [x] Afficher une confirmation de succès uniquement après une réponse valide, et une erreur utile lorsque l’envoi est réellement indisponible.
+- [x] Ajouter les tests de routage et d’états, puis valider typecheck, builds et aperçu.

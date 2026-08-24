@@ -5,6 +5,8 @@ import { getImageAsset } from "../imageAssets";
 import { toast } from "../lib/toast";
 import type { ContactFormState } from "../components/ContactDialog";
 import { useTheme } from "../contexts/ThemeContext";
+import { trpc } from "../lib/trpc";
+
 const LazyContactDialog = lazy(() => import("../components/ContactDialog"));
 
 const CONTACT_FUNCTION_PATH = "/.netlify/functions/contact";
@@ -12,12 +14,25 @@ const CONTACT_FUNCTION_PATH = "/.netlify/functions/contact";
 type ContactPayload = { name: string; email: string; message: string; website: string };
 type ContactResponse = { success?: boolean; message?: string };
 
+class ContactEndpointUnavailableError extends Error {}
+
 async function submitContactViaNetlify(payload: ContactPayload) {
-  const response = await fetch(CONTACT_FUNCTION_PATH, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(payload),
-  });
+  let response: Response;
+  try {
+    response = await fetch(CONTACT_FUNCTION_PATH, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+  } catch (error) {
+    throw new ContactEndpointUnavailableError("The Netlify contact endpoint is unavailable.", { cause: error });
+  }
+
+  const contentType = response.headers.get("content-type") ?? "";
+  if (!contentType.includes("application/json")) {
+    throw new ContactEndpointUnavailableError("The Netlify contact endpoint is not available in this environment.");
+  }
+
   const data = (await response.json().catch(() => ({}))) as ContactResponse;
   if (!response.ok || data.success !== true) {
     throw new Error(data.message || "Email delivery failed. Please try again later.");
@@ -214,6 +229,7 @@ function ProjectGallery({ images, title, eyebrow = "PROJECT EVIDENCE / 04", hint
 
 export default function Home() {
   const { theme, toggleTheme } = useTheme();
+  const sendContact = trpc.contact.send.useMutation();
   const [isContactSubmitting, setIsContactSubmitting] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeProject, setActiveProject] = useState(() => {
@@ -301,24 +317,30 @@ export default function Home() {
 
     const website = new FormData(event.currentTarget).get("website")?.toString() ?? "";
     setIsContactSubmitting(true);
+    const payload = {
+      name: contactForm.name.trim(),
+      email,
+      message: contactForm.message.trim(),
+      website,
+    };
     try {
-      await submitContactViaNetlify({
-        name: contactForm.name.trim(),
-        email,
-        message: contactForm.message.trim(),
-        website,
-      });
+      try {
+        await submitContactViaNetlify(payload);
+      } catch (error) {
+        if (!(error instanceof ContactEndpointUnavailableError)) throw error;
+        await sendContact.mutateAsync(payload);
+      }
       setContactOpen(false);
       setContactForm({ name: "", email: "", message: "" });
       setContactEmailTouched(false);
       toast.success("Message sent", { description: "Your message was delivered securely.", duration: 3200 });
     } catch (error) {
       const errorMessage = error instanceof Error ? error.message : "";
-      const senderNotConfigured = errorMessage.includes("verified Resend sender");
-      toast.error(senderNotConfigured ? "Email sending is not configured" : "Message not sent", {
+      const senderNotConfigured = errorMessage.includes("verified Resend sender") || errorMessage.includes("not configured");
+      toast.error(senderNotConfigured ? "Email sending is not configured" : "Delivery unavailable", {
         description: senderNotConfigured
-          ? "No email was sent. A verified Resend sender will be added after deployment."
-          : errorMessage || "Please try again in a moment.",
+          ? "No email was sent. Add a verified Resend sender in the deployment environment."
+          : "The message could not be delivered. Please use the Copy email address option below or try again later.",
         duration: 3600,
       });
     } finally {

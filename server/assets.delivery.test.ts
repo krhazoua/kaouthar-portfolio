@@ -143,6 +143,23 @@ describe("external asset delivery", () => {
     expect(`${html}\n${css}\n${registry}\n${home}`).not.toContain("/manus-storage/");
   });
 
+  it("routes contact submissions through Netlify and keeps the preview fallback", async () => {
+    const [home, netlifyConfig, functionSource] = await Promise.all([
+      readClientFile("src/pages/Home.tsx"),
+      readClientFile("../netlify.toml"),
+      readFile(new URL("../netlify/functions/contact.ts", import.meta.url), "utf8"),
+    ]);
+    expect(home).toContain('const CONTACT_FUNCTION_PATH = "/.netlify/functions/contact";');
+    expect(home).toContain("await submitContactViaNetlify(payload);");
+    expect(home).toContain("await sendContact.mutateAsync(payload);");
+    expect(home).toContain("ContactEndpointUnavailableError");
+    expect(home).not.toContain('toast.error(senderNotConfigured ? "Email sending is not configured" : "Message not sent"');
+    expect(netlifyConfig).toContain('directory = "netlify/functions"');
+    expect(functionSource).toContain('const CONTACT_RECIPIENT = "rhazouanekaouthar@gmail.com";');
+    expect(functionSource).toContain("process.env.RESEND_API_KEY");
+    expect(functionSource).toContain("process.env.RESEND_FROM_EMAIL");
+  });
+
   it("provides an accessible persistent light/dark theme toggle", async () => {
     const [app, context, home, css] = await Promise.all([
       readClientFile("src/App.tsx"),
