@@ -14,6 +14,6 @@ export default defineConfig({
   },
   test: {
     environment: "node",
-    include: ["server/**/*.test.ts", "server/**/*.spec.ts", "netlify/**/*.test.ts", "netlify/**/*.spec.ts"],
+    include: ["server/**/*.test.ts", "server/**/*.spec.ts"],
   },
 });

@@ -2,7 +2,7 @@
 
 ## Architecture
 
-Le formulaire de contact envoie une requête `POST` à `/.netlify/functions/contact`. La Netlify Function transmet uniquement les champs validés à l’API HTTPS `https://api.resend.com/emails`; la clé Resend reste exclusivement dans l’environnement de la Function. Chaque message est adressé à `rhazouanekaouthar@gmail.com` uniquement lorsqu’un expéditeur vérifié est configuré.
+Le formulaire de contact appelle la procédure publique tRPC `contact.send`. Le navigateur transmet uniquement le nom, l’adresse de réponse et le message ; la clé Resend reste exclusivement dans l’environnement serveur. Le serveur appellera l’API HTTPS `https://api.resend.com/emails` et adressera chaque message à `rhazouanekaouthar@gmail.com` uniquement lorsqu’un expéditeur vérifié sera configuré.
 
 Le flux ne passe plus par `mailto` et n’ouvre donc pas le client de messagerie du visiteur. La réponse à l’adresse saisie par le visiteur est conservée via le champ `reply_to` de Resend.
 
@@ -11,19 +11,19 @@ Le flux ne passe plus par `mailto` et n’ouvre donc pas le client de messagerie
 | Variable | Obligatoire | Utilisation |
 |---|---:|---|
 | `RESEND_API_KEY` | Oui | Autorise l’appel serveur à l’API Resend. Elle ne doit jamais être préfixée par `VITE_` ni exposée au code client. |
-| `RESEND_FROM_EMAIL` | Oui pour chaque envoi | Pour un test sans domaine, utiliser `onboarding@resend.dev` uniquement si le destinataire est l’adresse e-mail associée au compte Resend. Pour la production, utiliser un sender appartenant à un domaine vérifié. En l’absence de valeur, l’envoi est bloqué proprement et aucune requête d’e-mail n’est envoyée. |
+| `RESEND_FROM_EMAIL` | Non avant déploiement, obligatoire pour envoyer | Adresse ou expéditeur utilisé dans le champ `from`, par exemple `Kaouthar Rhazouane <contact@mydomain.com>` après vérification d’un domaine réel. En l’absence de valeur, l’envoi est bloqué proprement et aucune requête d’e-mail n’est envoyée. |
 
-La clé doit être ajoutée dans les variables d’environnement chiffrées de Netlify, jamais dans un fichier `.env` versionné, le HTML ou le bundle JavaScript. Les tests de la Function utilisent un `fetch` simulé et n’envoient aucun message réel.
+La clé doit être ajoutée dans les secrets du projet, jamais dans un fichier `.env` versionné, le HTML ou le bundle JavaScript. Le test `server/resend.config.test.ts` vérifie l’accès avec une requête GET légère vers `/domains` et n’envoie aucun message.
 
 ## Expéditeur et domaine
 
-Pour un test immédiat sans domaine, Resend permet d’utiliser `onboarding@resend.dev`, mais uniquement pour envoyer à l’adresse e-mail associée au compte Resend [3]. Dans Netlify, définir `RESEND_FROM_EMAIL` sur `onboarding@resend.dev` sans modifier le code. Pour la mise en production, configurer dans Resend un domaine d’envoi autorisé et utiliser un sender appartenant à ce domaine vérifié, par exemple `Kaouthar Rhazouane <contact@mydomain.com>` une fois le domaine réel choisi. Les enregistrements DNS demandés par Resend doivent être publiés et vérifiés avant tout envoi général. L’adresse destinataire reste fixée côté serveur à `rhazouanekaouthar@gmail.com`.
+Avant la mise en production, configurer dans Resend un domaine d’envoi autorisé et utiliser une adresse de ce domaine dans `RESEND_FROM_EMAIL`, par exemple `Kaouthar Rhazouane <contact@mydomain.com>` une fois le domaine réel choisi et vérifié. Cette valeur d’exemple n’est pas enregistrée dans le projet. Les enregistrements DNS demandés par Resend doivent être publiés et vérifiés avant tout envoi réel. L’adresse destinataire reste fixée côté serveur à `rhazouanekaouthar@gmail.com`.
 
-Sans domaine vérifié, vous pouvez renseigner `RESEND_FROM_EMAIL=onboarding@resend.dev` pour un test ciblé vers l’adresse associée au compte Resend. Si `rhazouanekaouthar@gmail.com` n’est pas cette adresse de compte, Resend refusera l’envoi vers cette boîte avec une restriction 403 ; aucun changement de code ne corrigera cette limitation. Après vérification DNS, remplacez simplement cette variable par le sender réel ; le formulaire et la Function ne devront pas être réécrits.
+Tant qu’aucun domaine ni sender vérifié n’existe, ne pas renseigner de valeur inventée : le backend renvoie un état d’indisponibilité contrôlé et n’appelle pas l’API d’envoi. Après déploiement et vérification DNS, il suffira d’ajouter l’adresse `from` réelle dans `RESEND_FROM_EMAIL` ; le formulaire et la route ne devront pas être réécrits.
 
 ## Protections incluses
 
-La Netlify Function valide côté serveur le nom, l’e-mail et le message avec des limites de longueur. Elle rejette les entrées invalides avant tout appel externe, ignore silencieusement un honeypot rempli par un robot, limite les tentatives à cinq par adresse IP sur quinze minutes, refuse les corps supérieurs à 16 Ko et interrompt la requête Resend après dix secondes. Les détails retournés par Resend ne sont pas transmis au visiteur ; la Function journalise uniquement un extrait contrôlé de l’erreur fournisseur.
+La procédure valide côté serveur le nom, l’e-mail et le message avec des limites de longueur. Elle rejette les entrées invalides avant tout appel externe, ignore silencieusement un honeypot rempli par un robot, limite les tentatives à cinq par adresse IP sur quinze minutes et interrompt la requête Resend après dix secondes. Les détails retournés par Resend ne sont pas transmis au visiteur ; le serveur journalise uniquement un extrait contrôlé de l’erreur fournisseur.
 
 Cette limitation est conservée en mémoire du processus. Elle convient à une protection minimale d’un portfolio ; si le volume ou le trafic augmente, la limite devra être déplacée vers un stockage partagé ou une protection en amont.
 
@@ -38,7 +38,7 @@ pnpm test
 pnpm run build
 ```
 
-La Function Netlify est déployée automatiquement depuis `netlify/functions/contact.ts` lorsque le dépôt est connecté à Netlify. Le serveur full-stack Manus se lance avec :
+Le serveur full-stack se lance avec :
 
 ```bash
 NODE_ENV=development pnpm run dev
@@ -55,7 +55,7 @@ La vérification fonctionnelle doit utiliser une adresse de test et être réali
 
 ## Mise en service
 
-Après le checkpoint validé, connecter le dépôt à Netlify et vérifier que le répertoire de Functions est `netlify/functions`. Dans l’environnement **Production**, conserver votre `RESEND_API_KEY` et ajouter `RESEND_FROM_EMAIL` avec la valeur `onboarding@resend.dev` pour le test, uniquement si `rhazouanekaouthar@gmail.com` est l’adresse associée au compte Resend. Redéployer, tester un seul message depuis le formulaire et confirmer sa réception. Pour répondre au visiteur, utiliser l’adresse indiquée dans le champ `reply_to`.
+Après le checkpoint validé, utiliser le bouton **Publish** de l’interface de gestion du projet. Vérifier que `RESEND_API_KEY` est présente dans les secrets de l’environnement publié et, si un domaine est configuré, que `RESEND_FROM_EMAIL` correspond à une adresse autorisée. Tester ensuite un seul message depuis le formulaire, confirmer sa réception dans la boîte `rhazouanekaouthar@gmail.com`, puis vérifier que la réponse vers l’adresse du visiteur fonctionne.
 
 Ne jamais afficher, journaliser ou copier la valeur de `RESEND_API_KEY` dans le frontend, les captures d’écran, les messages de support ou le dépôt Git.
 
@@ -63,4 +63,3 @@ Ne jamais afficher, journaliser ou copier la valeur de `RESEND_API_KEY` dans le 
 
 - [1] [Resend — Send Email API](https://resend.com/docs/api-reference/emails/send-email)
 - [2] [Resend — Domains](https://resend.com/docs/dashboard/domains/introduction)
-- [3] [Resend — 403 Error Using resend.dev Domain](https://resend.com/docs/knowledge-base/403-error-resend-dev-domain)

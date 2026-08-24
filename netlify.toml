@@ -6,10 +6,6 @@
   NODE_VERSION = "22"
   PNPM_VERSION = "10.4.1"
 
-[functions]
-  directory = "netlify/functions"
-  node_bundler = "esbuild"
-
 [[headers]]
   for = "/*"
   [headers.values]
@@ -17,5 +13,6 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
 
-# Netlify deploys the contact Function from netlify/functions alongside the static frontend.
-# The full-stack Manus server remains available separately for Manus hosting.
+# The current full-stack Manus server is not deployed by this static Netlify build.
+# Keep server-only Resend/Auth/Database functionality on the supported Manus host
+# until it is explicitly migrated to Netlify Functions.
